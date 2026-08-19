@@ -1,0 +1,6 @@
+{
+  "name": "GemReserve.io — Tokenizing the World's Gemstone Assets",
+  "description": "Institutional-grade infrastructure connecting verified physical gemstones with programmable digital ownership operated by UAB GemVault Capital in Lithuania.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
