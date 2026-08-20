@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "page": "anti-fraud-notice",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a physical blank black-metal protective shield with a bronze padlock beside an unbranded blank-screen laptop and smartphone, four gemstones and subtle teal network lines. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 16:9 desktop composition; subject group center-right, broad clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "a89720c38d32b18f4e88739bf9de06180a1cee0fb264980d521e0d9bd97f4fcf"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a physical blank black-metal protective shield with a bronze padlock beside an unbranded blank-screen laptop and smartphone, four gemstones and subtle teal network lines. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 4:3 tablet-landscape composition; subject group inset right, clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "d97fae037154f02bea48c5a4312f2b6e545129e96e1f77790799024edd78a243"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a physical blank black-metal protective shield with a bronze padlock beside an unbranded blank-screen laptop and smartphone, four gemstones and subtle teal network lines. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 3:4 tablet-portrait composition; subject group lower-middle, clean copy-safe space above; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "437fcedfbf8d5127eb14b1636eb10be1036e40f7f436d57dbe9d9f2fe4532d10"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a physical blank black-metal protective shield with a bronze padlock beside an unbranded blank-screen laptop and smartphone, four gemstones and subtle teal network lines. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 9:16 mobile composition; subjects fully contained in lower half, clean upper copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "de155dedd7cda594df092373fa03ba9c449cd39a377fb225db53170c5d2ba401"
+    },
+    {
+      "asset_id": "official-channel-security-shield-2048x2048",
+      "file": "imagery/official-channel-security-shield-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: complete translucent teal shield surrounding a complete black-and-gold padlock on a text-free network floor. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no readable text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "5bf90212dc19a4443fb6100b6f9c43953480833f31b8c5108e5d8d00604d9999"
+    }
+  ]
+}

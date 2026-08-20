@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "page": "natural-rough-alexandrite",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "hero-desktop",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: desktop hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 responsive hero for Natural Rough Alexandrite.\nScene/subject: a complete curated group of rough unpolished alexandrite crystals showing blue-green, teal, plum and magenta color-shift tones with natural matrix, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: wide cinematic layout; primary mineral subject right of center with generous dark negative space on the left for heading and CTA.\nLighting: restrained #55D9E7 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "0b9754868983023a7c6bc99f65834b34601890a23874b594286237c4eb21c49c"
+    },
+    {
+      "asset_id": "hero-mobile",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: mobile hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2160x3840 responsive hero for Natural Rough Alexandrite.\nScene/subject: a complete curated group of rough unpolished alexandrite crystals showing blue-green, teal, plum and magenta color-shift tones with natural matrix, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: tall mobile layout; subject centered around the lower-middle with ample dark space above and every edge fully visible.\nLighting: restrained #55D9E7 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "8e7bf34bfb032ce357f90cab40a343b32b6828717bbd2227b1bae4ac1f80b5c1"
+    },
+    {
+      "asset_id": "hero-tablet-landscape",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-landscape hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2732x2048 responsive hero for Natural Rough Alexandrite.\nScene/subject: a complete curated group of rough unpolished alexandrite crystals showing blue-green, teal, plum and magenta color-shift tones with natural matrix, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: landscape tablet layout; subject placed lower-right with clear upper-left copy space and all objects fully framed.\nLighting: restrained #55D9E7 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6bd6386a7e206a99ad9d7b362c5f61229219788b3bbb8a2086e4950bdda35705"
+    },
+    {
+      "asset_id": "hero-tablet-portrait",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-portrait hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2732 responsive hero for Natural Rough Alexandrite.\nScene/subject: a complete curated group of rough unpolished alexandrite crystals showing blue-green, teal, plum and magenta color-shift tones with natural matrix, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: portrait tablet layout; subject occupies the lower-middle field with a deep vertical copy-safe zone above.\nLighting: restrained #55D9E7 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "2ebf3c79b8c6b0d35e46ca0f4e6bef08cea250c6c6be757ae7276dd5210ceb31"
+    },
+    {
+      "asset_id": "about-material",
+      "file": "imagery/about-rough-lineup.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square editorial mineral section photograph generated from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 detailed specimen lineup of natural rough alexandrite.\nScene/subject: six complete specimens matching this material—rough unpolished alexandrite crystals showing blue-green, teal, plum and magenta color-shift tones with natural matrix—arranged in an orderly museum-study composition on matte near-black slate, showing varied size, orientation, fracture face and mineral texture.\nStyle: ultra-photorealistic mineralogical macro photography, geologically credible surfaces.\nComposition: balanced square, all specimens fully visible with clean padding.\nLighting: soft overhead light with restrained #55D9E7 edge illumination.\nConstraints: rough unpolished specimens only; no text, labels, UI, logos, watermark, certificates, hands, tools, jewelry, extra mineral species or clipped stones.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "fe5ecf60fabd992aaf4f14ba035cea30180566879b6c026f3ae98fc387cfa115"
+    },
+    {
+      "asset_id": "daylight-green-color-change",
+      "file": "imagery/daylight-green-alexandrite-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square high-definition photorealistic gemology comparison tile for a dark luxury website. Show a low horizontal cluster of exactly five fully visible irregular broken chunks of natural rough alexandrite under neutral daylight. The stones must be raw, jagged, unpolished and asymmetrical—short chunky rubble-like specimens, not upright crystal towers, not emeralds, not faceted gemstones—with believable dark matrix, fracture planes, inclusions and a blue-green to olive-green daylight color shift. Arrange the five rough chunks close together on matte near-black slate in the lower-middle, all comfortably inside frame with generous black padding, straight-on slightly elevated product angle, restrained cool cyan rim light. No label or typography. No crop, no screenshot/reference pixels, no polished gems, no jewelry, no hands, no tools, no extra mineral species. Absolutely no text, letters, numbers, UI, logos, watermarks, labels, QR codes, certificates, seals, badges, borders or frames. Square 1:1 composition intended as a 2048×2048 developer asset.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "bf16ac94c3d1ac5bbd6490eda2ac8756d6d0614ed896c5cb2b22ff4415efe6ac"
+    },
+    {
+      "asset_id": "incandescent-red-color-change",
+      "file": "imagery/incandescent-red-alexandrite-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square high-definition photorealistic gemology comparison tile for a dark luxury website. Show a low horizontal cluster of exactly five fully visible irregular broken chunks of natural rough alexandrite under warm incandescent light. The stones must be raw, jagged, unpolished and asymmetrical—short chunky rubble-like specimens, not upright crystal towers, not rubies, not faceted gemstones—with believable dark matrix, fracture planes, inclusions and a burgundy, purplish-red to ruby-red incandescent color shift. Arrange the five rough chunks close together on matte near-black slate in the lower-middle, all comfortably inside frame with generous black padding, straight-on slightly elevated product angle, restrained magenta-red rim light. No label or typography. No crop, no screenshot/reference pixels, no polished gems, no jewelry, no hands, no tools, no extra mineral species. Absolutely no text, letters, numbers, UI, logos, watermarks, labels, QR codes, certificates, seals, badges, borders or frames. Square 1:1 composition intended as a 2048×2048 developer asset.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "2483aa7095415c750f4df6966bd372396bce53ee2a1711d9b7774bc780d12ad3"
+    },
+    {
+      "asset_id": "secure-custody",
+      "file": "imagery/custody-vault-with-rough-stones.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: wide secure-custody mineral section photograph generated from scratch\nInput image: Image 1 is only a page-level palette and subject reference. Create a wholly new image; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 cinematic secure custody scene for natural rough alexandrite.\nScene/subject: dark bank-grade vault with a thick open circular steel door; foreground black archival presentation case holding six complete specimens matching this material—rough unpolished alexandrite crystals showing blue-green, teal, plum and magenta color-shift tones with natural matrix—in separate unbranded compartments.\nStyle: ultra-photorealistic architectural and mineral product photography.\nComposition: wide, case lower right, vault door left background, generous dark negative space; every stone and case edge fully in frame.\nLighting: restrained #55D9E7 security accents and neutral case light.\nConstraints: rough unpolished specimens only; no text, labels, numbers, UI, logos, watermarks, people, money, weapons, jewelry or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "21fd0ce85e447f16d0f83b20c51a84c4c14c51d866534d0cb5b00d4c7e31fbd7"
+    }
+  ]
+}

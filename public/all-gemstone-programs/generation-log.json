@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "page": "all-gemstone-programs",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: native 3840 × 2160 (16:9) desktop website hero background for a luxury gemstone programs page\nPrimary request: Generate a completely new original photorealistic scene from zero. Do not crop, trace, extract, extend, outpaint, upscale, or reuse pixels from any existing image or screenshot.\nScene/backdrop: deep black luxury institutional vault room with a subtle matte-black floor and restrained warm golden atmospheric glow.\nSubject: exactly seven museum-grade loose gemstones — one vivid red cushion-cut ruby, one deep-blue cushion-cut sapphire, one saturated green emerald-cut emerald, one colorless round brilliant diamond, one luminous pink oval-cut sapphire, one golden-yellow oval-cut sapphire, and one rich purple oval-cut amethyst — each fully visible on staggered matte-black rectangular or low cylindrical stone plinths. Behind them is one open heavy black-and-gold institutional vault with its complete circular opening, complete thick door, complete locking ring, visible hinges, and warm golden interior.\nStyle/medium: ultra-realistic cinematic luxury product photography; accurate gemstone facets, refraction, realistic materials, restrained premium finish.\nComposition/framing: native 16:9 composition, not a crop of another aspect ratio. Reserve the left 42% as deep clean copy-safe negative space. Arrange the complete gemstone-and-vault group center-right. Scale the entire group small enough that every component is fully inside the canvas: the complete vault body, circular ring, open door, hinge, locking wheel, every plinth, and every gemstone must have visible dark breathing room on all sides. Keep at least 8% clear margin from the top, right, and bottom edges. Nothing may touch or cross any image edge.\nLighting/mood: low-key black studio, warm-gold rim light, controlled reflections, dramatic but elegant.\nColor palette: black, charcoal, warm antique gold, jewel tones.\nConstraints: all objects fully framed; exactly seven gemstones; no cropped vault or door; no added objects; no people.\nAvoid: any text, letters, numbers, UI, icons, logos, brand marks, monograms, plaques, labels, certificates, seals, badges, QR codes, borders, frames, or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "2f81993222ed5d6da0a4aa99b63c8eab9c99a6fcceb32fde057499c7cd1900e8"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury gemstone-programs hero background, 16:9, 4K-ready. Create entirely from scratch museum-grade ruby, blue sapphire, emerald, clear diamond, pink sapphire, yellow sapphire and amethyst displayed on staggered matte-black rectangular plinths. Behind them at upper right is an open heavy black institutional vault with warm golden interior glow and visible locking wheel. Everything is unbranded and unlabeled. Photorealistic cinematic luxury product photography, gems and vault center-right with dark negative space left. No UI, typography, logos, letters, monograms, watermark, labels, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "acc98e182b46f628ed07f39d28b4eab0d84ebfb4542447b6f4b2db5ce668748c"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury gemstone-programs hero background, 16:9, 4K-ready. Create entirely from scratch museum-grade ruby, blue sapphire, emerald, clear diamond, pink sapphire, yellow sapphire and amethyst displayed on staggered matte-black rectangular plinths. Behind them at upper right is an open heavy black institutional vault with warm golden interior glow and visible locking wheel. Everything is unbranded and unlabeled. Photorealistic cinematic luxury product photography, gems and vault center-right with dark negative space left. No UI, typography, logos, letters, monograms, watermark, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "5c0e2664b29d47be9b9044851351de52741771154fbe154d7fb7595708c45f45"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury gemstone-programs hero background, 16:9, 4K-ready. Create entirely from scratch museum-grade ruby, blue sapphire, emerald, clear diamond, pink sapphire, yellow sapphire and amethyst displayed on staggered matte-black rectangular plinths. Behind them at upper right is an open heavy black institutional vault with warm golden interior glow and visible locking wheel. Everything is unbranded and unlabeled. Photorealistic cinematic luxury product photography, gems and vault center-right with dark negative space left. No UI, typography, logos, letters, monograms, watermark, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "624a5c6894ac1c50cb485a213b49c78179ff09543b47058c6ee867ff63fdc233"
+    },
+    {
+      "asset_id": "gem-ruby-2048x2048",
+      "file": "imagery/gem-ruby-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible vivid cushion-cut natural ruby gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "32fef64b387e8e5e0ecc9e5c0957fd48bec2c72aca79603066f5d86646b94e4c"
+    },
+    {
+      "asset_id": "gem-sapphire-2048x2048",
+      "file": "imagery/gem-sapphire-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible deep-blue oval-cut natural sapphire gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "4c35e6cdfaf0281d4a13b0a32e769a66e4e665ac6fe5c927cc7a1d99138e5967"
+    },
+    {
+      "asset_id": "gem-emerald-2048x2048",
+      "file": "imagery/gem-emerald-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible saturated green emerald-cut natural emerald gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "cf59f03e47d8a69423d873aeb5b6671c4e8599aca2962902302d5e7d0a5cc1d8"
+    },
+    {
+      "asset_id": "gem-diamond-2048x2048",
+      "file": "imagery/gem-diamond-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible colorless round brilliant diamond gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "232eb08a07e02aa2366b79e61d66889ea1fae624bec759e8b174e36a9233e30a"
+    },
+    {
+      "asset_id": "gem-pink-sapphire-2048x2048",
+      "file": "imagery/gem-pink-sapphire-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible luminous oval-cut pink sapphire gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "80e7466ce6e754d1dc83f2a5c8c050e635f9fa050312066a97ec2130bf7d8f32"
+    },
+    {
+      "asset_id": "gem-yellow-sapphire-2048x2048",
+      "file": "imagery/gem-yellow-sapphire-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible golden-yellow round-cut sapphire gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "7844650e4d63b1699e6619d77f049321a9b19d9da963ae9574c7b18fdeec32b9"
+    },
+    {
+      "asset_id": "gem-amethyst-2048x2048",
+      "file": "imagery/gem-amethyst-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible rich purple oval-cut amethyst gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "03f6cb32233fd0ad8603c64b60e6624e72b0a45e164a956b18c437b0aa0db213"
+    },
+    {
+      "asset_id": "gem-aquamarine-2048x2048",
+      "file": "imagery/gem-aquamarine-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible pale-cyan emerald-cut aquamarine gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "e56a57d42fdb8a923265ba209b8f51263dd561deac33da55c1db65c1c5f325b9"
+    },
+    {
+      "asset_id": "gem-spinel-2048x2048",
+      "file": "imagery/gem-spinel-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible deep crimson cushion-cut natural spinel gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "9b423f457943386d7f991e2d6dd245b62189ed4de6f3e7e8111965cb26b62327"
+    },
+    {
+      "asset_id": "gem-tsavorite-2048x2048",
+      "file": "imagery/gem-tsavorite-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product photograph of one fully visible intense green cushion-cut tsavorite garnet gemstone on a low matte-black stone plinth. Accurate cut, refraction, inclusions and material color, deep black studio, restrained warm-gold rim light, generous negative space on every side. No screenshot or reference pixels. Nothing touches an edge; no crop. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b5d8b1b543487fae20cd2c2ca65ee0addba5e17001e8f4c0a41c8be613d9191d"
+    },
+    {
+      "asset_id": "camera-certificate-ruby-3840x2160",
+      "file": "imagery/camera-certificate-ruby-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic documentation scene. A complete minimalist unbranded professional camera, a loose faceted ruby, and one completely blank cream certificate card are arranged on a matte-black gemological workbench. Camera body and lens barrel are smooth and totally featureless except for essential glass, shutter button and grip geometry: no engravings, no ticks, no ring markings, no scale, no letters. All objects fully visible, separated and contained with generous margins. Restrained warm-gold rim light, premium forensic documentation mood, no hands. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, QR codes, logos, brand marks, monograms, seals, crests, watermarks, labels, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "e28925fc29e45a4291b876d5642d5f55c657a0a4c789aa1c7566f745fc5a9b85"
+    }
+  ]
+}

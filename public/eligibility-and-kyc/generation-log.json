@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "eligibility-and-kyc",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a disciplined arrangement of six flawless loose faceted gemstones on a rugged layered charcoal slab, conveying verification and trust. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 16:9 desktop composition; subject group center-right, broad clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "31389680b0b422a22b8ce58410f2971a845349465ed68bfde801186bac1d5716"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a disciplined arrangement of six flawless loose faceted gemstones on a rugged layered charcoal slab, conveying verification and trust. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 4:3 tablet-landscape composition; subject group inset right, clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "bd16d5397b26a673b0db5d115428f5923945d22bdb506daee612a5bd0e0dec4a"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a disciplined arrangement of six flawless loose faceted gemstones on a rugged layered charcoal slab, conveying verification and trust. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 3:4 tablet-portrait composition; subject group lower-middle, clean copy-safe space above; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "a1b64e86be6634545e102db1ee9de8f06be30dd8b5f95e800349f3dde81be9dc"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a disciplined arrangement of six flawless loose faceted gemstones on a rugged layered charcoal slab, conveying verification and trust. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 9:16 mobile composition; subjects fully contained in lower half, clean upper copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "65719391557a9356c7e125b132d7672e8d9910f78e291df6f47d21ffe8c32d64"
+    },
+    {
+      "asset_id": "privacy-lock-cyber-grid-2048x2048",
+      "file": "imagery/privacy-lock-cyber-grid-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: square privacy-security lock surrounded by a text-free cyber grid. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ca13b8e5b593819c2b8ae2f0f16664bd0066b69516c8558e2ecb7722220e94bf"
+    },
+    {
+      "asset_id": "trusted-gemstone-banner-3840x2160",
+      "file": "imagery/trusted-gemstone-banner-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original wide 16:9 high-definition premium visual: wide trusted gemstone still life with generous negative space and all stones complete. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "bea0e6c00942096bae67bfd763d258f9a832ee38cfa96dd1113a8579edc56292"
+    }
+  ]
+}

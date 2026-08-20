@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "page": "independent-verification",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury independent-verification website hero, 16:9, 4K-ready. Create entirely from scratch a large precision-cut deep-blue sapphire held by slim stainless-steel tweezers in sharp focus, with a professional gemological microscope softly out of focus behind. At right include a thin blank matte-black laboratory certificate card on a stand and a separate understated circular embossed gold seal, both completely free of text, letters, emblems, QR codes, checks, and brand marks. Ultra-realistic gemological laboratory product photography, objects center-right with black negative space left. No UI, typography, readable marks, logos, monograms, watermark, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "fbeb4594cf66a265b10e59bf54ebc780e4f8f614f5e90b3283c8ed8ff7e8aa71"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury independent-verification website hero, 16:9, 4K-ready. Create entirely from scratch a large precision-cut deep-blue sapphire held by slim stainless-steel tweezers in sharp focus, with a professional gemological microscope softly out of focus behind. At right include a thin blank matte-black laboratory certificate card on a stand and a separate understated circular embossed gold seal, both completely free of text, letters, emblems, QR codes, checks, and brand marks. Ultra-realistic gemological laboratory product photography, objects center-right with black negative space left. No UI, typography, readable marks, logos, monograms, watermark, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6ff3bdf27d5f0d2bcde6535124286d7f1a4da845c33002706631a408264e3af1"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury independent-verification website hero, 16:9, 4K-ready. Create entirely from scratch a large precision-cut deep-blue sapphire held by slim stainless-steel tweezers in sharp focus, with a professional gemological microscope softly out of focus behind. At right include a thin blank matte-black laboratory certificate card on a stand and a separate understated circular embossed gold seal, both completely free of text, letters, emblems, QR codes, checks, and brand marks. Ultra-realistic gemological laboratory product photography, objects center-right with black negative space left. No UI, typography, readable marks, logos, monograms, watermark, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "e5612aafb7348f32b4ec047db268ae48da7ef87a961df76dfafcd1eeb8824c0d"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury independent-verification website hero, 16:9, 4K-ready. Create entirely from scratch a large precision-cut deep-blue sapphire held by slim stainless-steel tweezers in sharp focus, with a professional gemological microscope softly out of focus behind. At right include a thin blank matte-black laboratory certificate card on a stand and a separate understated circular embossed gold seal, both completely free of text, letters, emblems, QR codes, checks, and brand marks. Ultra-realistic gemological laboratory product photography, objects center-right with black negative space left. No UI, typography, readable marks, logos, monograms, watermark, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "f669a2d055211001ab7c85961d2046211fb00a15693709b8c05736c05c741b7f"
+    },
+    {
+      "asset_id": "open-vault-gem-collection-3840x2160",
+      "file": "imagery/open-vault-gem-collection-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury scene. A large circular institutional vault door stands fully open in a dark charcoal chamber; centered inside on low black velvet plinths is a fully visible collection of loose faceted gemstones including ruby, sapphire, emerald, diamond and amethyst, with restrained warm-gold rim lighting and realistic reflections. Keep the complete vault doorway, door and gemstones inside frame with generous margins and negative space. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "d3c6caf50a5acc9496e57c298e16a27e33417b8d95e41ba62e2b48d10b8be7da"
+    }
+  ]
+}

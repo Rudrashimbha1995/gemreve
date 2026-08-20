@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1120" viewBox="0 0 1760 1120" role="img">
+  <title>Governance structure pyramid</title>
+  <path d="M380 100L530 300H230Z" fill="#0E1214" stroke="#D8BC77" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M214 330H546L650 520H110Z" fill="#0E1214" stroke="#D8BC77" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M100 550H660L760 760H20Z" fill="#0E1214" stroke="#D8BC77" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M50 790H710L800 1030H20Z" fill="#0E1214" stroke="#D8BC77" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M978 200a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M1150 200H1660" fill="none" stroke="#543A19" stroke-width="18" stroke-linecap="round"/>
+  <path d="M1050 272V312" fill="none" stroke="#543A19" stroke-width="6"/>
+  <path d="M978 425a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M1150 425H1660" fill="none" stroke="#543A19" stroke-width="18" stroke-linecap="round"/>
+  <path d="M1050 497V540" fill="none" stroke="#543A19" stroke-width="6"/>
+  <path d="M978 655a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M1150 655H1660" fill="none" stroke="#543A19" stroke-width="18" stroke-linecap="round"/>
+  <path d="M1050 727V782" fill="none" stroke="#543A19" stroke-width="6"/>
+  <path d="M978 910a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M1150 910H1660" fill="none" stroke="#543A19" stroke-width="18" stroke-linecap="round"/>
+</svg>

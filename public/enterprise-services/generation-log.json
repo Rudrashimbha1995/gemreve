@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "page": "enterprise-services",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: an enterprise-scale dark three-dimensional cube/network platform surrounded by gemstone and secure-infrastructure motifs, all unmarked and arranged center-right. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 16:9 desktop composition; subject group center-right, broad clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "73929a7ca2b99df8a33fa69ee1d4c3fc5eea7ff75d35a04605d1c0c6a4c14465"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: an enterprise-scale dark three-dimensional cube/network platform surrounded by gemstone and secure-infrastructure motifs, all unmarked and arranged center-right. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 4:3 tablet-landscape composition; subject group inset right, clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "1e9b2ad880addd7e86857d580e303574e84c23175caba757d30d5f1a81b5e10f"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: an enterprise-scale dark three-dimensional cube/network platform surrounded by gemstone and secure-infrastructure motifs, all unmarked and arranged center-right. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 3:4 tablet-portrait composition; subject group lower-middle, clean copy-safe space above; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "bea22e689d8460ebef6fea5bfb54ace199bd2e948275394703d6166020342293"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: an enterprise-scale dark three-dimensional cube/network platform surrounded by gemstone and secure-infrastructure motifs, all unmarked and arranged center-right. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 9:16 mobile composition; subjects fully contained in lower half, clean upper copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "30772ea21284dea647ea656eead4183bb1c7f49cd5a42881f368aa3c9faa71e1"
+    },
+    {
+      "asset_id": "network-sapphire-2048x2048",
+      "file": "imagery/network-sapphire-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: one deep-blue sapphire at the center of a precise abstract node network. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "cc09dda224969d99bda649be526b725c68802f96065108dd3a082d471b68b2f0"
+    }
+  ]
+}

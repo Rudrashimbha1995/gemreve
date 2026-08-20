@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none" color="#D9D9D9" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" role="img">
+  <title>Dashboard gauge tiles</title>
+  <rect x="7" y="7" width="21" height="21" rx="3"/><rect x="36" y="7" width="21" height="21" rx="3"/><rect x="7" y="36" width="21" height="21" rx="3"/><rect x="36" y="36" width="21" height="21" rx="3"/><path d="M12 21a7 7 0 0 1 11-6M18 18l5-5M42 21h9M42 43h9M42 50h6M13 43h9M13 50h6"/>
+</svg>

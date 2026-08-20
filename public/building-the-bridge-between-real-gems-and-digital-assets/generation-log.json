@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "page": "building-the-bridge-between-real-gems-and-digital-assets",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury website hero background, 16:9, 4K-ready. Create entirely from scratch as a standalone luxury gemstone still life: a large brilliant oval ruby surrounded by emerald, sapphire, amethyst, yellow sapphire and clear diamond on a black mineral-textured surface, with a precision gemological loupe at right and slim tweezers entering from the upper right. Keep the loupe plain and unbranded. Ultra-detailed cinematic luxury product photography, physically plausible facets and optics, objects center-right with broad black negative space left. No UI, typography, letters, logos, monograms, watermark, shield emblem, borders, labels, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "00a739b8a0595984955adb681111d71377bf999b33507bbacfede004996e2315"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury website hero background, 16:9, 4K-ready. Create entirely from scratch as a standalone luxury gemstone still life: a large brilliant oval ruby surrounded by emerald, sapphire, amethyst, yellow sapphire and clear diamond on a black mineral-textured surface, with a precision gemological loupe at right and slim tweezers entering from the upper right. Keep the loupe plain and unbranded. Ultra-detailed cinematic luxury product photography, physically plausible facets and optics, objects center-right with broad black negative space left. No UI, typography, letters, logos, monograms, watermark, shield emblem, borders, labels, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "4c60fbf1921b491dc844cabdeb5ddfda53c35a9c3c57acfa799df816b8accc82"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury website hero background, 16:9, 4K-ready. Create entirely from scratch as a standalone luxury gemstone still life: a large brilliant oval ruby surrounded by emerald, sapphire, amethyst, yellow sapphire and clear diamond on a black mineral-textured surface, with a precision gemological loupe at right and slim tweezers entering from the upper right. Keep the loupe plain and unbranded. Ultra-detailed cinematic luxury product photography, physically plausible facets and optics, objects center-right with broad black negative space left. No UI, typography, letters, logos, monograms, watermark, shield emblem, borders, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ba2f79cc917ec22651bbd6fe38f6fc6b1ae15f52efb527021ab3d83a429daa0f"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury website hero background, 16:9, 4K-ready. Create entirely from scratch as a standalone luxury gemstone still life: a large brilliant oval ruby surrounded by emerald, sapphire, amethyst, yellow sapphire and clear diamond on a black mineral-textured surface, with a precision gemological loupe at right and slim tweezers entering from the upper right. Keep the loupe plain and unbranded. Ultra-detailed cinematic luxury product photography, physically plausible facets and optics, objects center-right with broad black negative space left. No UI, typography, letters, logos, monograms, watermark, shield emblem, borders, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "81f547d78b75ddb4cf2c7bf962488d32efedd07a065fe3c7f400ee16dacfb4c2"
+    },
+    {
+      "asset_id": "swiss-matterhorn-3840x2160",
+      "file": "imagery/swiss-matterhorn-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic cinematic landscape. A pristine alpine valley at dawn with the Matterhorn fully visible in the distance, a single elegant flagpole on the right holding a clean Swiss national flag with its exact white cross on red field, dark evergreen foreground and subtle warm-gold sunlight. Premium institutional mood, black, charcoal, white, red and restrained gold palette. Compose with generous uncluttered negative space and keep every principal subject fully inside frame. No screenshot or reference pixels. No text, letters, numbers, UI, corporate logos, brand marks, watermarks, labels, QR codes, crests, badges, borders or frames; the Swiss national flag is the only deliberate symbol.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "0b768a9066dbd8e790fcb53048013949327d7e097c86bb0d94c33ffd027c4393"
+    },
+    {
+      "asset_id": "diamond-tweezers-2048x2048",
+      "file": "imagery/diamond-tweezers-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic gemological product image. A colorless brilliant-cut diamond is held at its girdle by one complete pair of slim stainless-steel precision tweezers, all fully contained over black stone with generous margins. Restrained warm-gold rim light and accurate optics. No hands, screenshot pixels, text, letters, numbers, UI, logos, marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "929e998971b7946a5d172fdbcd64f8d02446e31261141d018ed54791080ae885"
+    },
+    {
+      "asset_id": "institutional-vault-2048x2048",
+      "file": "imagery/institutional-vault-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic security image of one complete open circular black-and-gold institutional vault, fully contained in a dark charcoal chamber with warm interior glow and generous margins. No screenshot pixels, text, letters, numbers, UI, logos, marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "09289a661102996829d7112aad50cd89030e0907bfaae344290e17d24664b02d"
+    },
+    {
+      "asset_id": "smartphone-passport-2048x2048",
+      "file": "imagery/smartphone-passport-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic technology image of one complete unbranded smartphone standing on black stone, fully contained. Its screen shows only abstract blue-gold light and a photorealistic ruby glow, never UI. No screenshot pixels, text, letters, numbers, interface controls, logos, marks, watermarks, labels, QR codes, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "a494e5794ab80877acf7a15d2b3113af874d5582e6221fd4b7686358eea56d9e"
+    },
+    {
+      "asset_id": "blue-blockchain-network-3840x2160",
+      "file": "imagery/blue-blockchain-network-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition cinematic abstract technology image. A luminous cobalt-blue global blockchain network made of fine connected nodes and elegant light paths across a deep navy-to-black atmosphere, subtle three-dimensional depth, precise geometry, premium financial-infrastructure mood, restrained highlights and generous negative space. No literal interface panels. Keep the full network formation inside frame. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, charts, logos, brand marks, watermarks, labels, QR codes, icons, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "dac1ff61cddbf9f8d9e3ce0ac43c67ad53cdc4e3824847c8d0f6e7224b8c7939"
+    },
+    {
+      "asset_id": "jewelry-box-ruby-2048x2048",
+      "file": "imagery/jewelry-box-ruby-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product image of one fully open black velvet jewelry presentation box holding one faceted ruby, entirely contained over black stone with generous margins and warm-gold rim light. No screenshot pixels, text, letters, numbers, UI, logos, marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "3780310f091a0cbbf3cccdf420932ca1756578607b093fbfa49cc89cc2f69cc0"
+    },
+    {
+      "asset_id": "gem-cluster-banner-3840x2160",
+      "file": "imagery/gem-cluster-banner-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury banner image. Arrange a fully visible cluster of loose faceted gemstones—ruby, sapphire, emerald, diamond, amethyst and aquamarine—across low matte-black stone plinths, with every stone separated enough to read cleanly. Deep black studio, restrained warm-gold rim light, premium gemological photography, wide composition with generous negative space and all objects fully inside frame. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b3d62230e851716f792c481bf19a15f532a8f5ede00b5e92f7773dbb2615e289"
+    }
+  ]
+}

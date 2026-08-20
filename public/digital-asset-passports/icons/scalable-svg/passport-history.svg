@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none" color="#D89727" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" role="img">
+  <title>History clock with reverse arc</title>
+  <circle cx="34" cy="34" r="21"/><path d="M34 20v15l10 6M17 13H7v10M8 22C14 8 31 3 45 10"/>
+</svg>

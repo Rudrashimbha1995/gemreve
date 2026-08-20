@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "THE FUTURE OF GEMSTONE ASSET INFRASTRUCTURE",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#02070A",
+      "rgb": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#071418",
+      "rgb": [
+        7,
+        20,
+        24
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#121B26",
+      "rgb": [
+        18,
+        27,
+        38
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#3F3121",
+      "rgb": [
+        63,
+        49,
+        33
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#DB9840",
+      "rgb": [
+        219,
+        152,
+        64
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#DB9840",
+      "rgb": [
+        219,
+        152,
+        64
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#B47A38",
+      "rgb": [
+        180,
+        122,
+        56
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#E6DFCD",
+      "rgb": [
+        230,
+        223,
+        205
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#A89D91",
+      "rgb": [
+        168,
+        157,
+        145
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#1B7565",
+      "rgb": [
+        27,
+        117,
+        101
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#940222",
+      "rgb": [
+        148,
+        2,
+        34
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

@@ -1,0 +1,14 @@
+:root {
+  --gr-background: #03080A;
+  --gr-surface: #091317;
+  --gr-surface-elevated: #171D23;
+  --gr-border: #4F3112;
+  --gr-gold: #91714B;
+  --gr-gold-bright: #D8C09D;
+  --gr-accent: #91714B;
+  --gr-text-primary: #D8C09D;
+  --gr-text-muted: #729F98;
+  --gr-success: #50807B;
+  --gr-danger: #8D5A1E;
+  --gr-ui-bright: #D8BC77;
+}

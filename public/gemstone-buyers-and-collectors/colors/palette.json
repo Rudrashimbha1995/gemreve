@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "GEMSTONE BUYERS AND COLLECTORS",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#020609",
+      "rgb": [
+        2,
+        6,
+        9
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#0B1419",
+      "rgb": [
+        11,
+        20,
+        25
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#161D21",
+      "rgb": [
+        22,
+        29,
+        33
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#5A4121",
+      "rgb": [
+        90,
+        65,
+        33
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#93734B",
+      "rgb": [
+        147,
+        115,
+        75
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#DAC4A7",
+      "rgb": [
+        218,
+        196,
+        167
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#93734B",
+      "rgb": [
+        147,
+        115,
+        75
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#DAC4A7",
+      "rgb": [
+        218,
+        196,
+        167
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#96A19B",
+      "rgb": [
+        150,
+        161,
+        155
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#6D817E",
+      "rgb": [
+        109,
+        129,
+        126
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#975A16",
+      "rgb": [
+        151,
+        90,
+        22
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

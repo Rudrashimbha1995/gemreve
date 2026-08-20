@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "page": "whitepaper",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: one thick upright completely blank black leather-bound book beside a matching open book with entirely blank charcoal pages, with six gemstones and subtle blue-gold network atmosphere. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 16:9 desktop composition; subject group center-right, broad clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "aa9015bdf4c210c1fb9e21da4396fec3307e37911edd2d0b83d262839f4c8160"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: one thick upright completely blank black leather-bound book beside a matching open book with entirely blank charcoal pages, with six gemstones and subtle blue-gold network atmosphere. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 4:3 tablet-landscape composition; subject group inset right, clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b2b3688f4683e843378cb3af793cef0260e86bfb5847a8095b81423b3abc084f"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: one thick upright completely blank black leather-bound book beside a matching open book with entirely blank charcoal pages, with six gemstones and subtle blue-gold network atmosphere. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 3:4 tablet-portrait composition; subject group lower-middle, clean copy-safe space above; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6b601c214a9ac5dc3e1530efdffc4bbf4e5a08ebab604fdf79d5947ff82767fc"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: one thick upright completely blank black leather-bound book beside a matching open book with entirely blank charcoal pages, with six gemstones and subtle blue-gold network atmosphere. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 9:16 mobile composition; subjects fully contained in lower half, clean upper copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6c9c7385e7031c37d9cc6333722be23e0beb25462efb46f9fb9ce9c285c02853"
+    },
+    {
+      "asset_id": "global-network-map-3840x2160",
+      "file": "imagery/global-network-map-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original wide 16:9 high-definition premium visual: wide text-free gold global network map on dark mineral texture. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no readable text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "9c78ed7629ddccf88f98944b3f3e0f58ec87e1284c6d6c17a0c8dcd9dab6bc09"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="520" viewBox="0 0 2300 520" role="img">
+  <title>Early participation five-node timeline</title>
+  <path d="M160 190H2140" fill="none" stroke="#4E3519" stroke-width="8"/>
+  <path d="M88 190a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#07121B" stroke="#D8BC77" stroke-width="10"/>
+  <path d="M160 278v62" fill="none" stroke="#4E3519" stroke-width="14" stroke-linecap="round"/>
+  <path d="M398 190a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#D8BC77" stroke="none"/>
+  <path d="M583 190a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#07121B" stroke="#D8BC77" stroke-width="10"/>
+  <path d="M655 278v62" fill="none" stroke="#4E3519" stroke-width="14" stroke-linecap="round"/>
+  <path d="M893 190a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#D8BC77" stroke="none"/>
+  <path d="M1078 190a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#07121B" stroke="#D8BC77" stroke-width="10"/>
+  <path d="M1150 278v62" fill="none" stroke="#4E3519" stroke-width="14" stroke-linecap="round"/>
+  <path d="M1388 190a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#D8BC77" stroke="none"/>
+  <path d="M1573 190a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#07121B" stroke="#D8BC77" stroke-width="10"/>
+  <path d="M1645 278v62" fill="none" stroke="#4E3519" stroke-width="14" stroke-linecap="round"/>
+  <path d="M1883 190a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#D8BC77" stroke="none"/>
+  <path d="M2068 190a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#07121B" stroke="#D8BC77" stroke-width="10"/>
+  <path d="M2140 278v62" fill="none" stroke="#4E3519" stroke-width="14" stroke-linecap="round"/>
+</svg>

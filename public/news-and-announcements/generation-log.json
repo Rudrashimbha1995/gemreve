@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "page": "news-and-announcements",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury news website hero background, 16:9, 4K-ready. Create entirely from scratch a cluster of faceted ruby, emerald, sapphire, amethyst, yellow gemstone and clear diamonds beside a refined black-and-gold shield sculpture and an uncapped luxury black fountain pen with gold trim. The shield may hold four jewel-colored stones but its center is blank and contains no letters, symbols, heraldry, or logo. The pen is unmarked. Editorial luxury product photography, objects center-right with black negative space left. No UI, typography, logos, monograms, watermark, labels, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "82698ac4668cc29873cffa2ea4b30b3d0e5439853606833f6733fc188d2509ff"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury news website hero background, 16:9, 4K-ready. Create entirely from scratch a cluster of faceted ruby, emerald, sapphire, amethyst, yellow gemstone and clear diamonds beside a refined black-and-gold shield sculpture and an uncapped luxury black fountain pen with gold trim. The shield may hold four jewel-colored stones but its center is blank and contains no letters, symbols, heraldry, or logo. The pen is unmarked. Editorial luxury product photography, objects center-right with black negative space left. No UI, typography, logos, monograms, watermark, labels, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "fa0ab876b0482a24fe03b8e939439478cd79902802db8c7666c28db03489e196"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury news website hero background, 16:9, 4K-ready. Create entirely from scratch a cluster of faceted ruby, emerald, sapphire, amethyst, yellow gemstone and clear diamonds beside a refined black-and-gold shield sculpture and an uncapped luxury black fountain pen with gold trim. The shield may hold four jewel-colored stones but its center is blank and contains no letters, symbols, heraldry, or logo. The pen is unmarked. Editorial luxury product photography, objects center-right with black negative space left. No UI, typography, logos, monograms, watermark, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "68565b517a0b8a4416a808e0a177a78d97c01d1dd30bc177000205aa49fdcb1d"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury news website hero background, 16:9, 4K-ready. Create entirely from scratch a cluster of faceted ruby, emerald, sapphire, amethyst, yellow gemstone and clear diamonds beside a refined black-and-gold shield sculpture and an uncapped luxury black fountain pen with gold trim. The shield may hold four jewel-colored stones but its center is blank and contains no letters, symbols, heraldry, or logo. The pen is unmarked. Editorial luxury product photography, objects center-right with black negative space left. No UI, typography, logos, monograms, watermark, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "1cf7326834eb3b9a39fca5304fed2efd6dc66a534f31f1e22576df75541a4702"
+    },
+    {
+      "asset_id": "globe-network-3840x2160",
+      "file": "imagery/globe-network-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition cinematic technology image. A fully visible translucent digital globe floating above a dark black pedestal, built from fine blue and warm-gold particles and network arcs, with subtle global connection trails in a deep navy-black environment. Premium institutional financial mood, realistic volumetric light, generous negative space, globe fully contained. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, maps with labels, charts, logos, brand marks, watermarks, labels, QR codes, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "2db31e8fcc9824736607d2ad044299d15b7332ddca3f778bde39b3a2f9855627"
+    },
+    {
+      "asset_id": "handshake-3840x2160",
+      "file": "imagery/handshake-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic commercial image. Show exactly two complete human hand-and-short-forearm forms performing one central handshake, with each form visibly ending at a neat tailored charcoal sleeve cuff opening. Both complete forms—from their visible sleeve-end openings through wrists, palms and every fingertip—must be small, centered, and fully contained within the middle 65% of the frame, leaving at least 15% uninterrupted dark margin on the left, right, top and bottom. No arm enters from an edge. Deep black premium studio, soft warm-gold rim light, realistic anatomy and skin texture. No screenshot or reference pixels. Nothing touches an edge; no cropping. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watches, jewelry, watermarks, labels, QR codes, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "d54f04c7c4638e0ff7ab6487245b7a6bf48e0e8e20df6eae2bff4857c6512712"
+    },
+    {
+      "asset_id": "institutional-vault-2048x2048",
+      "file": "imagery/institutional-vault-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic security image of one complete open circular black-and-gold institutional vault, fully contained in a dark charcoal chamber with warm interior glow and generous margins. No screenshot pixels, text, letters, numbers, UI, logos, marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "09289a661102996829d7112aad50cd89030e0907bfaae344290e17d24664b02d"
+    },
+    {
+      "asset_id": "two-mobile-devices-3840x2160",
+      "file": "imagery/two-mobile-devices-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic technology image. Two complete premium unbranded smartphones stand upright at slight opposing angles on a dark reflective surface, fully visible and fully contained with generous margins. The left screen contains only an abstract soft cobalt-to-black gradient with scattered gold light particles and a small photorealistic round blue sapphire near the bottom; the right screen contains only an abstract deep-black-to-cobalt gradient with scattered gold particles and a small photorealistic round red ruby near the bottom. No geometric emblems, no interface components, no icon-like shapes. Deep navy-to-black studio, restrained warm-gold rim light. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, charts, QR codes, logos, brand marks, monograms, watermarks, labels, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "c1fbd280517d8f888d512d97b4e1b48698d9db21676afe3237362d83ca3ec4fe"
+    },
+    {
+      "asset_id": "swiss-matterhorn-3840x2160",
+      "file": "imagery/swiss-matterhorn-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic cinematic landscape. A pristine alpine valley at dawn with the Matterhorn fully visible in the distance, a single elegant flagpole on the right holding a clean Swiss national flag with its exact white cross on red field, dark evergreen foreground and subtle warm-gold sunlight. Premium institutional mood, black, charcoal, white, red and restrained gold palette. Compose with generous uncluttered negative space and keep every principal subject fully inside frame. No screenshot or reference pixels. No text, letters, numbers, UI, corporate logos, brand marks, watermarks, labels, QR codes, crests, badges, borders or frames; the Swiss national flag is the only deliberate symbol.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "0b768a9066dbd8e790fcb53048013949327d7e097c86bb0d94c33ffd027c4393"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "Gemstone Tokenization",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#020709",
+      "rgb": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#09101B",
+      "rgb": [
+        9,
+        16,
+        27
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#0B1A2F",
+      "rgb": [
+        11,
+        26,
+        47
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#4C3C22",
+      "rgb": [
+        76,
+        60,
+        34
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#C48C32",
+      "rgb": [
+        196,
+        140,
+        50
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#C48C32",
+      "rgb": [
+        196,
+        140,
+        50
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#C48C32",
+      "rgb": [
+        196,
+        140,
+        50
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#DCCBA6",
+      "rgb": [
+        220,
+        203,
+        166
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#749E98",
+      "rgb": [
+        116,
+        158,
+        152
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#749E98",
+      "rgb": [
+        116,
+        158,
+        152
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#9B6112",
+      "rgb": [
+        155,
+        97,
+        18
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="144" viewBox="0 0 2400 144" role="img">
+  <title>Section heading divider</title>
+  <path d="M48 72H1040M1360 72H2352" fill="none" stroke="#D8BC77" stroke-width="4" stroke-opacity=".65"/>
+  <path d="m1200 52 20 20-20 20-20-20Z" fill="#D8BC77"/>
+</svg>

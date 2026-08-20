@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "page": "resources",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a curated knowledge-library still life with blank black books, a blank dark-screen tablet, an unbranded pen and six loose gemstones against a restrained blue node network. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 16:9 desktop composition; subject group center-right, broad clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "91b089bac43b9e9c20117330cf70ae8bbe6dfa7ee2b16afe8434eb5cb687c5aa"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a curated knowledge-library still life with blank black books, a blank dark-screen tablet, an unbranded pen and six loose gemstones against a restrained blue node network. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 4:3 tablet-landscape composition; subject group inset right, clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "2f592a2f7a71f1aedc84aba4d7c1ff536b612ed7de488d41bbd1abbefeb81349"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a curated knowledge-library still life with blank black books, a blank dark-screen tablet, an unbranded pen and six loose gemstones against a restrained blue node network. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 3:4 tablet-portrait composition; subject group lower-middle, clean copy-safe space above; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "75bf1f9047ae04e437864f156955fe8521d28a327de543dec48a2be2058d5a02"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a curated knowledge-library still life with blank black books, a blank dark-screen tablet, an unbranded pen and six loose gemstones against a restrained blue node network. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 9:16 mobile composition; subjects fully contained in lower half, clean upper copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "70d25ce22cf364053482c81485b3e92de85232e3f00952b1292d9d45d706e47b"
+    },
+    {
+      "asset_id": "library-whitepaper-book-2048x2048",
+      "file": "imagery/library-whitepaper-book-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: one complete blank black book with a thin teal geometric border beside a clear diamond. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no readable text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "393079fe70e3697c1b8539e47fa5bcc53039ee258b9cb82c1d0fb5d84384d7f5"
+    },
+    {
+      "asset_id": "library-industry-gemstones-2048x2048",
+      "file": "imagery/library-industry-gemstones-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: five complete colored gemstones in a gemological workbench setting. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no readable text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "642e4d0adb7e6e83b210c940eefc2e5d0797e489b44e67472d09c6352e0c60f0"
+    },
+    {
+      "asset_id": "library-tokenization-cubes-2048x2048",
+      "file": "imagery/library-tokenization-cubes-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: complete array of connected translucent teal tokenization cubes on a black platform. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no readable text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "819269d967a79be7764dc9aa6198a8279e29328b0f353e2cc7aff9c8b76d62c9"
+    },
+    {
+      "asset_id": "library-webinar-laptop-2048x2048",
+      "file": "imagery/library-webinar-laptop-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: one complete unbranded laptop with a completely blank dark screen on a premium desk. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no readable text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "90363bae9ef993ac1263196cb0b3ff25a290461818f28546261597ca7a57414b"
+    },
+    {
+      "asset_id": "library-compliance-scales-2048x2048",
+      "file": "imagery/library-compliance-scales-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: one fully visible balanced antique-gold scale on a dark base. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no readable text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "2791902021741dbe031b860a16c434d986c5406cca22d09689003f29a236f290"
+    },
+    {
+      "asset_id": "library-fact-sheet-jewel-compass-2048x2048",
+      "file": "imagery/library-fact-sheet-jewel-compass-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: one fully visible circular gold jewel compass with a clear diamond center. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no readable text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "adeeb96cccc7b70c4fda7dd5600edd0095b11fd8cb373524a10f391177cfaf07"
+    }
+  ]
+}

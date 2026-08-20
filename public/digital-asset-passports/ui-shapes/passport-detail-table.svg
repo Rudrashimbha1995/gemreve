@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1408" viewBox="0 0 1920 1408" role="img">
+  <title>key-value table geometry</title>
+  <rect x="4" y="4" width="1912" height="1400" rx="24" fill="#091218" stroke="#443115" stroke-width="8"/>
+  <path d="M4 176H1916" stroke="#D8BC77" stroke-width="6"/>
+  <path d="M4 352H1916" stroke="#443115" stroke-width="6"/>
+  <path d="M4 528H1916" stroke="#443115" stroke-width="6"/>
+  <path d="M4 704H1916" stroke="#443115" stroke-width="6"/>
+  <path d="M4 880H1916" stroke="#443115" stroke-width="6"/>
+  <path d="M4 1056H1916" stroke="#443115" stroke-width="6"/>
+  <path d="M4 1232H1916" stroke="#443115" stroke-width="6"/>
+  <path d="M960 4V1404" stroke="#443115" stroke-width="6"/>
+</svg>

@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "page": "physical-redemption",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury physical-redemption website hero, 16:9, 4K-ready. Create entirely from scratch a massive circular black-and-gold institutional vault open in the background with secure compartments. In front, a vivid oval ruby rests alone on a compact black velvet presentation platform atop a matte-black rectangular pedestal with subtle gold edge trim and blank front face. Cinematic photorealistic luxury product visualization, ruby and vault center-right with broad black negative space left. No UI, typography, logos, letters, monograms, watermark, plaque text, labels, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "78da835492ddcb0303aa17372148b7a03e5d9c945e7aa8ff9563585ad346ff61"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury physical-redemption website hero, 16:9, 4K-ready. Create entirely from scratch a massive circular black-and-gold institutional vault open in the background with secure compartments. In front, a vivid oval ruby rests alone on a compact black velvet presentation platform atop a matte-black rectangular pedestal with subtle gold edge trim and blank front face. Cinematic photorealistic luxury product visualization, ruby and vault center-right with broad black negative space left. No UI, typography, logos, letters, monograms, watermark, plaque text, labels, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b0d1ebc1f50e38077a9a4c0dbd104cb34c036f3fbfbbdd1f44f4e6b5bfd7aad8"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury physical-redemption website hero, 16:9, 4K-ready. Create entirely from scratch a massive circular black-and-gold institutional vault open in the background with secure compartments. In front, a vivid oval ruby rests alone on a compact black velvet presentation platform atop a matte-black rectangular pedestal with subtle gold edge trim and blank front face. Cinematic photorealistic luxury product visualization, ruby and vault center-right with broad black negative space left. No UI, typography, logos, letters, monograms, watermark, plaque text, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "af7f7d2507f072894cdb87bc655b0b4e7032374535161e61bbf310ccf7cdd9c6"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury physical-redemption website hero, 16:9, 4K-ready. Create entirely from scratch a massive circular black-and-gold institutional vault open in the background with secure compartments. In front, a vivid oval ruby rests alone on a compact black velvet presentation platform atop a matte-black rectangular pedestal with subtle gold edge trim and blank front face. Cinematic photorealistic luxury product visualization, ruby and vault center-right with broad black negative space left. No UI, typography, logos, letters, monograms, watermark, plaque text, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "e6d011aac468a16b7bb03a7ffa781c31cb8a8d561bdcd44aeb66c5c02aa17acb"
+    },
+    {
+      "asset_id": "receive-kit-3840x2160",
+      "file": "imagery/receive-kit-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury fulfillment scene. On a dark stone table place one fully open black presentation case containing a faceted ruby, one completely blank cream certificate card, and one completely blank dark digital-passport card with a subtle featureless gold rim. Include only these objects, all fully visible and fully contained with generous margins. Deep black background, restrained warm-gold light, premium Swiss gem-custody mood. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, QR codes, logos, brand marks, monograms, seals, crests, watermarks, labels, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "65c3288fab05454dd89468289f0b68a87ffb27c63713f93b138a28c55972675a"
+    },
+    {
+      "asset_id": "packaging-box-2048x2048",
+      "file": "imagery/packaging-box-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury packaging image of one fully open matte-black protective shipping box with fitted blank black insert, gold edge detail and no contents, fully contained. No screenshot pixels, text, letters, numbers, UI, logos, marks, watermarks, labels, QR codes, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "3cf587a80fb27ae69e689d3a800523b2b06de8f4925f49dcb95c8e210104cd5f"
+    },
+    {
+      "asset_id": "gems-shield-banner-3840x2160",
+      "file": "imagery/gems-shield-banner-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury security banner. A fully visible group of loose faceted ruby, sapphire, emerald and diamond sits on low matte-black stone plinths beside one large simple warm-gold shield outline. The shield has a completely blank center and smooth unmarked surface, with no crest or symbol. Deep black environment, restrained warm-gold rim light, wide balanced composition, all subjects fully contained with generous margins. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, QR codes, logos, brand marks, monograms, seals, crests, watermarks, labels, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "f1453a4aeac61a451c5ebc905b1a17717ecea55fb22f4db4a9fdb7dc71840542"
+    }
+  ]
+}

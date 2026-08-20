@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "natural-rough-aquamarine",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "hero-desktop",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: desktop hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 responsive hero for Natural Rough Aquamarine.\nScene/subject: a complete curated group of rough pale sky-blue aquamarine beryl prisms and translucent chunks with growth lines, veils and cream pegmatite matrix, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: wide cinematic layout; primary mineral subject right of center with generous dark negative space on the left for heading and CTA.\nLighting: restrained #58D8EA edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "060677d3e41168371126fc919ebdb77210243c9e532706d74e5a7729074c10bb"
+    },
+    {
+      "asset_id": "hero-mobile",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: mobile hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2160x3840 responsive hero for Natural Rough Aquamarine.\nScene/subject: a complete curated group of rough pale sky-blue aquamarine beryl prisms and translucent chunks with growth lines, veils and cream pegmatite matrix, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: tall mobile layout; subject centered around the lower-middle with ample dark space above and every edge fully visible.\nLighting: restrained #58D8EA edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ef8aa2bf99ec6412d57f03a92cd9bbd6b7589dbc960c7c326f4a03f823577281"
+    },
+    {
+      "asset_id": "hero-tablet-landscape",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-landscape hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2732x2048 responsive hero for Natural Rough Aquamarine.\nScene/subject: a complete curated group of rough pale sky-blue aquamarine beryl prisms and translucent chunks with growth lines, veils and cream pegmatite matrix, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: landscape tablet layout; subject placed lower-right with clear upper-left copy space and all objects fully framed.\nLighting: restrained #58D8EA edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "1331e612b1e54e361a13bc047c44f2fe741763dc4901acd4960206abc2e27733"
+    },
+    {
+      "asset_id": "hero-tablet-portrait",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-portrait hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2732 responsive hero for Natural Rough Aquamarine.\nScene/subject: a complete curated group of rough pale sky-blue aquamarine beryl prisms and translucent chunks with growth lines, veils and cream pegmatite matrix, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: portrait tablet layout; subject occupies the lower-middle field with a deep vertical copy-safe zone above.\nLighting: restrained #58D8EA edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "baacd20d7a09afd85e454d27c6ad7acaaed055c657ff1dcc9da628d65b45dc49"
+    },
+    {
+      "asset_id": "about-material",
+      "file": "imagery/about-rough-lineup.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square editorial mineral section photograph generated from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 detailed specimen lineup of natural rough aquamarine.\nScene/subject: six complete specimens matching this material—rough pale sky-blue aquamarine beryl prisms and translucent chunks with growth lines, veils and cream pegmatite matrix—arranged in an orderly museum-study composition on matte near-black slate, showing varied size, orientation, fracture face and mineral texture.\nStyle: ultra-photorealistic mineralogical macro photography, geologically credible surfaces.\nComposition: balanced square, all specimens fully visible with clean padding.\nLighting: soft overhead light with restrained #58D8EA edge illumination.\nConstraints: rough unpolished specimens only; no text, labels, UI, logos, watermark, certificates, hands, tools, jewelry, extra mineral species or clipped stones.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "e60780d24fab8d9b0e21b488ed627dc9127b84f1c2e28776455b208e914d21f0"
+    },
+    {
+      "asset_id": "secure-custody",
+      "file": "imagery/custody-vault-with-rough-stones.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: wide secure-custody mineral section photograph generated from scratch\nInput image: Image 1 is only a page-level palette and subject reference. Create a wholly new image; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 cinematic secure custody scene for natural rough aquamarine.\nScene/subject: dark bank-grade vault with a thick open circular steel door; foreground black archival presentation case holding six complete specimens matching this material—rough pale sky-blue aquamarine beryl prisms and translucent chunks with growth lines, veils and cream pegmatite matrix—in separate unbranded compartments.\nStyle: ultra-photorealistic architectural and mineral product photography.\nComposition: wide, case lower right, vault door left background, generous dark negative space; every stone and case edge fully in frame.\nLighting: restrained #58D8EA security accents and neutral case light.\nConstraints: rough unpolished specimens only; no text, labels, numbers, UI, logos, watermarks, people, money, weapons, jewelry or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "8104c1c4872c482f15bec4f95199ec48b1beec1161710ccc07a054d276e6b01c"
+    }
+  ]
+}

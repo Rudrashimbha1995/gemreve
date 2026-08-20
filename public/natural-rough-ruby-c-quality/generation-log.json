@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "natural-rough-ruby-c-quality",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "hero-desktop",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: desktop hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 responsive hero for Natural Rough Ruby — C Quality.\nScene/subject: a complete curated group of commercial-grade rough ruby corundum chunks in opaque crimson, burgundy and rose-red with abundant tan matrix and fractures, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: wide cinematic layout; primary mineral subject right of center with generous dark negative space on the left for heading and CTA.\nLighting: restrained #F02D4A edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ba4b85b47a3b1ca962d28c788ce134a34d4953f45c3d7698880e164f04557fdd"
+    },
+    {
+      "asset_id": "hero-mobile",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: mobile hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2160x3840 responsive hero for Natural Rough Ruby — C Quality.\nScene/subject: a complete curated group of commercial-grade rough ruby corundum chunks in opaque crimson, burgundy and rose-red with abundant tan matrix and fractures, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: tall mobile layout; subject centered around the lower-middle with ample dark space above and every edge fully visible.\nLighting: restrained #F02D4A edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "5764d3cc949f5ee589331ae704380715577799850e583812c8a9271c7e27a14c"
+    },
+    {
+      "asset_id": "hero-tablet-landscape",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-landscape hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2732x2048 responsive hero for Natural Rough Ruby — C Quality.\nScene/subject: a complete curated group of commercial-grade rough ruby corundum chunks in opaque crimson, burgundy and rose-red with abundant tan matrix and fractures, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: landscape tablet layout; subject placed lower-right with clear upper-left copy space and all objects fully framed.\nLighting: restrained #F02D4A edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "fe4941a8a2f073342e6c51d52c32f5ee7d9ca817c6c2170d10a659b416596622"
+    },
+    {
+      "asset_id": "hero-tablet-portrait",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-portrait hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2732 responsive hero for Natural Rough Ruby — C Quality.\nScene/subject: a complete curated group of commercial-grade rough ruby corundum chunks in opaque crimson, burgundy and rose-red with abundant tan matrix and fractures, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: portrait tablet layout; subject occupies the lower-middle field with a deep vertical copy-safe zone above.\nLighting: restrained #F02D4A edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "a24de50cc7acd44d9e28eedf6d87270361b48f5863b6a844a83387eae0c059ba"
+    },
+    {
+      "asset_id": "about-material",
+      "file": "imagery/about-rough-lineup.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square editorial mineral section photograph generated from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 detailed specimen lineup of natural rough ruby — c quality.\nScene/subject: six complete specimens matching this material—commercial-grade rough ruby corundum chunks in opaque crimson, burgundy and rose-red with abundant tan matrix and fractures—arranged in an orderly museum-study composition on matte near-black slate, showing varied size, orientation, fracture face and mineral texture.\nStyle: ultra-photorealistic mineralogical macro photography, geologically credible surfaces.\nComposition: balanced square, all specimens fully visible with clean padding.\nLighting: soft overhead light with restrained #F02D4A edge illumination.\nConstraints: rough unpolished specimens only; no text, labels, UI, logos, watermark, certificates, hands, tools, jewelry, extra mineral species or clipped stones.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6224313b4cf2ef17cd39f8efc0386357be7a92ee5e49efbf8f081890b9227e7d"
+    },
+    {
+      "asset_id": "secure-custody",
+      "file": "imagery/custody-vault-with-rough-stones.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: wide secure-custody mineral section photograph generated from scratch\nInput image: Image 1 is only a page-level palette and subject reference. Create a wholly new image; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 cinematic secure custody scene for natural rough ruby — c quality.\nScene/subject: dark bank-grade vault with a thick open circular steel door; foreground black archival presentation case holding six complete specimens matching this material—commercial-grade rough ruby corundum chunks in opaque crimson, burgundy and rose-red with abundant tan matrix and fractures—in separate unbranded compartments.\nStyle: ultra-photorealistic architectural and mineral product photography.\nComposition: wide, case lower right, vault door left background, generous dark negative space; every stone and case edge fully in frame.\nLighting: restrained #F02D4A security accents and neutral case light.\nConstraints: rough unpolished specimens only; no text, labels, numbers, UI, logos, watermarks, people, money, weapons, jewelry or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "4245ff2a293d841d9873b571cb82eefe9c6ba46328e90cf4d549b40cbaeb3c33"
+    }
+  ]
+}

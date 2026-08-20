@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2732" height="2048" viewBox="0 0 2732 2048" role="img">
+  <title>tablet-landscape hero readability overlay</title>
+  <defs><linearGradient id="hero-fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#02070A" stop-opacity=".92"/><stop offset=".58" stop-color="#02070A" stop-opacity=".38"/><stop offset="1" stop-color="#02070A" stop-opacity=".08"/></linearGradient></defs>
+  <rect width="2732" height="2048" fill="url(#hero-fade)"/>
+</svg>

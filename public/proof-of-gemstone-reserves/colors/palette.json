@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "Proof of Gemstone Reserves",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#020709",
+      "rgb": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#0B131A",
+      "rgb": [
+        11,
+        19,
+        26
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#1A1C1D",
+      "rgb": [
+        26,
+        28,
+        29
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#43331B",
+      "rgb": [
+        67,
+        51,
+        27
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#A8844B",
+      "rgb": [
+        168,
+        132,
+        75
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#D2B588",
+      "rgb": [
+        210,
+        181,
+        136
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#A8844B",
+      "rgb": [
+        168,
+        132,
+        75
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#8F9A96",
+      "rgb": [
+        143,
+        154,
+        150
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#8F9A96",
+      "rgb": [
+        143,
+        154,
+        150
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#586B65",
+      "rgb": [
+        88,
+        107,
+        101
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#955F10",
+      "rgb": [
+        149,
+        95,
+        16
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "page": "enterprise-tokenization-services",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a premium matte-black square computer processor with a plain unmarked gold-beveled top and cool cyan underglow, surrounded by loose gemstones on a black circuit board. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 16:9 desktop composition; subject group center-right, broad clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "bc85f8eef518da93fa3f4eb1116a0813b26174ac2dd2d3228a03652decf977cc"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a premium matte-black square computer processor with a plain unmarked gold-beveled top and cool cyan underglow, surrounded by loose gemstones on a black circuit board. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 4:3 tablet-landscape composition; subject group inset right, clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "bf4de9bf26e4577fd070f2de1847e577e85dd4e330a08ebbb5145b8441c5b539"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a premium matte-black square computer processor with a plain unmarked gold-beveled top and cool cyan underglow, surrounded by loose gemstones on a black circuit board. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 3:4 tablet-portrait composition; subject group lower-middle, clean copy-safe space above; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "09bf93d4ef9ca94efe86efee7c405faf795a93f7c1919aec29e342b875ab6686"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: a premium matte-black square computer processor with a plain unmarked gold-beveled top and cool cyan underglow, surrounded by loose gemstones on a black circuit board. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 9:16 mobile composition; subjects fully contained in lower half, clean upper copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "105d1f306da401ba0a325c6a724b94089eb2a6ef4ab7d10a141f77b36e3b0ade"
+    },
+    {
+      "asset_id": "tokenization-cube-platform-2048x2048",
+      "file": "imagery/tokenization-cube-platform-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: text-free isometric tokenization cube platform with clear teal and gold layers. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "d9c9c90845ed37ccaeb7572477d37a13d6ca1c47cbf8759ed29e5f5d10d42559"
+    },
+    {
+      "asset_id": "gallery-precious-gemstones-2048x2048",
+      "file": "imagery/gallery-precious-gemstones-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: assortment of complete precious gemstones on black stone. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "5381b2a9175703b2d6aca4d229a2a163262c5c34cb494290795f446193247c29"
+    },
+    {
+      "asset_id": "gallery-minerals-raw-materials-2048x2048",
+      "file": "imagery/gallery-minerals-raw-materials-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: curated mineral and raw-material specimens fully visible. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ffada2f2f47f03b63b702814d845d68df58942a6f9a77dbe63b31c1abdf2b73e"
+    },
+    {
+      "asset_id": "gallery-precious-metals-2048x2048",
+      "file": "imagery/gallery-precious-metals-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: three clean unmarked gold bars stacked with full edges visible. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "38e7d553fb79903b59cc403e693bf22be8d7a97b8c5b8edd524aad68eccccfda"
+    },
+    {
+      "asset_id": "gallery-luxury-watch-2048x2048",
+      "file": "imagery/gallery-luxury-watch-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: one complete unbranded black luxury wristwatch on dark mineral rock. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "178bbe816f17acdb0ac132668445f6cbd8d08ab0f0a7855f352d4bdddcb21047"
+    },
+    {
+      "asset_id": "gallery-fine-art-2048x2048",
+      "file": "imagery/gallery-fine-art-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: original classical-style portrait painting in one complete ornate gold frame. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "98c39f5f1b707d0f92b9088d7ba6ebc0de8611bb94104632a062d13d5c50e596"
+    },
+    {
+      "asset_id": "gallery-real-estate-2048x2048",
+      "file": "imagery/gallery-real-estate-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: premium modern institutional building at blue hour with no signage. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "96b55cfa30d88555bf088fbed08c84dcdef2afad6de043c94a4ed3e50684edbf"
+    },
+    {
+      "asset_id": "gallery-infrastructure-energy-2048x2048",
+      "file": "imagery/gallery-infrastructure-energy-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: clean wind-energy landscape with five fully visible turbines. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "5dc2aaaa61b7009d03b3a38e1742712d406690a46557220620aaf755b72cc2ee"
+    }
+  ]
+}

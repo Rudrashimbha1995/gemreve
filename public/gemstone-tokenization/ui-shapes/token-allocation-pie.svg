@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img">
+  <title>Token allocation donut</title>
+  <path d="M523.52 212.22A300 300 0 1 1 345.11 761.30" fill="none" stroke="#749E98" stroke-width="170"/>
+  <path d="M326.48 747.76A300 300 0 0 1 212.22 523.52" fill="none" stroke="#C48C32" stroke-width="170"/>
+  <path d="M212.22 500.48A300 300 0 0 1 262.70 345.11" fill="none" stroke="#9B6112" stroke-width="170"/>
+  <path d="M276.24 326.48A300 300 0 0 1 408.41 230.45" fill="none" stroke="#749E98" stroke-width="170"/>
+  <path d="M430.32 223.33A300 300 0 0 1 500.48 212.22" fill="none" stroke="#4C3C22" stroke-width="170"/>
+  <path d="M307 512a205 205 0 1 0 410 0a205 205 0 1 0 -410 0Z" fill="#09101B" stroke="#4C3C22" stroke-width="8"/>
+</svg>

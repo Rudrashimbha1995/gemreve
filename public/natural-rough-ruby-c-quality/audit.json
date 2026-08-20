@@ -1,0 +1,32 @@
+{
+  "schema_version": "2.0",
+  "page": "natural-rough-ruby-c-quality",
+  "status": "pass-final-browser-and-mockup-review",
+  "audit_date": "2026-08-09",
+  "auditor": "Codex independent pre-delivery QA",
+  "checks": {
+    "composition_matches_mockup": true,
+    "no_mockup_pixels": true,
+    "no_text_or_ui_in_images": true,
+    "no_clipped_subjects": true,
+    "icons_match_reference": true,
+    "icons_render_without_blank_or_clipping": true,
+    "colors_match_reference": true,
+    "dimensions_verified": true,
+    "developer_mapping_verified": true,
+    "shared_responsive_binding_verified": true
+  },
+  "evidence": {
+    "brand": "audit/brand-vector-audit-final.json",
+    "browser_icons": "audit/browser-icon-render-audit.json",
+    "browser_ui": "audit/browser-ui-render-audit.json",
+    "colors": "audit/color-system-audit-final.json",
+    "non_icon": "audit/non-icon-asset-completeness-audit-final.json",
+    "rasters": "audit/raster-visual-audit.json",
+    "semantic": "audit/semantic-icon-fidelity-audit-final.json",
+    "structural": "audit/final-structural-audit-v12.json",
+    "structural_pre_sign": "audit/final-structural-audit-v12-pre-sign.json",
+    "structural_post_sign_required": "audit/final-structural-audit-v12.json"
+  },
+  "note": "Firmado únicamente después de que todas las evidencias independientes estructurales, semánticas, visuales, raster, UI, marca y color aprobaron el preflight."
+}

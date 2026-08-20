@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "asset-registry",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury asset-registry hero background, 16:9, 4K-ready. Create entirely from scratch a flawless clear brilliant-cut diamond held horizontally by precision stainless-steel tweezers in sharp focus at center-right. Behind it, softly defocused, is the circular locking mechanism and concentric metal rings of a black-and-gold institutional vault door. Ultra-realistic macro gemological photography, right-side focal point, deep clean negative space left. No UI, typography, logos, letters, monograms, watermark, plaques, labels, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "3721dd38ee31829a06680fd232f811dfc298679925978012f2846369085509ac"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: photorealistic-natural\nAsset type: native 2732 × 2048 (4:3) tablet-landscape website hero background for a luxury asset registry page\nPrimary request: Generate a completely new original photorealistic scene from zero. Do not crop, trace, extract, extend, outpaint, upscale, or reuse pixels from any existing image or screenshot.\nScene/backdrop: deep black secure-vault interior with one softly defocused black-and-antique-gold circular institutional vault mechanism in the background.\nSubject: one flawless colorless round brilliant-cut diamond as the prominent sharp focal object, held securely between the tips of complete precision blackened stainless-steel gemological tweezers with subtle antique-gold details. The diamond must be large enough to read immediately, about 10–12% of the canvas width. The full tweezers form an elegant diagonal rising from lower right toward upper center-right, including both tips, arms, hinge, handle, and their complete small support stand. The support stands on one complete round black-marble pedestal with thin antique-gold base trim. The entire circular vault, outer ring, locking wheel and visible hardware sit behind the diamond.\nStyle/medium: ultra-realistic macro gemological photography, accurate diamond optics and facets, premium institutional luxury, realistic black metal, marble and antique gold.\nComposition/framing: create natively for 4:3 tablet landscape, not cropped from another render. Reserve the left 42% as clean deep-black copy-safe negative space. Place the complete diamond, diagonal tweezers, support, pedestal and vault group in the right half but well inward. Scale the group so the entire circular vault and all hardware have at least 8% clear margin from top and right. The complete round pedestal, including bottom rim and feet, must have at least 7% dark floor below it. Every point of the tweezers must be visible. Nothing may touch or cross an image edge.\nLighting/mood: controlled black studio lighting, warm-gold highlights, crisp diamond focus, softly defocused vault, sophisticated and secure.\nColor palette: black, charcoal, warm antique gold, colorless diamond highlights.\nConstraints: one diamond only; diamond large and prominent; all objects fully framed; no extra gemstones; no cropped vault; no cropped pedestal; no people.\nAvoid: frontal vertical caliper-like composition; any text, letters, numbers, UI, dashboard elements, icons, logos, brand marks, monograms, plaques, labels, certificates, seals, badges, QR codes, borders, frames, or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "d6c95df8bdcd66fc74185dcf86d7142d391ba55d6f90c050ac627e89c3feb87a"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury asset-registry hero background, 16:9, 4K-ready. Create entirely from scratch a flawless clear brilliant-cut diamond held horizontally by precision stainless-steel tweezers in sharp focus at center-right. Behind it, softly defocused, is the circular locking mechanism and concentric metal rings of a black-and-gold institutional vault door. Ultra-realistic macro gemological photography, right-side focal point, deep clean negative space left. No UI, typography, logos, letters, monograms, watermark, plaques, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "24138d869ce4775cdf1c3b6e9b301c3bbaf0451783d5b55da54c9b49c72c9d7c"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury asset-registry hero background, 16:9, 4K-ready. Create entirely from scratch a flawless clear brilliant-cut diamond held horizontally by precision stainless-steel tweezers in sharp focus at center-right. Behind it, softly defocused, is the circular locking mechanism and concentric metal rings of a black-and-gold institutional vault door. Ultra-realistic macro gemological photography, right-side focal point, deep clean negative space left. No UI, typography, logos, letters, monograms, watermark, plaques, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "428e63adc6e57efa9a50b51ffd39591306dd127c8fa79ec97450eaf43fa66fa5"
+    },
+    {
+      "asset_id": "emerald-record-3840x2160",
+      "file": "imagery/emerald-record-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury asset-record scene. A vivid loose faceted emerald rests on a small matte-black plinth beside one elegant completely blank dark rectangular digital-passport card/device with a thin featureless warm-gold rim. Both objects fully visible and fully contained, generous negative space, deep black studio, realistic gem reflections and premium institutional lighting. No screenshot or reference pixels. The card/device surface is empty. Absolutely no text, letters, numbers, UI, QR codes, logos, brand marks, monograms, seals, crests, watermarks, labels, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "8887f20bb6428d1ce156a41a65701bba843c70a3f7fd643db3363e9f82cf71d3"
+    },
+    {
+      "asset_id": "open-vault-gem-collection-3840x2160",
+      "file": "imagery/open-vault-gem-collection-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury scene. A large circular institutional vault door stands fully open in a dark charcoal chamber; centered inside on low black velvet plinths is a fully visible collection of loose faceted gemstones including ruby, sapphire, emerald, diamond and amethyst, with restrained warm-gold rim lighting and realistic reflections. Keep the complete vault doorway, door and gemstones inside frame with generous margins and negative space. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "d3c6caf50a5acc9496e57c298e16a27e33417b8d95e41ba62e2b48d10b8be7da"
+    }
+  ]
+}

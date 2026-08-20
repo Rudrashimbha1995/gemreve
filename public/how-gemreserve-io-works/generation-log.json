@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "how-gemreserve-io-works",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury website hero background, 16:9, 4K-ready. Create entirely from scratch the reference hero scene: a refined black-and-gold shield sculpture above ruby, sapphire, emerald, amethyst, yellow gemstone and clear diamond; behind them a slim black metal provenance card etched only with an abstract gold world map pattern, plus a black-and-gold loupe at far right. The shield may hold four colored stones but must have a blank center and no letter, icon, heraldry, or recognizable mark. Photorealistic cinematic luxury product render, objects center-right with deep negative space left. No UI, typography, readable card details, logos, monograms, watermark, buttons, labels, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "dcdbb098e337181a43eaa6dfb1d6e97a95793b98e21138eae5aaeb7fcb2a65c0"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury website hero background, 16:9, 4K-ready. Create entirely from scratch the reference hero scene: a refined black-and-gold shield sculpture above ruby, sapphire, emerald, amethyst, yellow gemstone and clear diamond; behind them a slim black metal provenance card etched only with an abstract gold world map pattern, plus a black-and-gold loupe at far right. The shield may hold four colored stones but must have a blank center and no letter, icon, heraldry, or recognizable mark. Photorealistic cinematic luxury product render, objects center-right with deep negative space left. No UI, typography, readable card details, logos, monograms, watermark, buttons, labels, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ccb7d3e2c0903ec6f92be128bc4092740a696132b4faba5261749db152384de7"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury website hero background, 16:9, 4K-ready. Create entirely from scratch the reference hero scene: a refined black-and-gold shield sculpture above ruby, sapphire, emerald, amethyst, yellow gemstone and clear diamond; behind them a slim black metal provenance card etched only with an abstract gold world map pattern, plus a black-and-gold loupe at far right. The shield may hold four colored stones but must have a blank center and no letter, icon, heraldry, or recognizable mark. Photorealistic cinematic luxury product render, objects center-right with deep negative space left. No UI, typography, readable card details, logos, monograms, watermark, buttons, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "adce3073d4b73be5bbaad221933100871662fbd9125f9d7c5f1fc696326eae2a"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury website hero background, 16:9, 4K-ready. Create entirely from scratch the reference hero scene: a refined black-and-gold shield sculpture above ruby, sapphire, emerald, amethyst, yellow gemstone and clear diamond; behind them a slim black metal provenance card etched only with an abstract gold world map pattern, plus a black-and-gold loupe at far right. The shield may hold four colored stones but must have a blank center and no letter, icon, heraldry, or recognizable mark. Photorealistic cinematic luxury product render, objects center-right with deep negative space left. No UI, typography, readable card details, logos, monograms, watermark, buttons, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "7b2130e558b3dc0f76b05a5eb3b80150db743654f6d1fc29fd8ee6866566f6d8"
+    },
+    {
+      "asset_id": "vault-sapphire-3840x2160",
+      "file": "imagery/vault-sapphire-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury security scene. A fully visible open circular institutional vault with a single large vivid faceted blue sapphire resting on a low matte-black plinth inside, both vault doorway and door contained with generous margins. Deep charcoal chamber, restrained warm-gold architectural light and cool blue reflections, premium gem-custody mood. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "3044603a404157fb68af4ba36e8493a7a48efa06372dbafd18160a750d562856"
+    },
+    {
+      "asset_id": "swiss-matterhorn-3840x2160",
+      "file": "imagery/swiss-matterhorn-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic cinematic landscape. A pristine alpine valley at dawn with the Matterhorn fully visible in the distance, a single elegant flagpole on the right holding a clean Swiss national flag with its exact white cross on red field, dark evergreen foreground and subtle warm-gold sunlight. Premium institutional mood, black, charcoal, white, red and restrained gold palette. Compose with generous uncluttered negative space and keep every principal subject fully inside frame. No screenshot or reference pixels. No text, letters, numbers, UI, corporate logos, brand marks, watermarks, labels, QR codes, crests, badges, borders or frames; the Swiss national flag is the only deliberate symbol.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "0b768a9066dbd8e790fcb53048013949327d7e097c86bb0d94c33ffd027c4393"
+    }
+  ]
+}

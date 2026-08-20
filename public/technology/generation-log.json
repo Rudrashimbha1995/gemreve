@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "page": "technology",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury technology website hero background, 16:9, 4K-ready. Create entirely from scratch a black-and-gold shield sculpture with four embedded faceted gemstones in ruby, emerald, amethyst and sapphire hovering over a circular illuminated black technology pedestal. Surround it with four thin smoked-glass panels carrying only faint abstract gold circuit traces. The shield center must be blank, with no letters, symbols, heraldry, or recognizable brand mark. Premium cinematic 3D product visualization, cluster center-right, dark negative space left, controlled amber underlighting. No UI, typography, logos, monograms, watermark, labeled panels, buttons, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "57c3d809cffa5f4b882cc4eee479ccc2f71ad6947251d2b9439e057d4dfc0375"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury technology website hero background, 16:9, 4K-ready. Create entirely from scratch a black-and-gold shield sculpture with four embedded faceted gemstones in ruby, emerald, amethyst and sapphire hovering over a circular illuminated black technology pedestal. Surround it with four thin smoked-glass panels carrying only faint abstract gold circuit traces. The shield center must be blank, with no letters, symbols, heraldry, or recognizable brand mark. Premium cinematic 3D product visualization, cluster center-right, dark negative space left, controlled amber underlighting. No UI, typography, logos, monograms, watermark, labeled panels, buttons, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "f3fc51c8c57351cd36490ed4141a331203cee7df2ad4f7f522b18ce9f9f3d1e6"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury technology website hero background, 16:9, 4K-ready. Create entirely from scratch a black-and-gold shield sculpture with four embedded faceted gemstones in ruby, emerald, amethyst and sapphire hovering over a circular illuminated black technology pedestal. Surround it with four thin smoked-glass panels carrying only faint abstract gold circuit traces. The shield center must be blank, with no letters, symbols, heraldry, or recognizable brand mark. Premium cinematic 3D product visualization, cluster center-right, dark negative space left, controlled amber underlighting. No UI, typography, logos, monograms, watermark, labeled panels, buttons, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "71afad88672416d9ce61930b33da2be6669d84b770a40e39509bd168fbd4f61a"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury technology website hero background, 16:9, 4K-ready. Create entirely from scratch a black-and-gold shield sculpture with four embedded faceted gemstones in ruby, emerald, amethyst and sapphire hovering over a circular illuminated black technology pedestal. Surround it with four thin smoked-glass panels carrying only faint abstract gold circuit traces. The shield center must be blank, with no letters, symbols, heraldry, or recognizable brand mark. Premium cinematic 3D product visualization, cluster center-right, dark negative space left, controlled amber underlighting. No UI, typography, logos, monograms, watermark, labeled panels, buttons, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "5b7962c9260e6dc812d357399755b4679071fcab8b8c8cb3216b6648d5468db3"
+    },
+    {
+      "asset_id": "vault-amethyst-3840x2160",
+      "file": "imagery/vault-amethyst-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury security scene. A fully visible open circular institutional vault with a single large vivid faceted purple amethyst resting on a low matte-black plinth inside, both vault doorway and door contained with generous margins. Deep charcoal chamber, restrained warm-gold architectural light and subtle violet reflections, premium gem-custody mood. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "079a7a8813edd155af7637b86ac2969d380330201c3acf85f371dc3b2ed6e4ec"
+    },
+    {
+      "asset_id": "smartphone-passport-2048x2048",
+      "file": "imagery/smartphone-passport-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic technology image of one complete unbranded smartphone standing on black stone, fully contained. Its screen shows only abstract blue-gold light and a photorealistic ruby glow, never UI. No screenshot pixels, text, letters, numbers, interface controls, logos, marks, watermarks, labels, QR codes, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "a494e5794ab80877acf7a15d2b3113af874d5582e6221fd4b7686358eea56d9e"
+    },
+    {
+      "asset_id": "server-racks-shield-3840x2160",
+      "file": "imagery/server-racks-shield-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic cinematic image. A symmetrical aisle of premium secure data-center server racks receding into a deep navy-black background, restrained cobalt status lights with no readable indicators, and one large simple warm-gold shield outline floating centrally. The shield must have a completely blank center and smooth unmarked surface with no crest or symbol. Full aisle and shield fully contained, generous margins, premium security mood. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, watermarks, labels, QR codes, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "382481d6aa826a45e85a29109a29a213640818116945f3b413f2b1a6ab05f420"
+    }
+  ]
+}

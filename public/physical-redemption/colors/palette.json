@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "Physical Redemption",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#02070A",
+      "rgb": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#090F12",
+      "rgb": [
+        9,
+        15,
+        18
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#161B1F",
+      "rgb": [
+        22,
+        27,
+        31
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#503614",
+      "rgb": [
+        80,
+        54,
+        20
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#B47A23",
+      "rgb": [
+        180,
+        122,
+        35
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#CCA773",
+      "rgb": [
+        204,
+        167,
+        115
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#B47A23",
+      "rgb": [
+        180,
+        122,
+        35
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#CDC7BF",
+      "rgb": [
+        205,
+        199,
+        191
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#AFADA7",
+      "rgb": [
+        175,
+        173,
+        167
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#4A5653",
+      "rgb": [
+        74,
+        86,
+        83
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#9A6414",
+      "rgb": [
+        154,
+        100,
+        20
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

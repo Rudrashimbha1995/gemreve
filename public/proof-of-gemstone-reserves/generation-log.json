@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "proof-of-gemstone-reserves",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury proof-of-reserves website hero, 16:9, 4K-ready. Create entirely from scratch a massive round blackened-steel bank vault standing open, revealing a grid of safe-deposit compartments with a discreet warm interior glow. In front, a large clear diamond is presented on a compact matte-black pedestal with thin gold rim and blank front face. Cinematic photorealistic 3D product scene, vault and diamond center-right with black negative space left. No UI, typography, words on pedestal, logos, letters, monograms, watermark, icons, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "94dfaf91da186132e6f07dac784e49b27e35f325fdb27302f40d761e1c872c21"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury proof-of-reserves website hero, 16:9, 4K-ready. Create entirely from scratch a massive round blackened-steel bank vault standing open, revealing a grid of safe-deposit compartments with a discreet warm interior glow. In front, a large clear diamond is presented on a compact matte-black pedestal with thin gold rim and blank front face. Cinematic photorealistic 3D product scene, vault and diamond center-right with black negative space left. No UI, typography, words on pedestal, logos, letters, monograms, watermark, icons, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "4b9554379c536566138c0c1aa16f1d1db4f23c04d71cf7780857e2d80480d750"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury proof-of-reserves website hero, 16:9, 4K-ready. Create entirely from scratch a massive round blackened-steel bank vault standing open, revealing a grid of safe-deposit compartments with a discreet warm interior glow. In front, a large clear diamond is presented on a compact matte-black pedestal with thin gold rim and blank front face. Cinematic photorealistic 3D product scene, vault and diamond center-right with black negative space left. No UI, typography, words on pedestal, logos, letters, monograms, watermark, icons, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "4156901f218fb640a8e7a503a0297773d467288b3894475bfdaf3c7f5bc2337d"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury proof-of-reserves website hero, 16:9, 4K-ready. Create entirely from scratch a massive round blackened-steel bank vault standing open, revealing a grid of safe-deposit compartments with a discreet warm interior glow. In front, a large clear diamond is presented on a compact matte-black pedestal with thin gold rim and blank front face. Cinematic photorealistic 3D product scene, vault and diamond center-right with black negative space left. No UI, typography, words on pedestal, logos, letters, monograms, watermark, icons, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "f0ecf0fe2a2089f82d1154c876ab0e32d0641099dc7c3a07bd30b2014f0e21ee"
+    },
+    {
+      "asset_id": "digital-passport-device-3840x2160",
+      "file": "imagery/digital-passport-device-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic digital-identity scene. A complete unbranded tablet-like dark glass device with a thin warm-gold metal rim stands upright beside a vivid faceted diamond on a low matte-black plinth. The device screen is completely blank deep navy glass with only a soft light gradient and no elements. Both subjects fully visible and fully contained with generous margins, deep black studio, premium institutional lighting. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, icons, charts, QR codes, logos, brand marks, monograms, seals, crests, watermarks, labels, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "abb4c89350cde2b4d908fa232591e223ade9da12ded486379aeb1a6c101dc7a6"
+    },
+    {
+      "asset_id": "gem-cluster-banner-3840x2160",
+      "file": "imagery/gem-cluster-banner-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury banner image. Arrange a fully visible cluster of loose faceted gemstones—ruby, sapphire, emerald, diamond, amethyst and aquamarine—across low matte-black stone plinths, with every stone separated enough to read cleanly. Deep black studio, restrained warm-gold rim light, premium gemological photography, wide composition with generous negative space and all objects fully inside frame. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b3d62230e851716f792c481bf19a15f532a8f5ede00b5e92f7773dbb2615e289"
+    }
+  ]
+}

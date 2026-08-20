@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "page": "gemstone-buyers-and-collectors",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: six collectible loose faceted gemstones on a dramatic dark stone slab with two fully contained softly focused black jeweler's loupe rings behind them. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 16:9 desktop composition; subject group center-right, broad clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ffe2de2be407cf4044d65e278b59b9e51dddbc9de4986f5d5cfdd8a1353e08e2"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: six collectible loose faceted gemstones on a dramatic dark stone slab with two fully contained softly focused black jeweler's loupe rings behind them. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 4:3 tablet-landscape composition; subject group inset right, clean left copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "21b93f74a927e47b94b2f67f4a44a9a74f5055e819d74e311b35ff0db7390049"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: six collectible loose faceted gemstones on a dramatic dark stone slab with two fully contained softly focused black jeweler's loupe rings behind them. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 3:4 tablet-portrait composition; subject group lower-middle, clean copy-safe space above; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "648c4547100cbbc65592923fa182b7a370651a5428b3c87bb7f5be447d498549"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original high-definition premium website hero: six collectible loose faceted gemstones on a dramatic dark stone slab with two fully contained softly focused black jeweler's loupe rings behind them. Near-black luxury studio, charcoal stone, restrained warm-gold rim light and subtle teal ambience. Compose a native 9:16 mobile composition; subjects fully contained in lower half, clean upper copy zone; keep every principal subject fully inside the frame with generous safe margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6197349d59c9909498026055f5fc11de2a2e757e801ecb703170b390781dd50e"
+    },
+    {
+      "asset_id": "digital-asset-passport-phone-2048x2048",
+      "file": "imagery/digital-asset-passport-phone-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: one complete unbranded smartphone with a text-free abstract gemstone passport visualization. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "921f1a08f00e08a1eacb1af4a67b8776722551426d0d401727bbb6d34c54c105"
+    },
+    {
+      "asset_id": "gallery-investor-honey-gem-2048x2048",
+      "file": "imagery/gallery-investor-honey-gem-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: single honey-gold faceted gemstone in a premium investor-style product card. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "974c97b463362145b7a6bf67ed7234f669461cd75aeeceb8dbaf869b6d93bcd8"
+    },
+    {
+      "asset_id": "gallery-collector-emerald-pendant-2048x2048",
+      "file": "imagery/gallery-collector-emerald-pendant-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: complete emerald pendant necklace and full chain on a dark teal velvet bust. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "bc00c3f908fc8b7a84adb3dda762df06700aac2a8cae9958cafbb1fba65c8c0d"
+    },
+    {
+      "asset_id": "gallery-jeweler-ruby-tweezers-2048x2048",
+      "file": "imagery/gallery-jeweler-ruby-tweezers-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: complete bronze jeweler's tweezers holding one faceted ruby with full tool visible. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6b346c6b02c8b7690efc511a5ac1920d69db2bbc5dd9900d5a6f099b8e1cffae"
+    },
+    {
+      "asset_id": "gallery-trader-gems-and-ring-2048x2048",
+      "file": "imagery/gallery-trader-gems-and-ring-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: curated loose gemstones with one complete fine-jewelry ring on dark stone. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6dec8157be8d5b93c00ed009629d9d398ec0506e7d90d53c23131c883ddc05ea"
+    },
+    {
+      "asset_id": "gallery-unbranded-gift-box-2048x2048",
+      "file": "imagery/gallery-unbranded-gift-box-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original square 1:1 high-definition premium visual: one complete unbranded black luxury gift box with warm-gold ribbon. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "1eebb9c5bbe68ba27eef4855783ad66130ebeefcca82d602ce683f113bd41e1d"
+    },
+    {
+      "asset_id": "collector-community-gemstones-3840x2160",
+      "file": "imagery/collector-community-gemstones-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch an original wide 16:9 high-definition premium visual: wide collector-community gemstone tableau with a diverse jewel assortment and all principal stones complete. Deep black/charcoal environment with restrained teal and warm-gold lighting, crisp realistic material detail, all principal subjects fully contained with generous margins. No mockup or screenshot pixels. Absolutely no text, letters, numbers, interface labels, logos, monograms, brand marks, watermarks, borders, certificates or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "e006b71682d7de985adeeb65b307667adf49c4300e7d21ed22050e39c4b5444d"
+    }
+  ]
+}

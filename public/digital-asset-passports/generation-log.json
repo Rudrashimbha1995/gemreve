@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "digital-asset-passports",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury digital-asset-passport website hero, 16:9, 4K-ready. Create entirely from scratch a large flawless cushion-cut natural ruby held horizontally between slim precision steel tweezers. Beside it stands a thin premium matte-black physical smart-passport card with a narrow antique-gold edge, a small inset ruby image or holographic window, and subtle abstract circuit engraving. The card is free of interface elements and content. Ultra-realistic luxury gemological product photography, grouping at right with broad dark negative space left. No UI, typography, logos, letters, numbers, monograms, watermark, QR code, badges, labels, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b42cbd017e3dd58cc8dd40b9450f565cbcd66cee68ee372bb6dcf8195e40c1eb"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury digital-asset-passport website hero, 16:9, 4K-ready. Create entirely from scratch a large flawless cushion-cut natural ruby held horizontally between slim precision steel tweezers. Beside it stands a thin premium matte-black physical smart-passport card with a narrow antique-gold edge, a small inset ruby image or holographic window, and subtle abstract circuit engraving. The card is free of interface elements and content. Ultra-realistic luxury gemological product photography, grouping at right with broad dark negative space left. No UI, typography, logos, letters, numbers, monograms, watermark, QR code, badges, labels, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "46f0d5c4d49d5f68f30d8f1b5eedece2b3206143d1b53f35f2e3273ddb836336"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury digital-asset-passport website hero, 16:9, 4K-ready. Create entirely from scratch a large flawless cushion-cut natural ruby held horizontally between slim precision steel tweezers. Beside it stands a thin premium matte-black physical smart-passport card with a narrow antique-gold edge, a small inset ruby image or holographic window, and subtle abstract circuit engraving. The card is free of interface elements and content. Ultra-realistic luxury gemological product photography, grouping at right with broad dark negative space left. No UI, typography, logos, letters, numbers, monograms, watermark, QR code, badges, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6501685649cf30eedaae68b73a504f149459ecbac13a2487ab952b07b214efad"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury digital-asset-passport website hero, 16:9, 4K-ready. Create entirely from scratch a large flawless cushion-cut natural ruby held horizontally between slim precision steel tweezers. Beside it stands a thin premium matte-black physical smart-passport card with a narrow antique-gold edge, a small inset ruby image or holographic window, and subtle abstract circuit engraving. The card is free of interface elements and content. Ultra-realistic luxury gemological product photography, grouping at right with broad dark negative space left. No UI, typography, logos, letters, numbers, monograms, watermark, QR code, badges, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "befd5c8b78d0fee4319bd69dab00037393ac1d9ff18e23a1acc6a86e54c8f12d"
+    },
+    {
+      "asset_id": "emerald-record-3840x2160",
+      "file": "imagery/emerald-record-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury asset-record scene. A vivid loose faceted emerald rests on a small matte-black plinth beside one elegant completely blank dark rectangular digital-passport card/device with a thin featureless warm-gold rim. Both objects fully visible and fully contained, generous negative space, deep black studio, realistic gem reflections and premium institutional lighting. No screenshot or reference pixels. The card/device surface is empty. Absolutely no text, letters, numbers, UI, QR codes, logos, brand marks, monograms, seals, crests, watermarks, labels, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "8887f20bb6428d1ce156a41a65701bba843c70a3f7fd643db3363e9f82cf71d3"
+    },
+    {
+      "asset_id": "open-vault-gem-collection-3840x2160",
+      "file": "imagery/open-vault-gem-collection-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury scene. A large circular institutional vault door stands fully open in a dark charcoal chamber; centered inside on low black velvet plinths is a fully visible collection of loose faceted gemstones including ruby, sapphire, emerald, diamond and amethyst, with restrained warm-gold rim lighting and realistic reflections. Keep the complete vault doorway, door and gemstones inside frame with generous margins and negative space. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "d3c6caf50a5acc9496e57c298e16a27e33417b8d95e41ba62e2b48d10b8be7da"
+    }
+  ]
+}

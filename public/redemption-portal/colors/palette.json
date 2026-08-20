@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "Redemption Portal",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#020709",
+      "rgb": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#0A131B",
+      "rgb": [
+        10,
+        19,
+        27
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#191B1D",
+      "rgb": [
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#5C3D0E",
+      "rgb": [
+        92,
+        61,
+        14
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#B07627",
+      "rgb": [
+        176,
+        118,
+        39
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#C69B61",
+      "rgb": [
+        198,
+        155,
+        97
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#B07627",
+      "rgb": [
+        176,
+        118,
+        39
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#CEC0AC",
+      "rgb": [
+        206,
+        192,
+        172
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#A59E91",
+      "rgb": [
+        165,
+        158,
+        145
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#2B322B",
+      "rgb": [
+        43,
+        50,
+        43
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#966014",
+      "rgb": [
+        150,
+        96,
+        20
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

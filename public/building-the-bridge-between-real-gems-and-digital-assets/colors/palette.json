@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "Building the Bridge Between Real Gems and Digital Assets.",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#020709",
+      "rgb": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#0B1115",
+      "rgb": [
+        11,
+        17,
+        21
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#171C22",
+      "rgb": [
+        23,
+        28,
+        34
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#513E25",
+      "rgb": [
+        81,
+        62,
+        37
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#D5A258",
+      "rgb": [
+        213,
+        162,
+        88
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#D5A258",
+      "rgb": [
+        213,
+        162,
+        88
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#776140",
+      "rgb": [
+        119,
+        97,
+        64
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#E8DFD3",
+      "rgb": [
+        232,
+        223,
+        211
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#A9AAA5",
+      "rgb": [
+        169,
+        170,
+        165
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#2F3832",
+      "rgb": [
+        47,
+        56,
+        50
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#70492C",
+      "rgb": [
+        112,
+        73,
+        44
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

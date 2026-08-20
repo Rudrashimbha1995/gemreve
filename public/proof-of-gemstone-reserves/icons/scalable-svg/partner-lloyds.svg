@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none" color="#F7F7F2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" role="img">
+  <title>Lloyds insurer wordmark</title>
+  <g transform="translate(3 0) scale(.88 1)">
+  <path d="M3 18h4v22h7v5H3Zm13 0h4v22h7v5H16Zm19 0c7 0 10 5 10 14s-3 14-10 14-10-5-10-14 3-14 10-14Zm0 5c-4 0-5 3-5 9s1 9 5 9 5-3 5-9-1-9-5-9Zm12-5h5l4 10 4-10h5l-7 16v11h-4V34Zm12-3h4l-1 9h-3Z" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

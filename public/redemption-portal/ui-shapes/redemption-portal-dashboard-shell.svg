@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600" role="img">
+  <title>Redemption Portal dashboard with six-state Order Status rail</title>
+  <path d="M4 4H2396V1596H4Z" fill="#0A131B" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M430 4V1596M430 190H2396M1970 190V1596" fill="none" stroke="#5C3D0E" stroke-width="8"/>
+  <path d="M500 270H1900V610H500Z" fill="none" stroke="#5C3D0E" stroke-width="8"/>
+  <path d="M500 680H1900V1530H500Z" fill="none" stroke="#5C3D0E" stroke-width="8"/>
+  <path d="M58 330a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M210 330H350" stroke="#5C3D0E" stroke-width="18" stroke-linecap="round"/>
+  <path d="M58 570a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M210 570H350" stroke="#5C3D0E" stroke-width="18" stroke-linecap="round"/>
+  <path d="M58 810a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M210 810H350" stroke="#5C3D0E" stroke-width="18" stroke-linecap="round"/>
+  <path d="M58 1050a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M210 1050H350" stroke="#5C3D0E" stroke-width="18" stroke-linecap="round"/>
+  <path d="M582 440a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M982 440a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M1382 440a58 58 0 1 0 116 0a58 58 0 1 0 -116 0Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M2062 410V1470" fill="none" stroke="#D8BC77" stroke-width="7"/>
+  <path d="M2028 410a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z" fill="#0A131B" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M2130 394H2330M2130 434H2270" fill="none" stroke="#5C3D0E" stroke-width="13" stroke-linecap="round"/>
+  <path d="M2028 622a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z" fill="#0A131B" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M2130 606H2330M2130 646H2270" fill="none" stroke="#5C3D0E" stroke-width="13" stroke-linecap="round"/>
+  <path d="M2028 834a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z" fill="#0A131B" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M2130 818H2330M2130 858H2270" fill="none" stroke="#5C3D0E" stroke-width="13" stroke-linecap="round"/>
+  <path d="M2028 1046a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z" fill="#0A131B" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M2130 1030H2330M2130 1070H2270" fill="none" stroke="#5C3D0E" stroke-width="13" stroke-linecap="round"/>
+  <path d="M2028 1258a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z" fill="#0A131B" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M2130 1242H2330M2130 1282H2270" fill="none" stroke="#5C3D0E" stroke-width="13" stroke-linecap="round"/>
+  <path d="M2028 1470a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z" fill="#0A131B" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M2130 1454H2330M2130 1494H2270" fill="none" stroke="#5C3D0E" stroke-width="13" stroke-linecap="round"/>
+</svg>

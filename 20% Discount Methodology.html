@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GemReserve — 20% Discount Methodology</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap');
+
+:root{
+  --bg:#020d13;
+  --bg2:#06151c;
+  --line:#8c5706;
+  --gold:#f0a000;
+  --gold2:#c98613;
+  --white:#f4f2ee;
+  --muted:#d4d1ca;
+  --cyan:#70e9f4;
+  --cyan2:#2b9ba8;
+  --panel:rgba(3,18,25,.76);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:#020b10;color:var(--white);font-family:Inter,Arial,sans-serif}
+body{min-width:320px}
+.page{width:100%;overflow:hidden;background:
+ radial-gradient(900px 520px at 50% 18%,rgba(16,52,65,.24),transparent 70%),
+ linear-gradient(180deg,#020a0f 0%,#03131a 53%,#020c11 100%)}
+.container{width:calc(100% - 44px);max-width:980px;margin:auto}
+header{height:70px;border-bottom:1px solid rgba(179,113,8,.25);display:flex;align-items:center}
+.header-inner{width:100%;display:flex;align-items:center;gap:18px}
+.brand{width:215px;height:68px;display:block;object-fit:contain;object-position:left center}
+nav{display:flex;align-items:center;justify-content:flex-end;gap:25px;flex:1;white-space:nowrap}
+nav a{color:#e9e8e4;text-decoration:none;font-size:9px;font-weight:500}
+nav a span{font-size:8px;margin-left:3px;color:#d3d0c8}
+.wait{border:1px solid #b77809;border-radius:4px;padding:10px 11px;color:#f4a900;font-size:9px!important}
+
+.breadcrumb{font-size:9px;color:#eee;margin-top:13px}
+.breadcrumb b{color:#f0a000;font-weight:500}.breadcrumb i{font-style:normal;color:#777;margin:0 7px}
+
+.hero{height:281px;position:relative;display:flex;align-items:flex-start}
+.hero-copy{width:47%;padding-top:10px;position:relative;z-index:2}
+.hero h1{font-family:Cinzel,Georgia,serif;font-weight:400;line-height:.98;font-size:51px;letter-spacing:-1.5px;margin:5px 0 10px}
+.hero h1 .gold{color:var(--gold)}
+.tagline{font-size:15px;color:#65e4ec;margin-bottom:14px}
+.hero p{font-size:13px;line-height:1.62;color:#eee;margin:0;max-width:350px}
+.hero-art{position:absolute;right:-8px;top:0;width:58%;height:281px;background:url("hero-gem-reference.jpg") center/cover no-repeat;filter:saturate(1.08);clip-path:polygon(8% 0,100% 0,100% 100%,0 100%,0 55%)}
+.hero-art:after{content:"20%";position:absolute;right:93px;top:48px;width:145px;height:145px;border:1px solid #e2a00c;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#e5a11b;font-family:Cinzel,Georgia,serif;font-size:42px;text-align:center;line-height:1;background:rgba(1,12,17,.22);box-shadow:0 0 30px rgba(0,0,0,.15)}
+.hero-art:before{content:"DISCOUNT";position:absolute;right:111px;top:118px;color:#e5a11b;font-family:Georgia,serif;font-size:16px;z-index:2}
+
+.feature-row,.principles{border:1px solid #8b560b;border-radius:7px;background:rgba(2,17,23,.74);display:grid}
+.feature-row{grid-template-columns:repeat(5,1fr);height:161px}
+.feature,.principle{display:flex;flex-direction:column;align-items:center;text-align:center;padding:17px 14px 8px;position:relative}
+.feature:not(:last-child):after,.principle:not(:last-child):after{content:"";position:absolute;right:0;top:22px;height:116px;border-right:1px solid rgba(148,91,12,.65)}
+.icon{height:43px;width:43px;color:#f0a000;margin-bottom:7px}
+.icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.feature h3,.principle h3{font-size:10px;color:#f0a000;font-weight:500;margin:2px 0 8px}
+.feature p,.principle p{font-size:9.6px;line-height:1.55;color:#ddd;margin:0;max-width:155px}
+
+.section-title{text-align:center;color:#efa00b;font-family:Cinzel,Georgia,serif;font-size:20px;font-weight:500;letter-spacing:.3px;margin:15px 0 5px}
+.section-title:before,.section-title:after{content:"";display:inline-block;width:70px;height:1px;background:#c37d0d;vertical-align:middle;margin:0 13px}
+.section-sub{text-align:center;font-size:12px;line-height:1.45;color:#e7e7e4;margin:0 auto 10px;max-width:690px}
+
+.steps{height:212px;border:1px solid #62747a;border-radius:7px;display:grid;grid-template-columns:repeat(6,1fr);background:rgba(2,13,18,.55)}
+.step{position:relative;text-align:center;padding:22px 10px 10px}
+.step:not(:last-child):after{content:"→";position:absolute;right:-7px;top:42px;color:#6bc6d1;font-size:26px;z-index:3}
+.num{position:absolute;top:-16px;left:50%;transform:translateX(-50%);width:31px;height:31px;border-radius:50%;background:#2a6e78;border:1px solid #3e8790;color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px}
+.step .icon{height:49px;width:49px;margin:0 auto 6px}
+.step h4{font-size:10px;color:#74e5ec;font-weight:500;margin:0 0 7px}
+.step p{font-size:9.6px;line-height:1.55;color:#ddd;margin:0}
+
+.example-title{font-family:Cinzel,Georgia,serif;color:#f0a000;text-align:center;font-size:17px;margin:15px 0 3px}
+.example{height:219px;border:1px solid #69767a;border-radius:7px;position:relative;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;background:rgba(3,16,22,.8)}
+.example-col{padding-bottom:35px}
+.example-col:first-child{border-right:1px solid #4c666d}
+.example-head{height:34px;background:linear-gradient(90deg,#327d8d,#2b7180);display:flex;align-items:center;justify-content:center;font-size:13px}
+.example-col:last-child .example-head{background:linear-gradient(90deg,#9c6512,#b7790d)}
+.rows{padding:4px 24px}
+.row{height:27px;border-bottom:1px solid rgba(85,119,126,.25);display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#ddd}
+.row strong{font-weight:400}.row.highlight{color:#63e6ee;font-size:12px}
+.example-col:last-child .row.highlight{color:#f0a000}
+.discount-badge{position:absolute;left:50%;top:16px;transform:translateX(-50%);width:106px;height:106px;border:1px solid #60757c;background:#06141b;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f0a000;font-family:Cinzel,Georgia,serif;z-index:4}
+.discount-badge b{font-size:34px;font-weight:400;line-height:1}.discount-badge small{font-family:Inter;font-size:9px}
+.example-note{position:absolute;left:0;right:0;bottom:0;height:34px;border-top:1px solid rgba(81,111,118,.35);display:flex;align-items:center;justify-content:center;font-size:10px;color:#dfe4e3}
+.check{display:inline-flex;width:18px;height:18px;border:1px solid #6cd6df;border-radius:50%;align-items:center;justify-content:center;color:#6cd6df;margin-right:7px;font-size:10px}
+
+.principles{height:127px;grid-template-columns:repeat(5,1fr)}
+.principle{padding-top:10px}.principle .icon{height:38px;width:38px;margin-bottom:3px}.principle h3{margin:0 0 5px}.principle p{font-size:9px}
+
+.cta{height:106px;border:1px solid #87530a;border-radius:7px;margin-top:9px;display:grid;grid-template-columns:30% 1fr 28%;align-items:center;background:linear-gradient(90deg,rgba(4,20,26,.92),rgba(2,15,20,.9))}
+.safe{height:90px;margin-left:12px;background:radial-gradient(circle at 30% 50%,#46340f,transparent 48%),#0b1215;border-radius:5px;position:relative;overflow:hidden}
+.safe:before{content:"";position:absolute;width:95px;height:95px;border:2px solid #9b6a14;border-radius:50%;left:-8px;top:-2px;box-shadow:0 0 0 7px #111b1e,0 0 0 9px #805d1c inset}
+.gems{position:absolute;left:108px;top:27px;display:flex;gap:8px}.gem{width:22px;height:30px;clip-path:polygon(50% 0,95% 32%,75% 100%,25% 100%,5% 32%);background:linear-gradient(135deg,#bcecff,#145f9d)}
+.cta-copy h2{font-family:Cinzel,Georgia,serif;color:#f0a000;font-size:21px;margin:0 0 4px;font-weight:500}.cta-copy p{font-size:10px;line-height:1.45;margin:0;color:#ddd;max-width:330px}
+.cta-action{text-align:center}.cta-button{display:block;background:linear-gradient(#bd7c15,#9b610b);border-radius:5px;color:#fff;text-decoration:none;padding:12px;font-size:14px;margin:0 18px 10px}.cta-action small{font-size:12px;color:#eee}
+
+footer{margin-top:2px;border-top:1px solid #73490c;padding-top:5px}
+.footer-grid{display:grid;grid-template-columns:1.5fr repeat(8,1fr);gap:14px}
+.footer-brand img{width:190px;height:62px;object-fit:contain;object-position:left center}
+.footer-brand p{font-size:8px;line-height:1.45;color:#cfcfcf;margin:0 0 5px;max-width:190px}.location{font-size:8px;color:#eee}
+.footer-col h4{font-size:8px;color:#f0a000;font-weight:500;margin:10px 0 8px}.footer-col a{display:block;color:#ddd;text-decoration:none;font-size:7.5px;line-height:1.9}
+.footer-bottom{height:29px;border-top:1px solid #71490f;margin-top:5px;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;font-size:9px;color:#ddd}.footer-bottom div:nth-child(2){text-align:center;color:#f0a000;font-family:Cinzel,Georgia,serif;font-size:12px}.footer-bottom div:last-child{text-align:right;color:#f0a000;font-family:Cinzel,Georgia,serif;letter-spacing:2px}
+
+@media(max-width:850px){
+ nav{gap:12px}.brand{width:185px}.hero h1{font-size:43px}.hero-art{width:59%}
+ .feature p,.step p{font-size:8.5px}.footer-grid{grid-template-columns:1.5fr repeat(8,minmax(55px,1fr));gap:7px}
+}
+@media(max-width:680px){
+ .container{width:calc(100% - 24px)}
+ header{height:auto;padding:8px 0}.header-inner{flex-wrap:wrap}.brand{width:190px}.wait{margin-left:auto}nav{order:3;width:100%;overflow:auto;justify-content:flex-start;padding:6px 0 3px;gap:17px}
+ .hero{height:390px}.hero-copy{width:100%}.hero h1{font-size:45px}.hero-art{top:135px;width:100%;height:255px;opacity:.9}.hero-art:after{right:25px;top:48px}.hero-art:before{right:43px;top:118px}
+ .feature-row{height:auto;grid-template-columns:repeat(2,1fr)}.feature{min-height:150px}.feature:nth-child(2n):after{display:none}
+ .steps{height:auto;grid-template-columns:repeat(2,1fr)}.step{min-height:185px}.step:nth-child(2n):after{display:none}
+ .example{height:auto;grid-template-columns:1fr}.example-col:first-child{border-right:0;border-bottom:1px solid #4c666d}.discount-badge{display:none}.example-note{position:relative}.example-col{padding-bottom:0}
+ .principles{height:auto;grid-template-columns:repeat(2,1fr)}.principle{min-height:120px}.principle:nth-child(2n):after{display:none}
+ .cta{height:auto;grid-template-columns:1fr;padding:10px}.safe{display:none}.cta-copy{text-align:center}.cta-copy p{margin:auto}.cta-action{margin-top:12px}
+ .footer-grid{grid-template-columns:repeat(3,1fr)}.footer-brand{grid-column:1/-1}.footer-bottom{grid-template-columns:1fr;height:auto;gap:6px;padding:7px 0}.footer-bottom div{text-align:center!important}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="container">
+<header><div class="header-inner">
+<img class="brand" src="brand-reference.png" alt="GemReserve">
+<nav>
+<a href="#">PLATFORM⌄</a><a href="#">ASSETS⌄</a><a href="#">HOW IT WORKS⌄</a><a href="#">TECHNOLOGY⌄</a><a href="#">ENTERPRISE⌄</a><a href="#">INVESTORS⌄</a><a href="#">COMPANY⌄</a><a href="#">RESOURCES⌄</a><a class="wait" href="#">JOIN WAITLIST</a>
+</nav>
+</div></header>
+
+<div class="breadcrumb"><b>HOME</b><i>›</i><b>INVESTORS</b><i>›</i>20% DISCOUNT METHODOLOGY</div>
+
+<section class="hero">
+<div class="hero-copy">
+<h1>20% Discount<br><span class="gold">Methodology</span></h1>
+<div class="tagline">Real Value. Transparent Calculation. Built on Integrity.</div>
+<p>At GemReserve.io, our 20% Early Participation Discount is designed to reward the first supporters of our platform. This discount is applied transparently and uniformly during the pre-sale phase, ensuring fair access to tokenized gemstone assets at a preferential price.</p>
+</div>
+<div class="hero-art"></div>
+</section>
+
+<section class="feature-row">
+<div class="feature"><div class="icon">🏷</div><h3>REWARDING EARLY BELIEVERS</h3><p>The 20% discount recognizes and rewards those who support our vision from the beginning.</p></div>
+<div class="feature"><div class="icon">♢</div><h3>FAIR &amp; UNIFORM</h3><p>The discount is applied equally to all eligible participants during the Early Participation phase.</p></div>
+<div class="feature"><div class="icon">▣</div><h3>TRANSPARENT METHODOLOGY</h3><p>Our pricing model is clear, verifiable, and based on real asset valuation and market benchmarks.</p></div>
+<div class="feature"><div class="icon">◇</div><h3>REAL ASSET BACKING</h3><p>Every token is 100% backed by physical gemstones stored in secure, insured vaults.</p></div>
+<div class="feature"><div class="icon">♙</div><h3>BUILT ON TRUST</h3><p>We believe transparency builds confidence. You know what you pay, and what you own.</p></div>
+</section>
+
+<h2 class="section-title">HOW THE 20% DISCOUNT IS CALCULATED</h2>
+<p class="section-sub">Our discount is applied to the Token Price, not to the underlying asset value. This ensures the integrity of<br>the asset backing remains 100% intact while providing early supporters with a meaningful advantage.</p>
+
+<section class="steps">
+<div class="step"><div class="num">1</div><div class="icon">▤</div><h4>ASSET VALUATION</h4><p>We determine the fair market value of each gemstone based on quality, rarity, size, and global market data.</p></div>
+<div class="step"><div class="num">2</div><div class="icon">◔</div><h4>TOKENIZATION MODEL</h4><p>The asset value is divided into fixed-supply tokens. The Standard Token Price is established for the public sale.</p></div>
+<div class="step"><div class="num">3</div><div class="icon">%</div><h4>EARLY PARTICIPATION DISCOUNT</h4><p>A 20% discount is applied to the Standard Token Price for all eligible participants during the Early Participation phase.</p></div>
+<div class="step"><div class="num">4</div><div class="icon">♙</div><h4>SECURE PURCHASE</h4><p>Participants purchase tokens at the discounted price through our secure platform using approved payment methods.</p></div>
+<div class="step"><div class="num">5</div><div class="icon">♢</div><h4>FULL ASSET BACKING</h4><p>Each token purchased remains 100% backed by the underlying physical gemstone asset in our secure vaults.</p></div>
+<div class="step"><div class="num">6</div><div class="icon">↗</div><h4>VALUE REALIZATION</h4><p>As the platform grows and demand increases, the value of your token is supported by real assets and market forces.</p></div>
+</section>
+
+<h2 class="example-title">EXAMPLE: HOW THE 20% DISCOUNT WORKS</h2>
+<section class="example">
+<div class="example-col">
+<div class="example-head">STANDARD PUBLIC SALE PRICE</div><div class="rows">
+<div class="row"><span>Asset: Aquamarine (Premium Grade)</span><span></span></div>
+<div class="row"><span>Total Asset Value</span><span>$500,000</span></div>
+<div class="row"><span>Total Tokens Available</span><span>50,000</span></div>
+<div class="row"><span>Standard Token Price</span><span>$10.00</span></div>
+<div class="row highlight"><span>Investment Amount (1,000 Tokens)</span><span>$10,000.00</span></div>
+</div></div>
+<div class="example-col">
+<div class="example-head">EARLY PARTICIPATION PRICE (20% DISCOUNT)</div><div class="rows">
+<div class="row"><span>Asset: Aquamarine (Premium Grade)</span><span></span></div>
+<div class="row"><span>Total Asset Value</span><span>$500,000</span></div>
+<div class="row"><span>Total Tokens Available</span><span>50,000</span></div>
+<div class="row"><span>Discounted Token Price (20% Off)</span><span>$8.00</span></div>
+<div class="row highlight"><span>Investment Amount (1,000 Tokens)</span><span>$8,000.00</span></div>
+</div></div>
+<div class="discount-badge"><b>20%</b><small>DISCOUNT</small></div>
+<div class="example-note"><span class="check">✓</span>You pay $8.00 per token instead of $10.00, saving 20% while still receiving tokens 100% backed by the same real asset.</div>
+</section>
+
+<h2 class="section-title">OUR PRICING PRINCIPLES</h2>
+<section class="principles">
+<div class="principle"><div class="icon">⚖</div><h3>FAIRNESS</h3><p>The discount is the same for all eligible participants. No exceptions.</p></div>
+<div class="principle"><div class="icon">⌕</div><h3>TRANSPARENCY</h3><p>Our methodology is public and verifiable at any time.</p></div>
+<div class="principle"><div class="icon">♢</div><h3>INTEGRITY</h3><p>Discounts apply only to token price, never to asset backing.</p></div>
+<div class="principle"><div class="icon">◇</div><h3>VALUE</h3><p>Early access. Better price. Stronger future potential.</p></div>
+<div class="principle"><div class="icon">♧</div><h3>COMMUNITY FIRST</h3><p>Early supporters are the foundation of our ecosystem.</p></div>
+</section>
+
+<section class="cta">
+<div class="safe"><div class="gems"><i class="gem"></i><i class="gem"></i><i class="gem"></i></div></div>
+<div class="cta-copy"><h2>Be Early. Be Rewarded.</h2><p>Our 20% Early Participation Discount is our way of thanking the pioneers who believe in our mission. Join the waitlist to get early access and secure your tokens at the best price.</p></div>
+<div class="cta-action"><a class="cta-button" href="#">JOIN THE WAITLIST</a><small>Limited Time. Limited Spots.</small></div>
+</section>
+
+<footer>
+<div class="footer-grid">
+<div class="footer-brand"><img src="brand-reference.png"><p>GemReserve.io is the next-generation platform that tokenizes real-world gemstone assets and brings transparency, security, and liquidity to the industry.</p><div class="location">🇨🇭 Zurich, Switzerland</div></div>
+<div class="footer-col"><h4>PLATFORM</h4><a>Overview</a><a>Features</a><a>Security</a><a>Proof of Reserves</a><a>API Documentation</a></div>
+<div class="footer-col"><h4>ASSETS</h4><a>All Gemstones</a><a>Gemstone Catalog</a><a>Asset Registry</a><a>Digital Asset Passports</a><a>Gemstone Gallery</a></div>
+<div class="footer-col"><h4>HOW IT WORKS</h4><a>Our Process</a><a>Verification</a><a>Custody &amp; Vaults</a><a>Tokenization</a><a>Redemption</a></div>
+<div class="footer-col"><h4>TECHNOLOGY</h4><a>Blockchain</a><a>Smart Contracts</a><a>Security</a><a>Transparency</a><a>White-Label Platform</a></div>
+<div class="footer-col"><h4>ENTERPRISE</h4><a>Enterprise Solutions</a><a>Tokenization Services</a><a>API Integration</a><a>Case Studies</a><a>Partnerships</a></div>
+<div class="footer-col"><h4>INVESTORS</h4><a>Investor Overview</a><a>Token Utility</a><a>Roadmap</a><a>Documents</a></div>
+<div class="footer-col"><h4>COMPANY</h4><a>About Us</a><a>Our Partners</a><a>Governance</a><a>Careers</a><a>News &amp; Updates</a><a>Contact Us</a></div>
+<div class="footer-col"><h4>RESOURCES</h4><a>Whitepaper</a><a>FAQs</a><a>Blog</a></div>
+<div class="footer-col"><h4>EARLY PARTICIPATION</h4><a>Early Access</a><a>Waitlist Benefits</a><a>How to Participate</a></div>
+</div>
+<div class="footer-bottom"><div>© 2024 GemReserve.io. All rights reserved.</div><div>♢ Built on Trust. Backed by Gems.</div><div>OWN. TRADE. REDEEM.</div></div>
+</footer>
+</div>
+</div>
+</body>
+</html>

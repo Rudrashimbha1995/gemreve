@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "page": "contact-gemreserve-io",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury contact-page hero background, 16:9, 4K-ready. Create entirely from scratch an unbranded black-and-gold ornamental shield sculpture with four embedded red, green, purple and blue gemstones, several loose jewel-toned stones, a slim black metal correspondence folio engraved only with an abstract fine gold world-map texture, and a black-and-gold pen at lower right. Shield center, folio and pen must be free of letters and brand marks. Cinematic luxury product photography, scene center-right with broad black negative space left. No UI, typography, logos, letters, monograms, watermark, labels, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "cb290b0f0d69b285bd31b32fafedf8cf811d7c5ad9d2eb9582a578662c8cee2c"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury contact-page hero background, 16:9, 4K-ready. Create entirely from scratch an unbranded black-and-gold ornamental shield sculpture with four embedded red, green, purple and blue gemstones, several loose jewel-toned stones, a slim black metal correspondence folio engraved only with an abstract fine gold world-map texture, and a black-and-gold pen at lower right. Shield center, folio and pen must be free of letters and brand marks. Cinematic luxury product photography, scene center-right with broad black negative space left. No UI, typography, logos, letters, monograms, watermark, labels, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "920dd795a9184c8a2a6afb778103885be5a4308d1739119642183eb7d846a6ab"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury contact-page hero background, 16:9, 4K-ready. Create entirely from scratch an unbranded black-and-gold ornamental shield sculpture with four embedded red, green, purple and blue gemstones, several loose jewel-toned stones, a slim black metal correspondence folio engraved only with an abstract fine gold world-map texture, and a black-and-gold pen at lower right. Shield center, folio and pen must be free of letters and brand marks. Cinematic luxury product photography, scene center-right with broad black negative space left. No UI, typography, logos, letters, monograms, watermark, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "9fd0027da79d3064ad26bd708c5d088aab182fcb15e6cc021f55ff16c58cda2f"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: photorealistic-natural. Asset type: wide luxury contact-page hero background, 16:9, 4K-ready. Create entirely from scratch an unbranded black-and-gold ornamental shield sculpture with four embedded red, green, purple and blue gemstones, several loose jewel-toned stones, a slim black metal correspondence folio engraved only with an abstract fine gold world-map texture, and a black-and-gold pen at lower right. Shield center, folio and pen must be free of letters and brand marks. Cinematic luxury product photography, scene center-right with broad black negative space left. No UI, typography, logos, letters, monograms, watermark, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "23664ba17ca47871ce1733d9af1ab30009f9dbdab0e368ee59c2b5336b04683d"
+    },
+    {
+      "asset_id": "swiss-matterhorn-3840x2160",
+      "file": "imagery/swiss-matterhorn-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic cinematic landscape. A pristine alpine valley at dawn with the Matterhorn fully visible in the distance, a single elegant flagpole on the right holding a clean Swiss national flag with its exact white cross on red field, dark evergreen foreground and subtle warm-gold sunlight. Premium institutional mood, black, charcoal, white, red and restrained gold palette. Compose with generous uncluttered negative space and keep every principal subject fully inside frame. No screenshot or reference pixels. No text, letters, numbers, UI, corporate logos, brand marks, watermarks, labels, QR codes, crests, badges, borders or frames; the Swiss national flag is the only deliberate symbol.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "0b768a9066dbd8e790fcb53048013949327d7e097c86bb0d94c33ffd027c4393"
+    }
+  ]
+}

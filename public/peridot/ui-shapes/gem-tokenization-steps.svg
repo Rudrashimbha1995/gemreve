@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1600" viewBox="0 0 640 1600" role="img">
+  <title>4-step filled-number-discs process geometry</title>
+  <path d="M160 120V1480" stroke="#80D62C" stroke-opacity=".52" stroke-width="8"/>
+  <circle cx="160" cy="120" r="58" fill="#80D62C" stroke="#80D62C" stroke-width="8"/>
+  <circle cx="160" cy="573" r="58" fill="#80D62C" stroke="#80D62C" stroke-width="8"/>
+  <circle cx="160" cy="1027" r="58" fill="#80D62C" stroke="#80D62C" stroke-width="8"/>
+  <circle cx="160" cy="1480" r="58" fill="#80D62C" stroke="#80D62C" stroke-width="8"/>
+</svg>

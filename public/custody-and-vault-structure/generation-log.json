@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "custody-and-vault-structure",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury custody website hero, 16:9, 4K-ready. Create entirely from scratch an enormous open round bank-vault door from layered blackened steel, brass bolts and heavy locking bars, with a precise wall of dark safe-deposit compartments inside. A modest clear diamond sits on a short cylindrical matte-black display pedestal outside the opening under one controlled warm spotlight. Cinematic photorealistic architectural product visualization, center-right scene with black negative space left. No UI, typography, logos, letters, monograms, watermark, signs, labels, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ec073eb24105baecb951f861832a2b335c3e214d911236916a32f12aa0da4071"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury custody website hero, 16:9, 4K-ready. Create entirely from scratch an enormous open round bank-vault door from layered blackened steel, brass bolts and heavy locking bars, with a precise wall of dark safe-deposit compartments inside. A modest clear diamond sits on a short cylindrical matte-black display pedestal outside the opening under one controlled warm spotlight. Cinematic photorealistic architectural product visualization, center-right scene with black negative space left. No UI, typography, logos, letters, monograms, watermark, signs, labels, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ff1b023f733e86270b8015b9f9ebc376b0026ed43874a6aa65f146e8bb56c940"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury custody website hero, 16:9, 4K-ready. Create entirely from scratch an enormous open round bank-vault door from layered blackened steel, brass bolts and heavy locking bars, with a precise wall of dark safe-deposit compartments inside. A modest clear diamond sits on a short cylindrical matte-black display pedestal outside the opening under one controlled warm spotlight. Cinematic photorealistic architectural product visualization, center-right scene with black negative space left. No UI, typography, logos, letters, monograms, watermark, signs, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b0a1558c85a8ec515afbca8926a99bfcd809088a5fb988b1bbf17e02141a8a5a"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury custody website hero, 16:9, 4K-ready. Create entirely from scratch an enormous open round bank-vault door from layered blackened steel, brass bolts and heavy locking bars, with a precise wall of dark safe-deposit compartments inside. A modest clear diamond sits on a short cylindrical matte-black display pedestal outside the opening under one controlled warm spotlight. Cinematic photorealistic architectural product visualization, center-right scene with black negative space left. No UI, typography, logos, letters, monograms, watermark, signs, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "4dad0ccfad7fa3ad28ff7d994f0d7ac93a1bd28dc4833c5ea737c4dcf4e64c07"
+    },
+    {
+      "asset_id": "emerald-record-3840x2160",
+      "file": "imagery/emerald-record-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury asset-record scene. A vivid loose faceted emerald rests on a small matte-black plinth beside one elegant completely blank dark rectangular digital-passport card/device with a thin featureless warm-gold rim. Both objects fully visible and fully contained, generous negative space, deep black studio, realistic gem reflections and premium institutional lighting. No screenshot or reference pixels. The card/device surface is empty. Absolutely no text, letters, numbers, UI, QR codes, logos, brand marks, monograms, seals, crests, watermarks, labels, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "8887f20bb6428d1ce156a41a65701bba843c70a3f7fd643db3363e9f82cf71d3"
+    },
+    {
+      "asset_id": "gem-cluster-banner-3840x2160",
+      "file": "imagery/gem-cluster-banner-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury banner image. Arrange a fully visible cluster of loose faceted gemstones—ruby, sapphire, emerald, diamond, amethyst and aquamarine—across low matte-black stone plinths, with every stone separated enough to read cleanly. Deep black studio, restrained warm-gold rim light, premium gemological photography, wide composition with generous negative space and all objects fully inside frame. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b3d62230e851716f792c481bf19a15f532a8f5ede00b5e92f7773dbb2615e289"
+    }
+  ]
+}

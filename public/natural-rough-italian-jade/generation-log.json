@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "natural-rough-italian-jade",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "hero-desktop",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: desktop hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 responsive hero for Natural Rough Italian Jade.\nScene/subject: a complete curated group of rough unpolished Italian jade stones in pale celery, apple and deep moss green with natural fractures and rind, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: wide cinematic layout; primary mineral subject right of center with generous dark negative space on the left for heading and CTA.\nLighting: restrained #78C930 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "7d3ebd6cfb1328ab18a8579562ca108bdb6d074e305031ef7732d8803cf34ea1"
+    },
+    {
+      "asset_id": "hero-mobile",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: mobile hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2160x3840 responsive hero for Natural Rough Italian Jade.\nScene/subject: a complete curated group of rough unpolished Italian jade stones in pale celery, apple and deep moss green with natural fractures and rind, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: tall mobile layout; subject centered around the lower-middle with ample dark space above and every edge fully visible.\nLighting: restrained #78C930 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "01fde927d09f0b64a24f538fc465b3fd206b73f1e2d6be16a5443a041b3fa6bf"
+    },
+    {
+      "asset_id": "hero-tablet-landscape",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-landscape hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2732x2048 responsive hero for Natural Rough Italian Jade.\nScene/subject: a complete curated group of rough unpolished Italian jade stones in pale celery, apple and deep moss green with natural fractures and rind, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: landscape tablet layout; subject placed lower-right with clear upper-left copy space and all objects fully framed.\nLighting: restrained #78C930 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "1197984479f93bcff3ad54b8ce3da152d2c081e821d13c2e145429803f21bb2c"
+    },
+    {
+      "asset_id": "hero-tablet-portrait",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-portrait hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2732 responsive hero for Natural Rough Italian Jade.\nScene/subject: a complete curated group of rough unpolished Italian jade stones in pale celery, apple and deep moss green with natural fractures and rind, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: portrait tablet layout; subject occupies the lower-middle field with a deep vertical copy-safe zone above.\nLighting: restrained #78C930 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "24af062089ad0b1172fcd371713c21c0817304bd4d95916248ae4e2cbe953252"
+    },
+    {
+      "asset_id": "about-material",
+      "file": "imagery/about-rough-lineup.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square editorial mineral section photograph generated from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 detailed specimen lineup of natural rough italian jade.\nScene/subject: six complete specimens matching this material—rough unpolished Italian jade stones in pale celery, apple and deep moss green with natural fractures and rind—arranged in an orderly museum-study composition on matte near-black slate, showing varied size, orientation, fracture face and mineral texture.\nStyle: ultra-photorealistic mineralogical macro photography, geologically credible surfaces.\nComposition: balanced square, all specimens fully visible with clean padding.\nLighting: soft overhead light with restrained #78C930 edge illumination.\nConstraints: rough unpolished specimens only; no text, labels, UI, logos, watermark, certificates, hands, tools, jewelry, extra mineral species or clipped stones.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "3a660d80b7e07c79f56267902153aa54242c7ee20d4c9ae4de31a7b5d35d99b2"
+    },
+    {
+      "asset_id": "secure-custody",
+      "file": "imagery/custody-vault-with-rough-stones.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: wide secure-custody mineral section photograph generated from scratch\nInput image: Image 1 is only a page-level palette and subject reference. Create a wholly new image; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 cinematic secure custody scene for natural rough italian jade.\nScene/subject: dark bank-grade vault with a thick open circular steel door; foreground black archival presentation case holding six complete specimens matching this material—rough unpolished Italian jade stones in pale celery, apple and deep moss green with natural fractures and rind—in separate unbranded compartments.\nStyle: ultra-photorealistic architectural and mineral product photography.\nComposition: wide, case lower right, vault door left background, generous dark negative space; every stone and case edge fully in frame.\nLighting: restrained #78C930 security accents and neutral case light.\nConstraints: rough unpolished specimens only; no text, labels, numbers, UI, logos, watermarks, people, money, weapons, jewelry or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "821915cd4d0c0e3dda8a2abe697d3e7c2e2223d85479029b1ab2ea74a2b95b10"
+    }
+  ]
+}

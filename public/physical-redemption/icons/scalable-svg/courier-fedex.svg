@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none" color="#4D148C" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" role="img">
+  <title>FedEx courier wordmark</title>
+  <g transform="translate(2 4) scale(.85)">
+  <path d="M3 18h16v6H10v6h8v6h-8v10H3Zm17 0h15v6h-8v5h7v6h-7v5h8v6H20Zm16 0h8c9 0 13 5 13 14s-4 14-13 14h-8Zm7 6v16h2c4 0 5-3 5-8s-1-8-5-8Z" fill="#4D148C" stroke="none"/><path d="M50 18h6l3 7 3-7h6l-6 13 7 15h-7l-4-9-4 9h-7l8-15Z" fill="#FF6600" stroke="none"/>
+  </g>
+</svg>

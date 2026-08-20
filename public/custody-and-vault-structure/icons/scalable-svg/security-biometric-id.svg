@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none" color="#D8A038" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" role="img">
+  <title>Biometric identity card</title>
+<rect x="7" y="12" width="50" height="40" rx="5"/><circle cx="22" cy="27" r="7"/><path d="M12 44c2-9 5-13 10-13s8 4 10 13M37 24h13m-13 8h13m-13 8h8"/><path d="M40 38c0-6 4-10 8-10s8 4 8 10m-12 2c0-4 2-7 4-7s4 3 4 7c0 5 1 9 3 12"/>
+</svg>

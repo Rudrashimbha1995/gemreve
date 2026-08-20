@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none" color="#D8A038" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" role="img">
+  <title>Shield with audit rosette</title>
+  <path d="M32 5c-8 6-16 8-24 9l3 21c2 12 9 20 21 25 12-5 19-13 21-25l3-21c-8-1-16-3-24-9Z"/><path d="m32 19 4 6 7-2-2 7 6 4-7 3 1 7-7-2-4 6-3-7-7 1 2-7-6-4 7-3-1-7 7 2Z"/><circle cx="32" cy="34" r="4"/>
+</svg>

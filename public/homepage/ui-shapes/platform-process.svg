@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="360" viewBox="0 0 2048 360" role="img">
+  <title>8-step connected-cards process geometry</title>
+  <path d="M120 180H1928" stroke="#D8BC77" stroke-opacity=".52" stroke-width="8"/>
+  <rect x="44" y="122" width="152" height="116" rx="20" fill="#0E1113" stroke="#D8BC77" stroke-width="8"/>
+  <rect x="302" y="122" width="152" height="116" rx="20" fill="#0E1113" stroke="#D8BC77" stroke-width="8"/>
+  <rect x="561" y="122" width="152" height="116" rx="20" fill="#0E1113" stroke="#D8BC77" stroke-width="8"/>
+  <rect x="819" y="122" width="152" height="116" rx="20" fill="#0E1113" stroke="#D8BC77" stroke-width="8"/>
+  <rect x="1077" y="122" width="152" height="116" rx="20" fill="#0E1113" stroke="#D8BC77" stroke-width="8"/>
+  <rect x="1335" y="122" width="152" height="116" rx="20" fill="#0E1113" stroke="#D8BC77" stroke-width="8"/>
+  <rect x="1594" y="122" width="152" height="116" rx="20" fill="#0E1113" stroke="#D8BC77" stroke-width="8"/>
+  <rect x="1852" y="122" width="152" height="116" rx="20" fill="#0E1113" stroke="#D8BC77" stroke-width="8"/>
+</svg>

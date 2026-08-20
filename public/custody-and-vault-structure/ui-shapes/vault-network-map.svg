@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="780" viewBox="0 0 1600 780" role="img">
+  <title>Custody Vault Network map</title>
+  <path d="M6 6H1594V774H6Z" fill="none" stroke="#4E3A1A" stroke-width="10"/>
+  <path d="M145 232l74-96 126-30 112 48 68 92-52 66-73-18-35 88-92 18-58-76-70-24Z" fill="#D8BC77" fill-opacity=".12" stroke="#D8BC77" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M424 404l82 42 36 94-34 144-56 54-44-84 16-104-42-76Z" fill="#D8BC77" fill-opacity=".12" stroke="#D8BC77" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M656 192l66-48 96 22 48 56-54 58-88-8-70-34Z" fill="#D8BC77" fill-opacity=".12" stroke="#D8BC77" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M770 302l106 34 64 112-26 164-74 92-78-102 34-116-62-96Z" fill="#D8BC77" fill-opacity=".12" stroke="#D8BC77" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M874 170l150-76 212 26 174 92-28 112-118 20-82-52-96 38-92-74-116-8Z" fill="#D8BC77" fill-opacity=".12" stroke="#D8BC77" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M1266 520l104-44 108 62-24 92-124 28-72-64Z" fill="#D8BC77" fill-opacity=".12" stroke="#D8BC77" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M178 458C430 260 672 524 910 314s386-72 520 40" fill="none" stroke="#4E3A1A" stroke-width="6" stroke-dasharray="18 18"/>
+  <path d="M716 292C662 232 670 156 716 140C762 156 770 232 716 292Z" fill="#D8BC77" fill-opacity=".18" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M702 208a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z" fill="#D8BC77" stroke="none"/>
+  <path d="M1118 398C1064 338 1072 262 1118 246C1164 262 1172 338 1118 398Z" fill="#D8BC77" fill-opacity=".18" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M1104 314a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z" fill="#D8BC77" stroke="none"/>
+  <path d="M1238 574C1184 514 1192 438 1238 422C1284 438 1292 514 1238 574Z" fill="#D8BC77" fill-opacity=".18" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M1224 490a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z" fill="#D8BC77" stroke="none"/>
+  <path d="M328 326C274 266 282 190 328 174C374 190 382 266 328 326Z" fill="#D8BC77" fill-opacity=".18" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M314 242a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z" fill="#D8BC77" stroke="none"/>
+</svg>

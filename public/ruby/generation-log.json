@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "page": "ruby",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "hero-desktop",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: desktop hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 responsive hero for Ruby.\nScene/subject: one complete deep pigeon-blood crimson rectangular emerald-step-cut ruby on dark mineral rock, restrained internal silk and saturated red refraction, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: wide cinematic layout; primary mineral subject right of center with generous dark negative space on the left for heading and CTA.\nLighting: restrained #F22845 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "695cbe2bb44834b6cdcb905ba2b925d95a88846c8e4e901e879b3b46db0362ce"
+    },
+    {
+      "asset_id": "hero-mobile",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: mobile hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2160x3840 responsive hero for Ruby.\nScene/subject: one complete deep pigeon-blood crimson rectangular emerald-step-cut ruby on dark mineral rock, restrained internal silk and saturated red refraction, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: tall mobile layout; subject centered around the lower-middle with ample dark space above and every edge fully visible.\nLighting: restrained #F22845 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b8a8d4aca96f640c519835b9c31a22256eaa7083040cf3b1a295180bb239fa5f"
+    },
+    {
+      "asset_id": "hero-tablet-landscape",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-landscape hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2732x2048 responsive hero for Ruby.\nScene/subject: one complete deep pigeon-blood crimson rectangular emerald-step-cut ruby on dark mineral rock, restrained internal silk and saturated red refraction, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: landscape tablet layout; subject placed lower-right with clear upper-left copy space and all objects fully framed.\nLighting: restrained #F22845 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "fa025e8bab604eedac4d83d44e78ab18d71fb28de1584388dff437ea2afe0991"
+    },
+    {
+      "asset_id": "hero-tablet-portrait",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-portrait hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2732 responsive hero for Ruby.\nScene/subject: one complete deep pigeon-blood crimson rectangular emerald-step-cut ruby on dark mineral rock, restrained internal silk and saturated red refraction, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: portrait tablet layout; subject occupies the lower-middle field with a deep vertical copy-safe zone above.\nLighting: restrained #F22845 edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ca05936ff0789fbce9826f531ab632b4719798ad8c699a76b011ce72a6925c04"
+    },
+    {
+      "asset_id": "about-material",
+      "file": "imagery/about-gem-lineup.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square editorial gemstone section photograph generated from scratch\nInput image: Image 1 is only a page-level gemstone, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 visual journey for Ruby.\nScene/subject: six complete ruby specimens arranged from a natural crystal fragment through intermediate preforms to several finished precision cuts on matte near-black slate.\nStyle: ultra-photorealistic luxury gemological macro photography, physically plausible surfaces and optics.\nComposition: balanced square, all specimens fully visible with clean padding.\nLighting: soft overhead light with restrained #F22845 edge illumination.\nConstraints: no text, labels, UI, logos, watermark, certificates, hands, tools, jewelry settings, extra mineral species or clipped stones.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "ebfe9b56aabe05309f0130813c0dcddda91606a522f5850b35d1ba93ec747e15"
+    },
+    {
+      "asset_id": "secure-custody",
+      "file": "imagery/custody-vault-and-gems.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: wide secure-custody gemstone section photograph generated from scratch\nInput image: Image 1 is only a page-level palette and subject reference. Create a wholly new image; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 cinematic secure custody scene for Ruby.\nScene/subject: dark bank-grade vault with a thick open circular steel door; foreground black archival presentation case holding six complete loose ruby gemstones in varied precision cuts and separate unbranded compartments.\nStyle: ultra-photorealistic architectural and gemstone product photography.\nComposition: wide, case lower right, vault door left background, generous dark negative space; every stone and case edge fully in frame.\nLighting: restrained #F22845 security accents and neutral case light.\nConstraints: no text, labels, numbers, UI, logos, watermarks, people, money, weapons, jewelry settings or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "09f02639ec76cc0475e98492dae0abdc511a941ea58b8d25db322f942b24482c"
+    }
+  ]
+}

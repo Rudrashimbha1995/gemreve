@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "Explore Gemstone Assets",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#02070A",
+      "rgb": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#081218",
+      "rgb": [
+        8,
+        18,
+        24
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#0C1C2D",
+      "rgb": [
+        12,
+        28,
+        45
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#56381E",
+      "rgb": [
+        86,
+        56,
+        30
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#D0933B",
+      "rgb": [
+        208,
+        147,
+        59
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#D0933B",
+      "rgb": [
+        208,
+        147,
+        59
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#D0933B",
+      "rgb": [
+        208,
+        147,
+        59
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#E2CDA5",
+      "rgb": [
+        226,
+        205,
+        165
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#8BAFA0",
+      "rgb": [
+        139,
+        175,
+        160
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#5E776E",
+      "rgb": [
+        94,
+        119,
+        110
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#9C653A",
+      "rgb": [
+        156,
+        101,
+        58
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

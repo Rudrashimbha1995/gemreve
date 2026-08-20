@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none" color="#D8A038" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" role="img">
+  <title>Circular monitoring currency dial</title>
+  <circle cx="32" cy="32" r="23"/><path d="M47 18a19 19 0 0 0-29-1l-4 5m4-5v8H10M17 47a19 19 0 0 0 30-1l4-5m-4 5v-8h8"/><path d="M37 24c-6-4-11-1-11 3 0 6 12 3 12 9 0 5-7 7-13 3M32 21v22"/>
+</svg>

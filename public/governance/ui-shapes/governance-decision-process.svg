@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1280" viewBox="0 0 1600 1280" role="img">
+  <title>Governance five-step decision process</title>
+  <path d="M220 140V1140" fill="none" stroke="#D8BC77" stroke-width="7" stroke-dasharray="18 18"/>
+  <path d="M158 140a62 62 0 1 0 124 0a62 62 0 1 0 -124 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M358 140a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M550 106H1480M550 174H1320" fill="none" stroke="#543A19" stroke-width="16" stroke-linecap="round"/>
+  <path d="M158 390a62 62 0 1 0 124 0a62 62 0 1 0 -124 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M358 390a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M550 356H1480M550 424H1320" fill="none" stroke="#543A19" stroke-width="16" stroke-linecap="round"/>
+  <path d="M158 640a62 62 0 1 0 124 0a62 62 0 1 0 -124 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M358 640a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M550 606H1480M550 674H1320" fill="none" stroke="#543A19" stroke-width="16" stroke-linecap="round"/>
+  <path d="M158 890a62 62 0 1 0 124 0a62 62 0 1 0 -124 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M358 890a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M550 856H1480M550 924H1320" fill="none" stroke="#543A19" stroke-width="16" stroke-linecap="round"/>
+  <path d="M158 1140a62 62 0 1 0 124 0a62 62 0 1 0 -124 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M358 1140a72 72 0 1 0 144 0a72 72 0 1 0 -144 0Z" fill="#0E1214" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M550 1106H1480M550 1174H1320" fill="none" stroke="#543A19" stroke-width="16" stroke-linecap="round"/>
+</svg>

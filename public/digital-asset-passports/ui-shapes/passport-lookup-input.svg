@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="224" viewBox="0 0 1600 224" role="img">
+  <title>search field geometry</title>
+  <rect x="4" y="4" width="1592" height="216" rx="24" fill="#091218" stroke="#D8BC77" stroke-opacity=".62" stroke-width="8"/>
+  <circle cx="112" cy="104" r="44" fill="none" stroke="#D8BC77" stroke-width="8"/><path d="m144 136 42 42" stroke="#D8BC77" stroke-width="8" stroke-linecap="round"/>
+</svg>

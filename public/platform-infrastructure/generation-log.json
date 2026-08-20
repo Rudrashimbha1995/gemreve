@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "page": "platform-infrastructure",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury platform-infrastructure website hero, 16:9, 4K-ready. Create entirely from scratch a central black-and-gold octagonal pedestal supporting an unbranded ornamental shield with four jewel-colored faceted stones and a blank center. Four compact matte-black server and secure-compute modules surround it, connected by glowing gold circuit pathways in a black floor. Keep all equipment abstract and unlabeled. Cinematic photorealistic 3D infrastructure visualization, network center-right with quiet dark space left. No UI, typography, labels, logos, letters, monograms, watermark, brand crest, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "03cec01970219fd093a0b1d6d9b4a1c01a6afddc43b703b2466d129c16a6a839"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury platform-infrastructure website hero, 16:9, 4K-ready. Create entirely from scratch a central black-and-gold octagonal pedestal supporting an unbranded ornamental shield with four jewel-colored faceted stones and a blank center. Four compact matte-black server and secure-compute modules surround it, connected by glowing gold circuit pathways in a black floor. Keep all equipment abstract and unlabeled. Cinematic photorealistic 3D infrastructure visualization, network center-right with quiet dark space left. No UI, typography, labels, logos, letters, monograms, watermark, brand crest, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "f935057f5958e29bfdc962a123a9394a56d33a1a64dba6b6b43143797a362cf3"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury platform-infrastructure website hero, 16:9, 4K-ready. Create entirely from scratch a central black-and-gold octagonal pedestal supporting an unbranded ornamental shield with four jewel-colored faceted stones and a blank center. Four compact matte-black server and secure-compute modules surround it, connected by glowing gold circuit pathways in a black floor. Keep all equipment abstract and unlabeled. Cinematic photorealistic 3D infrastructure visualization, network center-right with quiet dark space left. No UI, typography, labels, logos, letters, monograms, watermark, brand crest, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "4f288a36435947c4338b9f1e95719d4b4e4663af9aac2e9c3856a42edc6a74d5"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: stylized-concept. Asset type: wide luxury platform-infrastructure website hero, 16:9, 4K-ready. Create entirely from scratch a central black-and-gold octagonal pedestal supporting an unbranded ornamental shield with four jewel-colored faceted stones and a blank center. Four compact matte-black server and secure-compute modules surround it, connected by glowing gold circuit pathways in a black floor. Keep all equipment abstract and unlabeled. Cinematic photorealistic 3D infrastructure visualization, network center-right with quiet dark space left. No UI, typography, labels, logos, letters, monograms, watermark, brand crest, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "06ec633246771697c43b05441e555c23be293ae7445343275b285e5c318b476c"
+    },
+    {
+      "asset_id": "open-vault-gem-collection-3840x2160",
+      "file": "imagery/open-vault-gem-collection-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury scene. A large circular institutional vault door stands fully open in a dark charcoal chamber; centered inside on low black velvet plinths is a fully visible collection of loose faceted gemstones including ruby, sapphire, emerald, diamond and amethyst, with restrained warm-gold rim lighting and realistic reflections. Keep the complete vault doorway, door and gemstones inside frame with generous margins and negative space. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "d3c6caf50a5acc9496e57c298e16a27e33417b8d95e41ba62e2b48d10b8be7da"
+    }
+  ]
+}

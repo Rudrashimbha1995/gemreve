@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="360" viewBox="0 0 2048 360" role="img">
+  <title>6-step numbered-circles process geometry</title>
+  <path d="M120 180H1928" stroke="#D8BC77" stroke-opacity=".52" stroke-width="8"/>
+  <circle cx="120" cy="180" r="58" fill="#09141A" stroke="#D8BC77" stroke-width="8"/>
+  <circle cx="482" cy="180" r="58" fill="#09141A" stroke="#D8BC77" stroke-width="8"/>
+  <circle cx="843" cy="180" r="58" fill="#09141A" stroke="#D8BC77" stroke-width="8"/>
+  <circle cx="1205" cy="180" r="58" fill="#09141A" stroke="#D8BC77" stroke-width="8"/>
+  <circle cx="1566" cy="180" r="58" fill="#09141A" stroke="#D8BC77" stroke-width="8"/>
+  <circle cx="1928" cy="180" r="58" fill="#09141A" stroke="#D8BC77" stroke-width="8"/>
+</svg>

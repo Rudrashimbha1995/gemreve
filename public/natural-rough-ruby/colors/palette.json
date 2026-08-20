@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "NATURAL ROUGH RUBY",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#030709",
+      "rgb": [
+        3,
+        7,
+        9
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#101112",
+      "rgb": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#1B1B1B",
+      "rgb": [
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#593932",
+      "rgb": [
+        89,
+        57,
+        50
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#AC6A72",
+      "rgb": [
+        172,
+        106,
+        114
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#B18E8F",
+      "rgb": [
+        177,
+        142,
+        143
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#BA2637",
+      "rgb": [
+        186,
+        38,
+        55
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#D5CFCF",
+      "rgb": [
+        213,
+        207,
+        207
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#B4A2A2",
+      "rgb": [
+        180,
+        162,
+        162
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#030605",
+      "rgb": [
+        3,
+        6,
+        5
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#BA2637",
+      "rgb": [
+        186,
+        38,
+        55
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#F4324B",
+      "rgb": [
+        244,
+        50,
+        75
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

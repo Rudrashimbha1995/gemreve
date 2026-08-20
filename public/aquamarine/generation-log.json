@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "page": "aquamarine",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "hero-desktop",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: desktop hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 responsive hero for Aquamarine.\nScene/subject: one complete pale sky-blue rectangular emerald-step-cut aquamarine held by dark precision tweezers just above wet near-black mineral rocks, crisp beveled corners and physically plausible pale-cyan refraction, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: wide cinematic layout; primary mineral subject right of center with generous dark negative space on the left for heading and CTA.\nLighting: restrained #65D8EE edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "5be81d0d45a80c0d29f60b7f7e04ab252c8051fe8d8f0c5af392fb34c9b48068"
+    },
+    {
+      "asset_id": "hero-mobile",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: mobile hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2160x3840 responsive hero for Aquamarine.\nScene/subject: one complete pale sky-blue rectangular emerald-step-cut aquamarine held by dark precision tweezers just above wet near-black mineral rocks, crisp beveled corners and physically plausible pale-cyan refraction, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: tall mobile layout; subject centered around the lower-middle with ample dark space above and every edge fully visible.\nLighting: restrained #65D8EE edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "bab82fbf6afba356bd771ebd7d87767472fe6f67f6b4d5ee0adfb8fe959deced"
+    },
+    {
+      "asset_id": "hero-tablet-landscape",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-landscape hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2732x2048 responsive hero for Aquamarine.\nScene/subject: one complete pale sky-blue rectangular emerald-step-cut aquamarine held by dark precision tweezers just above wet near-black mineral rocks, crisp beveled corners and physically plausible pale-cyan refraction, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: landscape tablet layout; subject placed lower-right with clear upper-left copy space and all objects fully framed.\nLighting: restrained #65D8EE edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "f2fded71691f23dd4597555123205b8136df085b085e2a0f012f7a0d0300c794"
+    },
+    {
+      "asset_id": "hero-tablet-portrait",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: tablet-portrait hero photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2732 responsive hero for Aquamarine.\nScene/subject: one complete pale sky-blue rectangular emerald-step-cut aquamarine held by dark precision tweezers just above wet near-black mineral rocks, crisp beveled corners and physically plausible pale-cyan refraction, presented against wet near-black slate and a deep charcoal background.\nStyle: ultra-photorealistic luxury gemstone and mineral product photography with geologically and optically credible detail.\nComposition: portrait tablet layout; subject occupies the lower-middle field with a deep vertical copy-safe zone above.\nLighting: restrained #65D8EE edge illumination, soft neutral key light, dimensional shadows.\nConstraints: no text, labels, UI, logos, watermarks, certificates, jewelry, people, extra mineral species or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "e9987896894b53a2684198aff68de33d8ed73c075af65d6548f911f3b63806b8"
+    },
+    {
+      "asset_id": "bottom-cta",
+      "file": "imagery/bottom-cta-vault.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: wide luxury investment CTA photograph generated entirely from scratch\nInput image: Image 1 is only a page-level palette, gemstone and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 3840x2160 cinematic private gemstone vault for an aquamarine investment page.\nScene/subject: sophisticated dark secure-depository corridor with a thick open circular steel vault door, modular black archival cases, and one foreground open presentation case containing a curated row of complete pale sky-blue aquamarines in several cuts plus one natural aquamarine crystal.\nStyle: ultra-photorealistic high-end architectural and gemstone product photography.\nComposition: wide panoramic view, vault door in left background, open case lower right, generous deep-black negative space suitable for page copy; every gem and case edge fully visible.\nLighting: restrained pale-cyan architectural light, neutral case lighting, faint antique-gold details.\nConstraints: no text, labels, numbers, UI, logos, watermarks, people, money, weapons, jewelry, documents or clipped objects.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "f9e70cd3b5733347ed2d9522003377659b6ff8c9c34054beeb5f73eae82c4034"
+    },
+    {
+      "asset_id": "certification-dossier",
+      "file": "imagery/certificate-dossier-unbranded.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square gemstone certification still life generated entirely from scratch\nInput image: Image 1 is only a page-level gemstone, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 premium unbranded gemological dossier scene for aquamarine verification.\nScene/subject: an open black leather presentation folio on a dark stone desk; right side contains one complete pale sky-blue emerald-cut aquamarine in a fitted black recess, left side contains a clean cream security panel made only of embossed geometric guilloche lines, circles and blank measurement boxes.\nStyle: ultra-photorealistic luxury product photography, credible materials, exacting laboratory mood.\nComposition: folio fully visible in three-quarter view with generous dark padding; gemstone and both panels unobstructed.\nLighting: neutral softbox with subtle cyan rim light.\nConstraints: absolutely no words, letters, numbers, signatures, stamps, seals, barcodes, QR codes, UI, logos, watermarks, hands, tools, jewelry, extra gemstones or clipped edges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "00e8086e55f7f9d1df183e2342c115043a57178a0c7288c55a9c82e1d8aa36e7"
+    },
+    {
+      "asset_id": "gem-detail",
+      "file": "imagery/details-aquamarine-square.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square gemstone detail photograph generated entirely from scratch\nInput image: Image 1 is only a page-level gemstone, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 ultra-high-detail macro photograph of one complete pale sky-blue aquamarine in a precise rectangular emerald step cut.\nScene/subject: the loose gemstone rests on textured wet near-black slate, with realistic internal inclusions, pale cyan refraction and crisp beveled corners.\nStyle: premium photorealistic luxury gemstone catalog photography, physically plausible optics.\nComposition: single complete stone centered slightly right, fully in frame, generous dark padding for page layout.\nLighting: soft cool overhead key, delicate cyan edge light, restrained highlights.\nConstraints: no text, labels, UI, logos, watermarks, hands, tweezers, jewelry, certificates, other gems or clipped edges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "673e619f308ca1e322552de2bd7e1797cb33156e4f13d4b540eabb88919f455e"
+    },
+    {
+      "asset_id": "gallery-cushion-cut",
+      "file": "imagery/gallery-cushion-cut.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square gemstone gallery photograph generated entirely from scratch\nInput image: Image 1 is only a page-level gemstone, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 hero-grade macro photograph of one complete pale sky-blue aquamarine in a cushion brilliant cut.\nScene/subject: loose stone resting on matte near-black mineral slate, a softly rounded square silhouette with deep lively brilliant facets, realistic pale inclusions and cyan refraction, no setting.\nStyle: ultra-photorealistic luxury gemstone catalog photography, physically plausible optics and facets.\nComposition: one stone centered, fully visible with even breathing room on every side.\nLighting: cool soft key, controlled cyan rim, restrained sparkle.\nConstraints: no text, labels, UI, logos, watermarks, hands, tools, jewelry, certificates, other gems or clipped stone.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6e56e698a7272d05c23a456f3bab5a23be4b5a9a3ec44cd6e92c6d07f9dfb679"
+    },
+    {
+      "asset_id": "gallery-emerald-cut",
+      "file": "imagery/gallery-emerald-cut.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square gemstone gallery photograph generated entirely from scratch\nInput image: Image 1 is only a page-level gemstone, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 hero-grade macro photograph of one complete pale sky-blue aquamarine in a rectangular emerald step cut.\nScene/subject: loose stone resting on matte near-black mineral slate, a crisp rectangular silhouette with clipped corners and concentric step facets, realistic pale inclusions and cyan refraction, no setting.\nStyle: ultra-photorealistic luxury gemstone catalog photography, physically plausible optics and facets.\nComposition: one stone centered, fully visible with even breathing room on every side.\nLighting: cool soft key, controlled cyan rim, restrained sparkle.\nConstraints: no text, labels, UI, logos, watermarks, hands, tools, jewelry, certificates, other gems or clipped stone.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "9756d407606568acafcef5afe3db33607640411fa08fc4ed5eb993879dd2546c"
+    },
+    {
+      "asset_id": "gallery-natural-crystal",
+      "file": "imagery/gallery-natural-crystal.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square mineral gallery photograph generated entirely from scratch\nInput image: Image 1 is only a page-level mineral, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 hero-grade macro photograph of one complete natural rough aquamarine crystal.\nScene/subject: a pale sky-blue transparent-to-translucent hexagonal beryl prism with lengthwise growth lines, natural broken termination, delicate internal veils and a small cream pegmatite matrix base, resting on matte near-black slate.\nStyle: ultra-photorealistic mineralogical specimen photography, geologically credible surfaces.\nComposition: one complete upright crystal centered, fully visible with even breathing room on every side.\nLighting: cool soft key, controlled cyan rim, restrained highlights.\nConstraints: rough unpolished specimen only; no text, labels, UI, logos, watermarks, hands, tools, jewelry, certificates, other minerals or clipped crystal.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "948279059164fb8430cd0aa74123e6cf97cddcf9cc5ec40477ceca75f3d86e5a"
+    },
+    {
+      "asset_id": "gallery-oval-cut",
+      "file": "imagery/gallery-oval-cut.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square gemstone gallery photograph generated entirely from scratch\nInput image: Image 1 is only a page-level gemstone, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 hero-grade macro photograph of one complete pale sky-blue aquamarine in a oval brilliant cut.\nScene/subject: loose stone resting on matte near-black mineral slate, a graceful elongated oval silhouette with symmetrical brilliant facets, realistic pale inclusions and cyan refraction, no setting.\nStyle: ultra-photorealistic luxury gemstone catalog photography, physically plausible optics and facets.\nComposition: one stone centered, fully visible with even breathing room on every side.\nLighting: cool soft key, controlled cyan rim, restrained sparkle.\nConstraints: no text, labels, UI, logos, watermarks, hands, tools, jewelry, certificates, other gems or clipped stone.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "4385fa631dad2b12221570d8890bd90a4dd778e2a482f972429830f71453a66b"
+    },
+    {
+      "asset_id": "gallery-pear-cut",
+      "file": "imagery/gallery-pear-cut.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square gemstone gallery photograph generated entirely from scratch\nInput image: Image 1 is only a page-level gemstone, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 hero-grade macro photograph of one complete pale sky-blue aquamarine in a pear brilliant cut.\nScene/subject: loose stone resting on matte near-black mineral slate, a balanced teardrop silhouette with a crisp point and rounded lobe, realistic pale inclusions and cyan refraction, no setting.\nStyle: ultra-photorealistic luxury gemstone catalog photography, physically plausible optics and facets.\nComposition: one stone centered, fully visible with even breathing room on every side.\nLighting: cool soft key, controlled cyan rim, restrained sparkle.\nConstraints: no text, labels, UI, logos, watermarks, hands, tools, jewelry, certificates, other gems or clipped stone.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "40933bfe0d80651cec19ffa5154a861e677ec1d4e1240c6d9deddb07c5623d56"
+    },
+    {
+      "asset_id": "gallery-round-cut",
+      "file": "imagery/gallery-round-cut.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square gemstone gallery photograph generated entirely from scratch\nInput image: Image 1 is only a page-level gemstone, palette and mood reference. Create a wholly new photograph; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 hero-grade macro photograph of one complete pale sky-blue aquamarine in a round brilliant cut.\nScene/subject: loose stone resting on matte near-black mineral slate, a perfectly circular face-up silhouette with precise radial brilliant facets, realistic pale inclusions and cyan refraction, no setting.\nStyle: ultra-photorealistic luxury gemstone catalog photography, physically plausible optics and facets.\nComposition: one stone centered, fully visible with even breathing room on every side.\nLighting: cool soft key, controlled cyan rim, restrained sparkle.\nConstraints: no text, labels, UI, logos, watermarks, hands, tools, jewelry, certificates, other gems or clipped stone.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "fb52fa65d6d391441c3472ed937d464df1fa0c0f5d5a253a9180728887bca040"
+    },
+    {
+      "asset_id": "origin-map",
+      "file": "imagery/origin-map-text-free.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Use case: product-mockup\nAsset type: square editorial origin-map graphic generated entirely from scratch\nInput image: Image 1 is only a page-level palette and mood reference. Create a wholly new graphic; never crop, extract, upscale, trace or copy screenshot pixels.\nPrimary request: 2048x2048 text-free dark topographic world-map detail focused on the South Atlantic, eastern South America and southern Africa, suggesting an aquamarine journey from Brazil toward Europe.\nScene/subject: elegant charcoal relief-map surface with faint coastline geometry, two small pale-cyan circular location markers and one thin curved cyan route line crossing the Atlantic.\nStyle: sophisticated financial-product editorial cartography, subtle depth, minimal and premium.\nComposition: balanced square, uncluttered, full map edges, route clearly legible without labels.\nLighting/color: near-black, graphite, pale cyan and restrained antique-gold micro-accents.\nConstraints: absolutely no words, letters, numbers, flags, labels, legends, UI, logos, watermarks, QR codes, photographs or clipped markers.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "1c48471bba5f6596087e564bf3d4125160322d6bcf39f9269a33193fc772d7c5"
+    }
+  ]
+}

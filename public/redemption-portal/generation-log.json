@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "page": "redemption-portal",
+  "generator": "built-in imagegen",
+  "entries": [
+    {
+      "asset_id": "desktop-3840x2160",
+      "file": "hero/desktop-3840x2160.png",
+      "device": "desktop",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury redemption-portal website hero, 16:9, 4K-ready. Create entirely from scratch an unbranded matte-black laptop open at a three-quarter angle, its screen a clean near-black reflective surface with only a subtle abstract amber network glow and no dashboard, windows, charts, icons, or text. Beside it, an open black velvet presentation box holds a vivid oval ruby, with a small upright cream certificate card nearby that is completely blank. All hardware is plain. Premium cinematic product photography, objects center-right with deep-black negative space left. No UI, typography, logos, letters, numbers, monograms, watermark, QR code, labels, or added objects. Compose a native 16:9 desktop scene with the subject group center-right and broad clean copy-safe negative space on the left; keep every object fully framed. Output target: 3840 × 2160 pixels (16:9). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "9e17636167102cb3f09d3d24131bd8f5a0f9075a691beadba0e3931fee27ba6d"
+    },
+    {
+      "asset_id": "tablet-landscape-2732x2048",
+      "file": "hero/tablet-landscape-2732x2048.png",
+      "device": "tablet-landscape",
+      "dimensions": "2732x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury redemption-portal website hero, 16:9, 4K-ready. Create entirely from scratch an unbranded matte-black laptop open at a three-quarter angle, its screen a clean near-black reflective surface with only a subtle abstract amber network glow and no dashboard, windows, charts, icons, or text. Beside it, an open black velvet presentation box holds a vivid oval ruby, with a small upright cream certificate card nearby that is completely blank. All hardware is plain. Premium cinematic product photography, objects center-right with deep-black negative space left. No UI, typography, logos, letters, numbers, monograms, watermark, QR code, labels, or added objects. Compose a native 4:3 tablet-landscape scene, moving the complete subject group slightly right and inward while protecting a clean left copy zone; do not crop a landscape render. Output target: 2732 × 2048 pixels (4:3). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "564f8ca19051410e39bdfb3b7677b4c6b24020ce006e432bc7cb701ef9aadb1f"
+    },
+    {
+      "asset_id": "tablet-portrait-2048x2732",
+      "file": "hero/tablet-portrait-2048x2732.png",
+      "device": "tablet-portrait",
+      "dimensions": "2048x2732",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury redemption-portal website hero, 16:9, 4K-ready. Create entirely from scratch an unbranded matte-black laptop open at a three-quarter angle, its screen a clean near-black reflective surface with only a subtle abstract amber network glow and no dashboard, windows, charts, icons, or text. Beside it, an open black velvet presentation box holds a vivid oval ruby, with a small upright cream certificate card nearby that is completely blank. All hardware is plain. Premium cinematic product photography, objects center-right with deep-black negative space left. No UI, typography, logos, letters, numbers, monograms, watermark, QR code, labels, or added objects. Compose a native 3:4 tablet-portrait scene with the complete subject group in the lower-middle and clean copy-safe space above; do not crop another aspect ratio. Output target: 2048 × 2732 pixels (3:4). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "1f50f1eef0574b4246f22e4e61bb0dc5ba9fd5242f928869d041e2fcce603590"
+    },
+    {
+      "asset_id": "mobile-2160x3840",
+      "file": "hero/mobile-2160x3840.png",
+      "device": "mobile",
+      "dimensions": "2160x3840",
+      "generator": "built-in imagegen",
+      "prompt": "Create an original image; do not ingest, crop, trace, extract, upscale or reuse any screenshot pixels. Use case: product-mockup. Asset type: wide luxury redemption-portal website hero, 16:9, 4K-ready. Create entirely from scratch an unbranded matte-black laptop open at a three-quarter angle, its screen a clean near-black reflective surface with only a subtle abstract amber network glow and no dashboard, windows, charts, icons, or text. Beside it, an open black velvet presentation box holds a vivid oval ruby, with a small upright cream certificate card nearby that is completely blank. All hardware is plain. Premium cinematic product photography, objects center-right with deep-black negative space left. No UI, typography, logos, letters, numbers, monograms, watermark, QR code, labels, or added objects. Compose a native 9:16 mobile scene with all objects small and fully contained in the lower half and a deep clean text-safe upper half; do not crop another aspect ratio. Output target: 2160 × 3840 pixels (9:16). Absolutely no text, letters, numbers, UI, logos, monograms, labels, badges, borders or watermarks.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "6a2db1f8ccaf5931135f1908812277177ee70eea5815819e44d57a29a342806f"
+    },
+    {
+      "asset_id": "jewelry-box-ruby-2048x2048",
+      "file": "imagery/jewelry-box-ruby-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic luxury product image of one fully open black velvet jewelry presentation box holding one faceted ruby, entirely contained over black stone with generous margins and warm-gold rim light. No screenshot pixels, text, letters, numbers, UI, logos, marks, watermarks, labels, QR codes, certificates, seals, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "3780310f091a0cbbf3cccdf420932ca1756578607b093fbfa49cc89cc2f69cc0"
+    },
+    {
+      "asset_id": "gloved-ruby-inspection-2048x2048",
+      "file": "imagery/gloved-ruby-inspection-2048x2048.png",
+      "device": "universal",
+      "dimensions": "2048x2048",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a square 1:1 high-definition photorealistic commercial image. Show exactly two fully visible black nitrile laboratory gloves arranged as separate complete hand forms, each visible continuously from its cuff opening through every fingertip, carefully presenting one vivid faceted ruby between their index fingertips. Make the two complete gloved hands deliberately small and fully contained within the center 70% of frame, with at least 15% empty deep-black margin at left, right, top and bottom. Black stone work surface, restrained warm-gold rim light, realistic material detail, premium gemological inspection mood. Do not use screenshot/reference pixels. No hand, finger, wrist, cuff or ruby touches or crosses an edge; nothing is cropped. No arms beyond the glove cuffs. Absolutely no text, letters, numbers, UI, logos, monograms, brand marks, crests, watermarks, borders, labels, QR codes, plaques or badges.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "66b6c619041986eb012e5d718a59a3ea8174d1c5addbbdad2ff70185bb1101e6"
+    },
+    {
+      "asset_id": "gem-cluster-banner-3840x2160",
+      "file": "imagery/gem-cluster-banner-3840x2160.png",
+      "device": "universal",
+      "dimensions": "3840x2160",
+      "generator": "built-in imagegen",
+      "prompt": "Create entirely from scratch a 16:9 high-definition photorealistic luxury banner image. Arrange a fully visible cluster of loose faceted gemstones—ruby, sapphire, emerald, diamond, amethyst and aquamarine—across low matte-black stone plinths, with every stone separated enough to read cleanly. Deep black studio, restrained warm-gold rim light, premium gemological photography, wide composition with generous negative space and all objects fully inside frame. No screenshot or reference pixels. Absolutely no text, letters, numbers, UI, logos, brand marks, monograms, watermarks, labels, QR codes, certificates, crests, badges, borders or frames.",
+      "source_policy": "generated from scratch; full mockup used only as visual reference; no screenshot pixels",
+      "sha256": "b3d62230e851716f792c481bf19a15f532a8f5ede00b5e92f7773dbb2615e289"
+    }
+  ]
+}

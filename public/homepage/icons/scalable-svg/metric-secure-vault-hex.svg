@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none" color="#D8BC77" stroke="currentColor" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" role="img">
+  <title>Hexagonal cube vault mark</title>
+<path d="m32 5 23 14v27L32 59 9 46V19Z"/><path d="m9 19 23 14 23-14M32 33v26"/><circle cx="32" cy="33" r="8" fill="#071012"/><circle cx="32" cy="33" r="3"/><path d="M32 25v5m0 6v5M24 33h5m6 0h5"/>
+</svg>

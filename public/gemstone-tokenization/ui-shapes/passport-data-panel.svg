@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="900" viewBox="0 0 1680 900" role="img">
+  <title>Tokenization example passport panel</title>
+  <path d="M6 6H1674V894H6Z" fill="#09101B" stroke="#D8BC77" stroke-width="10"/>
+  <path d="M330 6V894" fill="none" stroke="#4C3C22" stroke-width="8"/>
+  <path d="M48 96H282" fill="none" stroke="#4C3C22" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 197H282" fill="none" stroke="#4C3C22" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 298H282" fill="none" stroke="#4C3C22" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 399H282" fill="none" stroke="#4C3C22" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 500H282" fill="none" stroke="#4C3C22" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 601H282" fill="none" stroke="#4C3C22" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 702H282" fill="none" stroke="#4C3C22" stroke-width="16" stroke-linecap="round"/>
+  <path d="M400 100H790V750H400Z" fill="none" stroke="#4C3C22" stroke-width="8"/>
+  <path d="M860 128H1610" fill="none" stroke="#4C3C22" stroke-width="7"/>
+  <path d="M860 201H1610" fill="none" stroke="#4C3C22" stroke-width="7"/>
+  <path d="M860 274H1610" fill="none" stroke="#4C3C22" stroke-width="7"/>
+  <path d="M860 347H1610" fill="none" stroke="#4C3C22" stroke-width="7"/>
+  <path d="M860 420H1610" fill="none" stroke="#4C3C22" stroke-width="7"/>
+  <path d="M860 493H1610" fill="none" stroke="#4C3C22" stroke-width="7"/>
+  <path d="M860 566H1610" fill="none" stroke="#4C3C22" stroke-width="7"/>
+  <path d="M860 639H1610" fill="none" stroke="#4C3C22" stroke-width="7"/>
+  <path d="M1426 674H1610V858H1426Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M400 788H820V854H400Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+</svg>

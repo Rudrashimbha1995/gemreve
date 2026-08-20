@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" role="img">
+  <title>Digital Asset Passport record shell</title>
+  <path d="M6 6H1914V1194H6Z" fill="#091218" stroke="#D8BC77" stroke-width="10"/>
+  <path d="M390 6V1194" fill="none" stroke="#443115" stroke-width="8"/>
+  <path d="M48 96H342" fill="none" stroke="#443115" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 208H342" fill="none" stroke="#443115" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 320H342" fill="none" stroke="#443115" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 432H342" fill="none" stroke="#443115" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 544H342" fill="none" stroke="#443115" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 656H342" fill="none" stroke="#443115" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 768H342" fill="none" stroke="#443115" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 880H342" fill="none" stroke="#443115" stroke-width="16" stroke-linecap="round"/>
+  <path d="M48 992H342" fill="none" stroke="#443115" stroke-width="16" stroke-linecap="round"/>
+  <path d="M460 100H930V1050H460Z" fill="none" stroke="#443115" stroke-width="8"/>
+  <path d="M1000 128H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 208H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 288H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 368H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 448H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 528H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 608H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 688H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 768H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 848H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1000 928H1850" fill="none" stroke="#443115" stroke-width="7"/>
+  <path d="M1630 938H1850V1158H1630Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+  <path d="M460 1088H880V1154H460Z" fill="none" stroke="#D8BC77" stroke-width="8"/>
+</svg>

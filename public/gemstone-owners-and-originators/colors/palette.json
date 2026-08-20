@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "GEMSTONE OWNERS AND ORIGINATORS",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#01070A",
+      "rgb": [
+        1,
+        7,
+        10
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#0C1519",
+      "rgb": [
+        12,
+        21,
+        25
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#181F25",
+      "rgb": [
+        24,
+        31,
+        37
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#4E3111",
+      "rgb": [
+        78,
+        49,
+        17
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#976C38",
+      "rgb": [
+        151,
+        108,
+        56
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#D8C5AD",
+      "rgb": [
+        216,
+        197,
+        173
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#976C38",
+      "rgb": [
+        151,
+        108,
+        56
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#D8C5AD",
+      "rgb": [
+        216,
+        197,
+        173
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#92A099",
+      "rgb": [
+        146,
+        160,
+        153
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#416863",
+      "rgb": [
+        65,
+        104,
+        99
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#90571A",
+      "rgb": [
+        144,
+        87,
+        26
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

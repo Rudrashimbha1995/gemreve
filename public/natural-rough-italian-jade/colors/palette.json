@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "NATURAL ROUGH ITALIAN JADE",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#030707",
+      "rgb": [
+        3,
+        7,
+        7
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#101010",
+      "rgb": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#1D1E1E",
+      "rgb": [
+        29,
+        30,
+        30
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#3B3831",
+      "rgb": [
+        59,
+        56,
+        49
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#917D56",
+      "rgb": [
+        145,
+        125,
+        86
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#B5A487",
+      "rgb": [
+        181,
+        164,
+        135
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#618D38",
+      "rgb": [
+        97,
+        141,
+        56
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#D6C8B2",
+      "rgb": [
+        214,
+        200,
+        178
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#B5A487",
+      "rgb": [
+        181,
+        164,
+        135
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#618D38",
+      "rgb": [
+        97,
+        141,
+        56
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#020101",
+      "rgb": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#78C930",
+      "rgb": [
+        120,
+        201,
+        48
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

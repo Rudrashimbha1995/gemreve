@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "How GemReserve.io Works",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#020709",
+      "rgb": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#070E14",
+      "rgb": [
+        7,
+        14,
+        20
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#171F2B",
+      "rgb": [
+        23,
+        31,
+        43
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#5B4015",
+      "rgb": [
+        91,
+        64,
+        21
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#CB923F",
+      "rgb": [
+        203,
+        146,
+        63
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#CB923F",
+      "rgb": [
+        203,
+        146,
+        63
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#CB923F",
+      "rgb": [
+        203,
+        146,
+        63
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#DFCEB0",
+      "rgb": [
+        223,
+        206,
+        176
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#889A97",
+      "rgb": [
+        136,
+        154,
+        151
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#020B08",
+      "rgb": [
+        2,
+        11,
+        8
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#9A661A",
+      "rgb": [
+        154,
+        102,
+        26
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}

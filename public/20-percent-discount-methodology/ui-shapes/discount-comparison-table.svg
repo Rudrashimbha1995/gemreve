@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="912" viewBox="0 0 1920 912" role="img">
+  <title>comparison table geometry</title>
+  <rect x="4" y="4" width="1912" height="904" rx="24" fill="#09141A" stroke="#543512" stroke-width="8"/>
+  <path d="M4 152H1916" stroke="#D8BC77" stroke-width="6"/>
+  <path d="M4 304H1916" stroke="#543512" stroke-width="6"/>
+  <path d="M4 456H1916" stroke="#543512" stroke-width="6"/>
+  <path d="M4 608H1916" stroke="#543512" stroke-width="6"/>
+  <path d="M4 760H1916" stroke="#543512" stroke-width="6"/>
+  <path d="M960 4V908" stroke="#543512" stroke-width="6"/>
+</svg>

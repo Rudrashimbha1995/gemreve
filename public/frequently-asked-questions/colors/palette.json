@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "page": "FREQUENTLY ASKED QUESTIONS",
+  "sampling": "Colors derived from the supplied full-page mockup and normalized into stable developer tokens; no image pixels exported.",
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#020509",
+      "rgb": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "role": "surface",
+      "hex": "#071219",
+      "rgb": [
+        7,
+        18,
+        25
+      ]
+    },
+    {
+      "role": "surface-elevated",
+      "hex": "#0C2120",
+      "rgb": [
+        12,
+        33,
+        32
+      ]
+    },
+    {
+      "role": "border",
+      "hex": "#483D33",
+      "rgb": [
+        72,
+        61,
+        51
+      ]
+    },
+    {
+      "role": "gold",
+      "hex": "#92785E",
+      "rgb": [
+        146,
+        120,
+        94
+      ]
+    },
+    {
+      "role": "gold-bright",
+      "hex": "#A6927E",
+      "rgb": [
+        166,
+        146,
+        126
+      ]
+    },
+    {
+      "role": "accent",
+      "hex": "#92785E",
+      "rgb": [
+        146,
+        120,
+        94
+      ]
+    },
+    {
+      "role": "text-primary",
+      "hex": "#C9C0AE",
+      "rgb": [
+        201,
+        192,
+        174
+      ]
+    },
+    {
+      "role": "text-muted",
+      "hex": "#A6927E",
+      "rgb": [
+        166,
+        146,
+        126
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#2D716E",
+      "rgb": [
+        45,
+        113,
+        110
+      ]
+    },
+    {
+      "role": "danger",
+      "hex": "#9A5612",
+      "rgb": [
+        154,
+        86,
+        18
+      ]
+    },
+    {
+      "role": "ui-bright",
+      "hex": "#D8BC77",
+      "rgb": [
+        216,
+        188,
+        119
+      ]
+    }
+  ],
+  "ui_shape_color_policy": "ui-bright is the visible CTA/control color audited against this page mockup; accent remains the normalized page accent."
+}
