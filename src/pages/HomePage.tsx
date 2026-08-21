@@ -53,19 +53,24 @@ const metrics = [
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenWaitlist }) => (
   <main className="home-reference bg-black text-[#f4f2ee]">
     <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-    <section className="home-hero relative -mx-4 mb-4 min-h-[355px] overflow-hidden bg-black sm:-mx-6 sm:min-h-[365px] lg:-mx-8 lg:min-h-[375px]">
-      <div className="pointer-events-none absolute inset-y-0 right-[4%] w-[62%] max-w-[780px]">
-        <img src="/homepage/hero/Hero.png" alt="GemReserve gemstone collection" className="absolute inset-0 h-full w-full object-contain object-right opacity-95" />
+    <section className="home-hero relative -mx-4 mb-4 min-h-[430px] overflow-hidden bg-black sm:-mx-6 sm:min-h-[440px] lg:-mx-8 lg:min-h-[500px]">
+      <div className="home-hero-image pointer-events-none absolute inset-y-0 right-0 w-full sm:w-[78%] lg:w-[68%] xl:w-[62%]">
+        <picture>
+          <source media="(min-width: 1280px)" srcSet="/homepage/hero/gemreserve-hero-desktop-3840x2160.png" />
+          <source media="(min-width: 768px)" srcSet="/homepage/hero/gemreserve-hero-tablet-2732x2048.png" />
+          <source media="(max-width: 767px)" srcSet="/homepage/hero/gemreserve-hero-portrait-2160x3840.png" />
+          <img src="/homepage/hero/gemreserve-hero-desktop-3840x2160.png" alt="GemReserve gemstone collection" className="h-full w-full object-cover object-center opacity-95" />
+        </picture>
       </div>
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-[1] w-[45%] bg-gradient-to-r from-black via-black/90 to-transparent" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 z-[1] w-[24%] bg-gradient-to-l from-black via-black/70 to-transparent" />
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-[1] w-[62%] bg-gradient-to-r from-black via-black/90 to-transparent sm:w-[56%] lg:w-[52%]" />
+      <div className="pointer-events-none absolute inset-y-0 right-0 z-[1] w-[22%] bg-gradient-to-l from-black via-black/75 to-transparent sm:w-[18%] lg:w-[24%]" />
       <div className="absolute inset-0 bg-gradient-to-b from-black/15 via-transparent to-black/80" />
-      <div className="relative z-10 mx-auto flex min-h-[355px] max-w-7xl items-start px-4 pt-8 sm:min-h-[365px] sm:px-6 sm:pt-9 lg:min-h-[375px] lg:px-8">
-        <div className="max-w-[390px]">
+      <div className="relative z-10 mx-auto flex min-h-[430px] max-w-7xl items-start px-4 pt-8 sm:min-h-[440px] sm:px-6 sm:pt-9 lg:min-h-[500px] lg:px-8">
+        <div className="home-hero-copy max-w-[390px] sm:max-w-[420px] lg:max-w-[440px]">
           <p className="mb-3 text-[10px] font-semibold tracking-[0.16em] text-[#f0a000]">THE FUTURE OF GEMSTONE OWNERSHIP</p>
-          <h1 className="font-serif text-[42px] font-normal leading-[.98] tracking-tight sm:text-[51px]">Real Gems.<br />Real Value.<br /><span className="text-[#f0a000]">Real Trust.</span></h1>
-          <p className="mt-3 text-[14px] text-[#74d4e6]">Real Assets. Digital Ownership. Built on Trust.</p>
-          <p className="mt-3 max-w-[350px] text-[12px] leading-[1.62] text-[#eee] sm:text-[13px]">GemReserve.io tokenizes the world&apos;s most exquisite gemstones, backed by independent verification, secure custody, and transparency you can prove.</p>
+          <h1 className="font-serif text-[38px] font-normal leading-[.98] tracking-tight sm:text-[48px] lg:text-[51px]">Real Gems.<br />Real Value.<br /><span className="text-[#f0a000]">Real Trust.</span></h1>
+          <p className="mt-3 text-[13px] text-[#74d4e6] sm:text-[14px]">Real Assets. Digital Ownership. Built on Trust.</p>
+          <p className="mt-3 max-w-[350px] text-[12px] leading-[1.62] text-[#eee] sm:max-w-[360px] sm:text-[13px]">GemReserve.io tokenizes the world&apos;s most exquisite gemstones, backed by independent verification, secure custody, and transparency you can prove.</p>
           <p className="mt-3 max-w-[370px] text-[9px] leading-[1.5] text-[#a9abad]">Pre-launch information only. No token, asset, investment product or redemption service is offered through this website. Not offered for sale.</p>
           <div className="mt-4 flex flex-wrap gap-2">
             <button onClick={() => onNavigate('/assets/explore')} className="enterprise-btn-sm !min-w-0 !px-4 !py-2 !text-[11px]">EXPLORE GEMSTONES <span className="arrow">→</span></button>

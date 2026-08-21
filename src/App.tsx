@@ -13,6 +13,7 @@ import { BusinessPage } from './pages/BusinessPage';
 import { ResourcesPage } from './pages/ResourcesPage';
 import { CompanyPage } from './pages/CompanyPage';
 import { PortalPage } from './pages/PortalPage';
+import { ContactPage } from './pages/ContactPage';
 
 // Modals
 import { WaitlistModal } from './components/Modals/WaitlistModal';
@@ -88,6 +89,16 @@ export default function App() {
 
   // Determine which page to render based on currentRoute
   const renderCurrentPage = () => {
+    if (currentRoute === '/company/contact') {
+      return (
+        <ContactPage
+          key={currentRoute}
+          onNavigate={handleNavigate}
+          onOpenWaitlist={() => setIsWaitlistOpen(true)}
+        />
+      );
+    }
+
     if (currentRoute === '/participation/discount-methodology') {
       return (
         <DiscountMethodologyPage
@@ -138,9 +149,10 @@ export default function App() {
       );
     }
 
-    // Asset routes (explore, programs, registry, passports, individual gemstones)
+    // Asset routes (explore, all assets, passports, individual gemstones)
     if (currentRoute.startsWith('/assets')) {
-      const sub = currentRoute.replace('/assets/', '').replace('/assets', '') || 'explore';
+      const requestedSubroute = currentRoute.replace('/assets/', '').replace('/assets', '') || 'explore';
+      const sub = requestedSubroute;
       return (
         <AssetsPage
           key={currentRoute}
@@ -235,7 +247,7 @@ export default function App() {
   };
 
   return (
-    <div className={`min-h-screen flex flex-col bg-[#07080A] text-slate-100 selection:bg-[#E5B54E]/30 selection:text-[#F3E0A3] ${currentRoute === '/' ? 'home-active' : ''}`}>
+    <div className={`min-h-screen flex flex-col bg-black text-slate-100 selection:bg-[#E5B54E]/30 selection:text-[#F3E0A3] ${currentRoute === '/' ? 'home-active' : ''}`}>
       
       {/* Main Luxury Navbar */}
       <Navbar

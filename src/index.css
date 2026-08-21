@@ -323,6 +323,107 @@
   display: none;
 }
 
+/* Passport rows keep the homepage separator treatment on every cell. */
+.passport-line::before,
+.passport-line::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  top: 50%;
+  right: -1px;
+  z-index: 2;
+  transform: translateY(-50%);
+  display: block !important;
+}
+
+.passport-line::before {
+  width: 1px;
+  height: 82px;
+  background: linear-gradient(to bottom, rgba(117, 69, 0, 0.2) 0%, rgba(187, 136, 43, 0.95) 18%, rgba(187, 136, 43, 0.95) 82%, rgba(117, 69, 0, 0.2) 100%);
+  box-shadow: 0 0 3px rgba(240, 160, 0, 0.7);
+}
+
+.passport-line::after {
+  width: 4px;
+  height: 86px;
+  background: rgba(240, 160, 0, 0.28);
+  filter: blur(2px);
+}
+
+.passport-information-grid > .passport-line::before,
+.passport-information-grid > .passport-line::after {
+  display: none !important;
+}
+
+.passport-information-grid > .passport-line:not(:first-child)::before,
+.passport-information-grid > .passport-line:not(:first-child)::after {
+  display: block !important;
+  left: -1px;
+  right: auto;
+}
+
+.passport-information-grid > .home-box-line::before,
+.passport-information-grid > .home-box-line::after,
+.passport-information-grid > .passport-line:first-child::before,
+.passport-information-grid > .passport-line:first-child::after,
+.passport-information-grid > :first-child::before,
+.passport-information-grid > :first-child::after,
+.passport-reference > section:nth-of-type(5) > div > .home-box-line::before,
+.passport-reference > section:nth-of-type(5) > div > .home-box-line::after {
+  content: none !important;
+  display: none !important;
+  width: 0 !important;
+  background: none !important;
+}
+
+.passport-information-grid {
+  position: relative;
+}
+
+.passport-information-grid::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent),
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent),
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent),
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent),
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent);
+  background-repeat: no-repeat;
+  background-size: 1px 82px;
+  background-position: 28% 50%, 42.4% 50%, 56.8% 50%, 71.2% 50%, 85.6% 50%;
+  filter: drop-shadow(0 0 2px rgba(240, 160, 0, 0.65));
+}
+
+.passport-reference > section:nth-of-type(5) > div {
+  position: relative;
+}
+
+.passport-reference > section:nth-of-type(5) > div::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent),
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent),
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent),
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent),
+    linear-gradient(to bottom, transparent, rgba(187, 136, 43, 0.95) 20%, rgba(187, 136, 43, 0.95) 80%, transparent);
+  background-repeat: no-repeat;
+  background-size: 1px 82px;
+  background-position: 16.666% 50%, 33.333% 50%, 50% 50%, 66.666% 50%, 83.333% 50%;
+  filter: drop-shadow(0 0 2px rgba(240, 160, 0, 0.65));
+}
+
+@media (max-width: 1023px) {
+  .passport-information-grid::after {
+    display: none;
+  }
+}
+
 .discount-calculation-line::before,
 .discount-calculation-line::after {
   height: 118px;
@@ -382,6 +483,115 @@
   color: #e9aa30;
   font-family: Georgia, serif;
   font-size: 12px;
+}
+
+.passport-reference {
+  background: var(--passport-bg);
+  color: var(--passport-text);
+}
+
+/* Keep framed page sections consistent with the pure-black site canvas. */
+.home-reference .home-box-line,
+.passport-reference > section,
+.passport-reference .passport-panel,
+[class*="rounded-2xl"][class*="bg-"],
+[class*="rounded-xl"][class*="bg-"],
+[class*="rounded-lg"][class*="bg-[#"] {
+  background: #000000 !important;
+  background-image: none !important;
+}
+
+.passport-reference > section:not(:first-child) {
+  border-color: var(--passport-border) !important;
+  background-color: var(--passport-surface) !important;
+}
+
+.passport-reference h2,
+.passport-reference h3,
+.passport-reference h4 {
+  color: var(--passport-gold-bright);
+}
+
+.passport-reference p,
+.passport-reference span {
+  color: var(--passport-text);
+}
+
+.passport-reference .passport-panel {
+  border-color: var(--passport-border) !important;
+  background: linear-gradient(160deg, var(--passport-surface), var(--passport-bg)) !important;
+}
+
+.passport-reference .passport-accent {
+  color: var(--passport-gold-bright) !important;
+}
+
+.swiss-image::after {
+  content: '';
+  position: absolute;
+  inset-y: 0;
+  right: 0;
+  width: 20%;
+  pointer-events: none;
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.48), transparent);
+}
+/* Every page section and framed content card uses the same black surface. */
+main section,
+main article,
+main [class*="rounded-2xl"],
+main [class*="rounded-3xl"],
+main [class*="rounded-xl"] {
+  background-color: #000000 !important;
+  background-image: none !important;
+}
+
+main [class*="rounded-md"][class*="border"],
+main [class*="rounded-lg"][class*="border"] {
+  background-color: #000000 !important;
+  background-image: none !important;
+}
+
+.passport-reference {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.passport-reference section > div {
+  background-color: #000000 !important;
+}
+
+.passport-reference section > div[style*="background-image"] {
+  background-color: #000000 !important;
+}
+
+@media (max-width: 767px) {
+  .passport-reference section {
+    max-width: 100%;
+  }
+
+  .passport-reference .passport-information-grid,
+  .passport-reference .passport-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .passport-reference .passport-information-grid::after,
+  .passport-reference .passport-benefits-grid::after {
+    display: none;
+  }
+
+  .passport-reference h1 {
+    font-size: clamp(2.25rem, 11vw, 3rem);
+  }
+
+  .passport-reference section:first-child {
+    min-height: 470px;
+  }
+
+  .passport-reference section:first-child > div:first-child,
+  .passport-reference section:first-child img {
+    min-height: 470px;
+  }
 }
 
 .home-lower-band {
@@ -584,7 +794,66 @@
   background: linear-gradient(90deg, #754b06, #a56b0d, #754b06);
 }
 
+.home-hero-image {
+  overflow: hidden;
+}
+
+.home-hero-image picture,
+.home-hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.home-hero-image img {
+  object-fit: cover;
+  object-position: center center;
+}
+
+.home-hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+  .home-hero-image {
+    width: 78%;
+  }
+
+  .home-hero-image img {
+    object-position: center center;
+  }
+}
+
 @media (max-width: 767px) {
+  .home-hero {
+    min-height: 500px;
+  }
+
+  .home-hero-image {
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .home-hero-image img {
+    object-position: center center;
+    transform: scale(1.08);
+  }
+
+  .home-hero-copy {
+    max-width: 77%;
+    padding-top: 4px;
+  }
+
+  .home-hero-copy p,
+  .home-hero-copy h1,
+  .home-hero-copy button {
+    position: relative;
+    z-index: 2;
+  }
+
   .home-lower-band { min-height: 540px; margin-left: -1rem; margin-right: -1rem; }
   .home-stats { grid-template-columns: repeat(3, 1fr); height: auto; min-height: 150px; margin: 20px 10px 0; padding: 8px 0; }
   .home-stat { min-height: 64px; }
@@ -626,6 +895,234 @@
 .home-active > footer {
   background-color: #050708 !important;
   border-color: #76500c !important;
+}
+
+/* Shared mobile guardrails for every route. */
+@media (max-width: 767px) {
+  html, body, #root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  main, main > div, main section, main article {
+    max-width: 100%;
+  }
+
+  main img, main video, main canvas, main svg {
+    max-width: 100%;
+  }
+
+  main table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  main input, main select, main textarea, main button {
+    max-width: 100%;
+  }
+
+  .home-hero,
+  .hero,
+  .home-hero-image,
+  .passport-reference section:first-child {
+    min-height: 430px;
+  }
+
+  .home-hero-image img,
+  .passport-reference section:first-child img {
+    object-position: center center;
+  }
+
+  /* On phones, keep hero copy first and place the artwork in a lower visual band. */
+  .home-hero-image,
+  .programs-page-hero > div:first-child,
+  .passport-page-hero > div:first-child,
+  .contact-page-hero > div:first-child,
+  .registry-page-hero > section:first-child > div:first-child {
+    top: 46%;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 54%;
+    min-height: 0;
+  }
+
+  .home-hero-image img,
+  .programs-page-hero img,
+  .passport-page-hero img,
+  .contact-page-hero img,
+  .registry-page-hero img {
+    min-height: 0;
+    object-fit: cover;
+    object-position: center bottom;
+  }
+
+  .home-hero-copy,
+  .programs-page-hero > div:last-child,
+  .passport-page-hero > div:last-child,
+  .contact-page-hero > div:last-child {
+    position: relative;
+    z-index: 3;
+  }
+
+  .home-hero-copy button,
+  .programs-page-hero button,
+  .passport-page-hero button,
+  .contact-page-hero button {
+    width: 100%;
+  }
+
+  .home-reference .home-box-line img,
+  .passport-reference .home-box-line img,
+  .contact-page-hero ~ * img {
+    max-width: 30px;
+    max-height: 30px;
+  }
+
+  .home-reference .home-heading-line {
+    min-width: 12px;
+  }
+
+  .home-reference h2 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .passport-reference .passport-information-grid,
+  .passport-reference .passport-benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .passport-reference .passport-information-grid::after,
+  .passport-reference .passport-benefits-grid::after {
+    display: none !important;
+  }
+
+  .passport-reference .passport-information-grid > *,
+  .passport-reference .passport-benefits-grid > * {
+    min-width: 0;
+  }
+
+  .passport-reference .passport-reference {
+    padding-inline: 0;
+  }
+
+  .home-lower-band,
+  .home-cta-row {
+    max-width: 100vw;
+  }
+
+  footer {
+    overflow: hidden;
+  }
+
+  /* Desktop box separators become horizontal rules when cards stack. */
+  main .home-box-line::before,
+  main .home-box-line::after,
+  main .discount-box-line::before,
+  main .discount-box-line::after {
+    display: none !important;
+  }
+
+  main .home-box-line,
+  main .discount-box-line {
+    border-bottom-color: transparent !important;
+  }
+
+  main .grid > .home-box-line:not(:last-child),
+  main .grid > .discount-box-line:not(:last-child),
+  main .home-reference > section > .home-box-line:not(:last-child) {
+    border-bottom: 1px solid rgba(130, 76, 0, 0.72) !important;
+  }
+
+  main .home-box-line,
+  main .discount-box-line,
+  main article,
+  main section > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  main h1,
+  main h2,
+  main h3,
+  main h4,
+  main p,
+  main span,
+  main button,
+  main a,
+  main label {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  main img {
+    height: auto;
+  }
+
+  main .home-box-line img,
+  main .discount-box-line img,
+  main .feature img,
+  main .office img {
+    width: 28px !important;
+    height: 28px !important;
+    object-fit: contain;
+  }
+
+  main .home-box-line p,
+  main .discount-box-line p,
+  main .feature p,
+  main .office p {
+    line-height: 1.45;
+  }
+
+  main [class*="grid-cols-"] {
+    min-width: 0;
+  }
+
+  main [class*="grid-cols-"] > * {
+    min-width: 0;
+  }
+
+  main .flex-wrap {
+    row-gap: 8px;
+  }
+
+  main .passport-reference .home-box-line {
+    min-height: 92px;
+  }
+
+  main .passport-reference .home-box-line img {
+    width: 24px !important;
+    height: 24px !important;
+  }
+
+  main .contact-page-hero h1,
+  main .passport-page-hero h1,
+  main .programs-page-hero h1 {
+    font-size: clamp(2rem, 10vw, 3rem);
+    line-height: 1.05;
+  }
+
+  main .contact-page-hero p,
+  main .passport-page-hero p,
+  main .programs-page-hero p {
+    font-size: 11px;
+    line-height: 1.55;
+  }
+
+  main form,
+  main input,
+  main select,
+  main textarea,
+  main form button {
+    width: 100%;
+    min-width: 0;
+  }
 }
 
 .luxury-card {

@@ -164,7 +164,7 @@ export const PlatformPage: React.FC<PlatformPageProps> = ({
       fallbackImage: '/physical-redemption/hero/desktop-3840x2160.png',
       imageAlt: '1:1 Physical Gemstone Redemption and Insured Logistics',
       primaryBtn: { text: 'Request Physical Redemption', action: onOpenWaitlist },
-      secondaryBtn: { text: 'Verify Physical Ledger', action: () => onNavigate('/assets/registry') },
+      secondaryBtn: { text: 'View All Assets', action: () => onNavigate('/assets/programs') },
       bullets: ['1:1 Direct Redemption', 'Armored Courier Transit', 'Zero Exit Penalties']
     }
   };
@@ -172,12 +172,12 @@ export const PlatformPage: React.FC<PlatformPageProps> = ({
   const currentHero = subpageHeroes[activeTab] || subpageHeroes['how-it-works'];
 
   return (
-    <div className="min-h-screen bg-[#07080A] text-slate-100 font-sans pb-24 selection:bg-[#E5B54E]/30 selection:text-[#F3E0A3]">
+    <div className="min-h-screen bg-black text-slate-100 font-sans pb-24 selection:bg-[#E5B54E]/30 selection:text-[#F3E0A3]">
       
       {/* ========================================================================= */}
       {/* 1. HERO SECTION (Individual Subpage Hero with Custom Title, Image & Copy) */}
       {/* ========================================================================= */}
-      <section className="relative pt-10 sm:pt-14 pb-12 sm:pb-16 overflow-hidden border-b border-[#1A1C24] bg-[#07080A]">
+      <section className="relative pt-10 sm:pt-14 pb-12 sm:pb-16 overflow-hidden border-b border-[#1A1C24] bg-black">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             

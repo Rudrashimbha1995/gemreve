@@ -143,8 +143,8 @@ export const Navbar: React.FC<NavbarProps> = ({
       route: '/assets',
       children: [
         { name: 'Explore Gemstone Assets', route: '/assets/explore', desc: 'Filter by carat, origin, lab & value', icon: <Gem className="w-3.5 h-3.5 text-[#E5B54E]" /> },
-        { name: 'Gemstone Programs', route: '/assets/programs', desc: 'Rubies, Emeralds, Sapphires, Diamonds', icon: <Sparkles className="w-3.5 h-3.5 text-[#E5B54E]" /> },
-        { name: 'Canonical Asset Registry', route: '/assets/registry', desc: 'On-chain verifiable reserve ledger', icon: <Database className="w-3.5 h-3.5 text-[#E5B54E]" /> },
+        { name: 'All Gemstone Programs', route: '/assets/programs', desc: 'Rubies, emeralds, sapphires, diamonds', icon: <Sparkles className="w-3.5 h-3.5 text-[#E5B54E]" /> },
+        { name: 'Asset Registry', route: '/assets/registry', desc: 'On-chain verifiable reserve records', icon: <Database className="w-3.5 h-3.5 text-[#E5B54E]" /> },
         { name: 'Digital Asset Passports', route: '/assets/passports', desc: 'Interactive gemological certificate viewer', icon: <FileText className="w-3.5 h-3.5 text-[#E5B54E]" /> },
         { name: 'Master Gemstone Profiles', route: '/assets/individual', desc: 'Explore all 10 flagship gemstones', icon: <Gem className="w-3.5 h-3.5 text-[#E5B54E]" /> }
       ]
@@ -397,7 +397,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       {/* MOBILE DRAWER / ACCORDION NAVIGATION */}
       {/* ========================================================================= */}
       {mobileMenuOpen && (
-        <div className="lg:hidden fixed inset-x-0 top-[65px] sm:top-[73px] bottom-0 bg-[#07080B]/98 backdrop-blur-2xl border-b border-slate-800 z-50 flex flex-col justify-between overflow-y-auto animate-in fade-in duration-200">
+        <div className="lg:hidden fixed inset-x-0 top-[105px] sm:top-[113px] bottom-0 bg-[#07080B]/98 backdrop-blur-2xl border-b border-slate-800 z-50 flex flex-col justify-between overflow-y-auto animate-in fade-in duration-200">
           
           {/* Scrollable Nav Area */}
           <div className="p-4 sm:p-6 space-y-3 flex-1 overflow-y-auto">

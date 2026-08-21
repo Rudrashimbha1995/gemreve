@@ -15,7 +15,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenWaitlist, isHo
   }
 
   return (
-    <footer className="bg-[#050609] border-t border-[#181A22] text-slate-400 font-sans text-xs pt-12 pb-16">
+    <footer className="bg-black border-t border-[#181A22] text-slate-400 font-sans text-xs pt-12 pb-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         
         {/* Top Row: Brand and CTA */}
@@ -93,7 +93,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenWaitlist, isHo
             <div className="text-[#E5B54E] font-serif font-bold text-[11px] uppercase tracking-wider">Gemstone Assets</div>
             <div className="flex flex-col space-y-1.5 text-slate-400">
               <button onClick={() => onNavigate('/assets/explore')} className="text-left hover:text-[#E5B54E] transition-colors cursor-pointer">Explore Gemstones</button>
-              <button onClick={() => onNavigate('/assets/programs')} className="text-left hover:text-[#E5B54E] transition-colors cursor-pointer">Asset Programs</button>
               <button onClick={() => onNavigate('/assets/registry')} className="text-left hover:text-[#E5B54E] transition-colors cursor-pointer">Asset Registry</button>
               <button onClick={() => onNavigate('/assets/passports')} className="text-left hover:text-[#E5B54E] transition-colors cursor-pointer">Digital Passports</button>
               <button onClick={() => onNavigate('/assets/individual')} className="text-left hover:text-[#E5B54E] transition-colors cursor-pointer">Master Gems</button>
@@ -197,7 +196,7 @@ const HomeFooter: React.FC<FooterProps> = ({ onNavigate, onOpenWaitlist }) => (
       </div>
       {[
         ['PLATFORM', [['Overview', '/platform'], ['Features', '/platform/how-it-works'], ['Security', '/platform/custody'], ['Proof of Reserves', '/platform/proof-of-reserves'], ['Integrations', '/platform/infrastructure']]],
-        ['ASSETS', [['All Gemstones', '/assets/explore'], ['Gemstone Catalog', '/assets/programs'], ['Asset Registry', '/assets/registry'], ['Digital Asset Passports', '/assets/passports']]],
+        ['ASSETS', [['All Gemstones', '/assets/explore'], ['All Gemstone Programs', '/assets/programs'], ['Asset Registry', '/assets/registry'], ['Digital Asset Passports', '/assets/passports']]],
         ['HOW IT WORKS', [['Our Process', '/platform/how-it-works'], ['Verification', '/platform/verification'], ['Custody & Vaults', '/platform/custody'], ['Tokenization', '/platform/tokenization'], ['Redemption', '/platform/redemption']]],
         ['TECHNOLOGY', [['Blockchain', '/platform/tokenization'], ['Smart Contracts', '/platform/tokenization'], ['Security', '/platform/custody'], ['Transparency', '/platform/proof-of-reserves']]],
         ['ENTERPRISE', [['Enterprise Solutions', '/business/enterprise'], ['Tokenization Services', '/business/enterprise'], ['API Integration', '/business/white-label'], ['White-Label Platform', '/business/white-label']]],
