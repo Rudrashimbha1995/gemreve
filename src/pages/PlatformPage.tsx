@@ -23,6 +23,8 @@ import {
   Sliders
 } from 'lucide-react';
 import { CANONICAL_GEMSTONES } from '../data/canonicalGemstones';
+import { CustodyVaultPage } from './CustodyVaultPage';
+import { IndependentVerificationPage } from './IndependentVerificationPage';
 
 interface PlatformPageProps {
   currentSubroute?: string;
@@ -47,6 +49,26 @@ export const PlatformPage: React.FC<PlatformPageProps> = ({
       setActiveTab(currentSubroute);
     }
   }, [currentSubroute]);
+
+  if (currentSubroute === 'custody' || activeTab === 'custody') {
+    return (
+      <CustodyVaultPage
+        onNavigate={onNavigate}
+        onOpenWaitlist={onOpenWaitlist}
+        onOpenVerifier={onOpenVerifier}
+      />
+    );
+  }
+
+  if (currentSubroute === 'verification' || activeTab === 'verification') {
+    return (
+      <IndependentVerificationPage
+        onNavigate={onNavigate}
+        onOpenWaitlist={onOpenWaitlist}
+        onOpenVerifier={onOpenVerifier}
+      />
+    );
+  }
 
   const navItems = [
     { id: 'how-it-works', label: 'How GemReserve Works', icon: <RefreshCw className="w-4 h-4" /> },

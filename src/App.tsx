@@ -109,6 +109,19 @@ export default function App() {
       );
     }
 
+    if (currentRoute === '/platform/custody') {
+      return (
+        <PlatformPage
+          key={currentRoute}
+          currentSubroute="custody"
+          onNavigate={handleNavigate}
+          onOpenWaitlist={() => setIsWaitlistOpen(true)}
+          onOpenCalculator={() => setIsCalculatorOpen(true)}
+          onOpenVerifier={() => setIsVerifierOpen(true)}
+        />
+      );
+    }
+
     const referencePage = referencePages[currentRoute];
     if (referencePage) {
       return (

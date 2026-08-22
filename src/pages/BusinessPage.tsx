@@ -19,6 +19,7 @@ import {
   Headphones
 } from 'lucide-react';
 import { EnterpriseButton } from '../components/EnterpriseButton';
+import { EnterpriseTokenizationPage } from './EnterpriseTokenizationPage';
 
 interface BusinessPageProps {
   currentSubroute?: string;
@@ -38,6 +39,10 @@ export const BusinessPage: React.FC<BusinessPageProps> = ({
       setActiveTab(currentSubroute);
     }
   }, [currentSubroute]);
+
+  if (currentSubroute === 'enterprise' || activeTab === 'enterprise') {
+    return <EnterpriseTokenizationPage onNavigate={onNavigate} onOpenWaitlist={onOpenWaitlist} />;
+  }
 
   const navItems = [
     { id: 'owners', label: 'Gemstone Owners & Originators' },

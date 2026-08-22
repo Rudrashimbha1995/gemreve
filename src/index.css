@@ -1,4 +1,42 @@
+.enterprise-page .enterprise-surface {
+  border: 1px solid #5a3e1c;
+  background: #000;
+  padding: 2rem;
+}
+.enterprise-page .home-box-line {
+  border-color: #c37d0d;
+  background: #030404;
+}
+
+.verification-page .verification-surface {
+  border: 1px solid #4a3b10;
+  background: #000;
+  padding: 1.5rem;
+}
+
+.verification-page .home-box-line {
+  background: #000;
+}
+
+.verification-page .verification-framework-block::before {
+  height: 82px;
+  top: 50%;
+}
+
+.verification-page .verification-framework-block::after {
+  height: 82px;
+  top: 50%;
+}
+
+.verification-page > main > section:nth-of-type(3) > .verification-surface:nth-child(2) {
+  min-width: 0;
+  overflow: hidden;
+}
+
 @import "tailwindcss";
+@import url('/custody-and-vault-structure/colors/tokens.css');
+@import url('/enterprise-tokenization-services/colors/tokens.css');
+@import url('/independent-verification/colors/tokens.css');
 
 @layer base {
   :root {
@@ -334,6 +372,98 @@
   z-index: 2;
   transform: translateY(-50%);
   display: block !important;
+}
+
+/* Custody page uses the same compact black-and-gold box language as the homepage. */
+.custody-page {
+  background: #000;
+}
+
+.custody-page .custody-surface,
+.custody-page .home-box-line,
+.custody-page .custody-cta,
+.custody-page [class*="bg-[#111"] {
+  background-color: #000 !important;
+}
+
+.custody-page .home-box-line {
+  border-color: #c37d0d !important;
+  border-radius: 6px;
+  background: #030404 !important;
+}
+
+.custody-page .home-box-line::before {
+  height: 70%;
+}
+
+.custody-page .custody-process-line {
+  border: 0 !important;
+  border-radius: 0;
+  background: transparent !important;
+}
+
+.custody-page .custody-trio-shell .custody-surface {
+  position: relative;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.custody-page .custody-trio-shell .custody-surface:not(:last-child)::after {
+  content: '';
+  display: block;
+  height: 1px;
+  margin: 1.25rem 1rem 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(88, 59, 21, 0.15) 0%, rgba(187, 136, 43, 0.8) 18%, rgba(187, 136, 43, 0.85) 82%, rgba(88, 59, 21, 0.15) 100%);
+  box-shadow: 0 0 2px rgba(150, 85, 5, 0.35);
+}
+
+@media (min-width: 1024px) {
+  .custody-page .custody-trio-shell .custody-surface:not(:last-child)::after {
+    position: absolute;
+    top: 1rem;
+    right: 0;
+    bottom: 1rem;
+    width: 1px;
+    height: auto;
+    margin: 0;
+    background: linear-gradient(180deg, transparent 0%, rgba(88, 59, 21, 0.15) 0%, rgba(187, 136, 43, 0.8) 18%, rgba(187, 136, 43, 0.85) 82%, rgba(88, 59, 21, 0.15) 100%);
+  }
+}
+
+
+.custody-page img[src*="/security-"] {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.custody-page img[src*="/security-"] + div h3 {
+  font-size: 0.75rem;
+  line-height: 1.25;
+}
+
+.custody-page img[src*="/security-"] + div p {
+  font-size: 0.7rem;
+  line-height: 1.45;
+}
+
+.custody-page h1,
+.custody-page h2,
+.custody-page h3 {
+  font-family: var(--font-serif);
+}
+
+.custody-page .custody-surface {
+  border: 1px solid #c37d0d;
+  border-radius: 6px;
+  background: #030404;
+}
+
+.custody-page .custody-cta {
+  border-color: #c37d0d;
+  border-radius: 6px;
+  background: #030404;
 }
 
 .passport-line::before {
