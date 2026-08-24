@@ -46,7 +46,7 @@ export default function App() {
   }, [currentRoute]);
 
   const handleNavigate = (route: string) => {
-    setCurrentRoute(route);
+    setCurrentRoute(route === '/assets/explore' ? '/assets/programs' : route);
   };
 
   const handleInitiateRedemption = (gemstone: CanonicalGemstone) => {
@@ -147,7 +147,6 @@ export default function App() {
       );
     }
 
-    // Platform routes (how-it-works, infrastructure, tokenization, technology, verification, custody, proof-of-reserves, redemption)
     if (currentRoute.startsWith('/platform') || currentRoute === '/how-it-works' || currentRoute === '/technology') {
       const sub = currentRoute === '/how-it-works' ? 'how-it-works' : currentRoute === '/technology' ? 'technology' : (currentRoute.replace('/platform/', '').replace('/platform', '') || 'how-it-works');
       return (
@@ -162,14 +161,12 @@ export default function App() {
       );
     }
 
-    // Asset routes (explore, all assets, passports, individual gemstones)
     if (currentRoute.startsWith('/assets')) {
-      const requestedSubroute = currentRoute.replace('/assets/', '').replace('/assets', '') || 'explore';
-      const sub = requestedSubroute;
+      const requestedSubroute = currentRoute.replace('/assets/', '').replace('/assets', '') || 'programs';
       return (
         <AssetsPage
           key={currentRoute}
-          currentSubroute={sub}
+          currentSubroute={requestedSubroute}
           onNavigate={handleNavigate}
           onOpenWaitlist={() => setIsWaitlistOpen(true)}
           onOpenCalculator={() => setIsCalculatorOpen(true)}
@@ -179,7 +176,6 @@ export default function App() {
       );
     }
 
-    // Participation routes (program, acquisition, discount-methodology, eligibility, restricted-jurisdictions, waitlist, overview)
     if (currentRoute.startsWith('/participation') || currentRoute.startsWith('/investors')) {
       const sub = currentRoute.replace('/participation/', '').replace('/participation', '').replace('/investors/', '').replace('/investors', '') || 'program';
       return (
@@ -193,7 +189,6 @@ export default function App() {
       );
     }
 
-    // Business & Enterprise routes (owners, buyers, enterprise, white-label, future)
     if (currentRoute.startsWith('/business') || currentRoute.startsWith('/enterprise')) {
       const sub = currentRoute.replace('/business/', '').replace('/business', '').replace('/enterprise/', '').replace('/enterprise', '') || 'owners';
       return (
@@ -206,7 +201,6 @@ export default function App() {
       );
     }
 
-    // Resources routes (hub, documents, whitepaper, presentation, news, faq)
     if (currentRoute.startsWith('/resources')) {
       const sub = currentRoute.replace('/resources/', '').replace('/resources', '') || 'hub';
       return (
@@ -219,7 +213,6 @@ export default function App() {
       );
     }
 
-    // Company routes (about, status, governance, risk, anti-fraud, contact)
     if (currentRoute.startsWith('/company')) {
       const sub = currentRoute.replace('/company/', '').replace('/company', '') || 'about';
       return (
@@ -232,7 +225,6 @@ export default function App() {
       );
     }
 
-    // Portal routes (participant, redemption)
     if (currentRoute.startsWith('/portal')) {
       const sub = currentRoute.replace('/portal/', '').replace('/portal', '') || 'participant';
       return (
@@ -247,7 +239,6 @@ export default function App() {
       );
     }
 
-    // Default Fallback to HomePage
     return (
       <HomePage
         key={currentRoute}

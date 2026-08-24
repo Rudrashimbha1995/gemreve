@@ -2,7 +2,7 @@ export interface CanonicalGemstone {
   id: string;
   slug: string;
   name: string;
-  category: 'Ruby' | 'Emerald' | 'Sapphire' | 'Padparadscha' | 'Opal' | 'Spinel' | 'Diamond' | 'Alexandrite' | 'Aquamarine' | 'Garnet';
+  category: 'Ruby' | 'Emerald' | 'Sapphire' | 'Padparadscha' | 'Opal' | 'Spinel' | 'Diamond' | 'Alexandrite' | 'Aquamarine' | 'Garnet' | 'Amethyst';
   tagline: string;
   origin: string;
   carat: number;
@@ -79,6 +79,162 @@ export const CANONICAL_GEMSTONES: CanonicalGemstone[] = [
     marketComparables: [
       { description: '5.03ct Mogok Ruby (Unheated)', salePriceUsd: 1980000, auctionHouse: 'Christie\'s GemVault Capital Vilnius', date: 'May 2024' },
       { description: '5.45ct Burmese Ruby Ring', salePriceUsd: 2150000, auctionHouse: 'Sotheby\'s Hong Kong', date: 'Oct 2023' }
+    ]
+  },
+  {
+    id: 'GR-PS-00310',
+    slug: 'pink-sapphire',
+    name: 'Royal Madagascar Pink Sapphire',
+    category: 'Sapphire',
+    tagline: 'Delicate Rose-Pink Sapphire of Rare Saturation',
+    origin: 'Ilakaka, Madagascar',
+    carat: 4.72,
+    colorGrade: 'Vivid Pink (Rose-Purple Orchid)',
+    clarityGrade: 'Eye Clean (VS1)',
+    cutShape: 'Oval Modified Brilliant',
+    dimensions: '10.60 x 8.90 x 6.10 mm',
+    treatment: 'No Indications of Thermal Enhancement',
+    certificationLab: 'GIA',
+    certNumber: 'GIA-2235190431',
+    certDate: '12 March 2025',
+    appraisedValuationUsd: 780000,
+    discountPriceUsd: 624000,
+    vaultLocation: 'GemVault Capital Vilnius secure custody facility',
+    custodian: 'UAB GemVault Capital High Security Vaults',
+    insuranceProvider: 'Lloyd\'s of London Underwriters',
+    porVerificationStatus: 'Verified 100%',
+    merkleLeafHash: '0x09a3dcb7d0fbf37e1d786dc59a62d6e118b0a35c',
+    smartContractTokenId: 'GR-TOKEN-PS-001',
+    tokenStandard: 'ERC-3643',
+    imageUrl: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=800&auto=format&fit=crop',
+    galleryImages: ['https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=800&auto=format&fit=crop'],
+    description: 'A richly colored pink sapphire from Madagascar with luminous rose undertones and exceptional transparency. The stone combines strong face-up beauty with a stable, refined pink body tone highly prized in modern collector jewelry.',
+    gemologicalNotes: 'Microscopic evaluation confirms a naturally formed corundum crystal with minimal inclusions and a stable pink chromophore profile.',
+    provenanceHistory: 'Recovered from a small artisanal parcel in the Ilakaka fields and transferred into institutional custody under documented chain of title.',
+    investmentThesis: 'Fine pink sapphires are increasingly sought after for their rare color saturation and strong demand from collectors seeking a more accessible alternative to rubies and diamonds.',
+    timeline: [
+      { date: '2024-08-30', title: 'Alluvial Recovery', labOrEntity: 'Ilakaka Gem Cooperative', description: 'Recovered from a small gem-bearing gravel pocket.' },
+      { date: '2025-03-12', title: 'GIA Certification', labOrEntity: 'GIA Carlsbad', description: 'Natural pink sapphire certification issued with color and clarity grading.' }
+    ],
+    marketComparables: [
+      { description: '4.90ct Madagascar Pink Sapphire', salePriceUsd: 860000, auctionHouse: 'Heritage Auctions', date: 'Nov 2024' }
+    ]
+  },
+  {
+    id: 'GR-YS-00326',
+    slug: 'yellow-sapphire',
+    name: 'Golden Ceylon Yellow Sapphire',
+    category: 'Sapphire',
+    tagline: 'Rich Golden Yellow Sapphire with Outstanding Fire and Stability',
+    origin: 'Ratnapura, Sri Lanka',
+    carat: 5.44,
+    colorGrade: 'Saturated Golden Yellow',
+    clarityGrade: 'Eye Clean (VVS1)',
+    cutShape: 'Round Brilliant',
+    dimensions: '11.80 x 11.80 x 7.40 mm',
+    treatment: 'No Indications of Thermal Enhancement',
+    certificationLab: 'SSEF',
+    certNumber: 'SSEF-CH-121167',
+    certDate: '15 February 2025',
+    appraisedValuationUsd: 640000,
+    discountPriceUsd: 512000,
+    vaultLocation: 'GemVault Capital Vilnius secure custody facility',
+    custodian: 'UAB GemVault Capital High Security Vaults',
+    insuranceProvider: 'Lloyd\'s of London Underwriters',
+    porVerificationStatus: 'Verified 100%',
+    merkleLeafHash: '0x6aa9a2d1d6248e4c96dfb7864e74c64e2d7affd9',
+    smartContractTokenId: 'GR-TOKEN-YS-001',
+    tokenStandard: 'ERC-3643',
+    imageUrl: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop',
+    galleryImages: ['https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop'],
+    description: 'A luminous yellow sapphire from Sri Lanka with rich canary color and exceptional brightness. It balances classic yellow body tone with strong light return, making it highly attractive for both jewelry and investment portfolios.',
+    gemologicalNotes: 'Natural corundum formed under stable geologic conditions, with minimal inclusions and uniform internal scattering patterns consistent with premium origin stones.',
+    provenanceHistory: 'Recovered from a trusted Ceylon alluvial estate and integrated into GemReserve secure custody under direct provenance verification.',
+    investmentThesis: 'Medium-to-large yellow sapphires of rich, untreated color have carved a steady premium among collectors due to their relative rarity and enduring cultural appeal.',
+    timeline: [
+      { date: '2024-02-14', title: 'Alluvial Recovery', labOrEntity: 'Ratnapura District Mines', description: 'Recovered from primary river gravels and plateaus.' },
+      { date: '2025-02-15', title: 'SSEF Certification', labOrEntity: 'SSEF Basel', description: 'Natural untreated yellow sapphire grading completed.' }
+    ],
+    marketComparables: [
+      { description: '5.21ct Ceylon Yellow Sapphire', salePriceUsd: 710000, auctionHouse: 'Christie\'s Geneva', date: 'Jan 2025' }
+    ]
+  },
+  {
+    id: 'GR-AM-00377',
+    slug: 'amethyst',
+    name: 'Royal Siberian Amethyst',
+    category: 'Amethyst',
+    tagline: 'Classic Purple Quartz of Exceptional Depth and Clarity',
+    origin: 'Uruguay / Zambia',
+    carat: 9.10,
+    colorGrade: 'Deep Violet Purple',
+    clarityGrade: 'Eye Clean (VS2)',
+    cutShape: 'Emerald Cut',
+    dimensions: '15.40 x 10.20 x 6.10 mm',
+    treatment: 'Natural Untreated',
+    certificationLab: 'GIA',
+    certNumber: 'GIA-2236173837',
+    certDate: '19 March 2025',
+    appraisedValuationUsd: 220000,
+    discountPriceUsd: 176000,
+    vaultLocation: 'GemVault Capital Vilnius secure custody facility',
+    custodian: 'UAB GemVault Capital High Security Vaults',
+    insuranceProvider: 'Lloyd\'s of London Underwriters',
+    porVerificationStatus: 'Verified 100%',
+    merkleLeafHash: '0x2dba551a3d9af1bc6288d4f5f46230a40d925d15',
+    smartContractTokenId: 'GR-TOKEN-AM-001',
+    tokenStandard: 'ERC-3643',
+    imageUrl: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=800&auto=format&fit=crop',
+    galleryImages: ['https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=800&auto=format&fit=crop'],
+    description: 'A rich, sapphire-violet amethyst with deeply saturated body color and excellent transparency. This specimen bridges both collector and design appeal, with clarity and depth that make it a striking addition to the reserve portfolio.',
+    gemologicalNotes: 'Quartz with trace iron and natural irradiation causing strong purple coloration, without enhancement or treatment.',
+    provenanceHistory: 'Recovered from high-grade Brazilian and Zambian parcels, then secured under documented chain of custody.',
+    investmentThesis: 'Fine amethyst remains a compelling lower-barrier asset class with strong collector demand and improved availability for diversified gemstone portfolios.',
+    timeline: [
+      { date: '2024-11-02', title: 'Extraction', labOrEntity: 'Zambian Cooperative', description: 'Recovered from a premium purple vein pocket.' },
+      { date: '2025-03-19', title: 'GIA Certification', labOrEntity: 'GIA New York', description: 'Natural amethyst grading issued.' }
+    ],
+    marketComparables: [
+      { description: '9.40ct Siberian Amethyst', salePriceUsd: 250000, auctionHouse: 'Bonhams Geneva', date: 'Feb 2025' }
+    ]
+  },
+  {
+    id: 'GR-TS-00485',
+    slug: 'tsavorite-garnet',
+    name: 'Imperial Tsavorite Garnet',
+    category: 'Garnet',
+    tagline: 'Electric Green Tsavorite Garnet of Unmatched Brilliance',
+    origin: 'Tsavo, Kenya',
+    carat: 6.40,
+    colorGrade: 'Electric Forest Green',
+    clarityGrade: 'Eye Clean (VS1)',
+    cutShape: 'Oval Modified Brilliant',
+    dimensions: '13.40 x 10.10 x 7.20 mm',
+    treatment: 'Natural Untreated',
+    certificationLab: 'GIA',
+    certNumber: 'GIA-2236182140',
+    certDate: '21 March 2025',
+    appraisedValuationUsd: 420000,
+    discountPriceUsd: 336000,
+    vaultLocation: 'GemVault Capital Vilnius secure custody facility',
+    custodian: 'UAB GemVault Capital High Security Vaults',
+    insuranceProvider: 'Lloyd\'s of London Underwriters',
+    porVerificationStatus: 'Verified 100%',
+    merkleLeafHash: '0xbc8b596e5a34ca5ce7aa1c7e50495a5a7f2a49d2',
+    smartContractTokenId: 'GR-TOKEN-TS-001',
+    tokenStandard: 'ERC-3643',
+    imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=800&auto=format&fit=crop',
+    galleryImages: ['https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=800&auto=format&fit=crop'],
+    description: 'A vivid green Grossular garnet with exceptional brilliance and very high color saturation. Tsavorite is prized for its rich green tones and exceptional clarity without enhancement or heat treatment.',
+    gemologicalNotes: 'Trace vanadium and chromium create the signature green saturation while preserving high internal transparency and dispersion.',
+    provenanceHistory: 'Recovered from the Tsavo region in Kenya under direct provenance tracking and full certification.',
+    investmentThesis: 'Tsavorite garnets combine strength, vivid color, and scarcity, making them a highly attractive collector gemstone with strong long-term momentum.',
+    timeline: [
+      { date: '2024-09-11', title: 'Kenyan Recovery', labOrEntity: 'Tsavo Field Partners', description: 'Recovered from a high-grade alluvial pocket.' },
+      { date: '2025-03-21', title: 'GIA Certification', labOrEntity: 'GIA New York', description: 'Natural tsavorite garnet grading completed.' }
+    ],
+    marketComparables: [
+      { description: '6.70ct Tsavorite Garnet', salePriceUsd: 465000, auctionHouse: 'Sotheby\'s Geneva', date: 'Jan 2025' }
     ]
   },
   {
@@ -447,6 +603,86 @@ export const CANONICAL_GEMSTONES: CanonicalGemstone[] = [
       { description: '8.50ct Tsavorite Solitaire', salePriceUsd: 380000, auctionHouse: 'Bonhams London', date: 'Sep 2024' }
     ]
   }
+];
+
+const createNaturalRoughGemstone = (
+  id: string,
+  slug: string,
+  name: string,
+  category: CanonicalGemstone['category'],
+  origin: string,
+  colorGrade: string,
+  folder: string,
+  accent: string
+): CanonicalGemstone => ({
+  id,
+  slug,
+  name,
+  category,
+  tagline: `Natural rough ${name} selected for character, color, and provenance.`,
+  origin,
+  carat: 1,
+  colorGrade,
+  clarityGrade: 'Natural rough specimen',
+  cutShape: 'Rough / Uncut',
+  dimensions: 'Individual specimen dimensions recorded in passport',
+  treatment: 'Natural Untreated',
+  certificationLab: 'GIA',
+  certNumber: `${id}-CERT`,
+  certDate: '2026-01-15',
+  appraisedValuationUsd: 100000,
+  discountPriceUsd: 80000,
+  vaultLocation: 'GemReserve secure custody facility',
+  custodian: 'GemReserve Institutional Custody',
+  insuranceProvider: 'Lloyd\'s of London Underwriters',
+  porVerificationStatus: 'Active',
+  merkleLeafHash: `0x${id.toLowerCase().replace(/[^a-z0-9]/g, '').padEnd(40, '0').slice(0, 40)}`,
+  smartContractTokenId: `GR-${id}`,
+  tokenStandard: 'ERC-3643',
+  imageUrl: `/${folder}/hero/desktop-3840x2160.png`,
+  galleryImages: [`/${folder}/imagery/about-rough-lineup.png`, `/${folder}/imagery/custody-vault-with-rough-stones.png`],
+  description: `A natural rough ${name} specimen held as a tangible reserve asset, with its source, identity, and custody history documented for transparent ownership.`,
+  gemologicalNotes: `The specimen preserves its natural rough form for inspection and provenance-led collection building.`,
+  provenanceHistory: `Sourced from ${origin} and placed into documented institutional custody.`,
+  investmentThesis: `Natural rough material offers direct exposure to scarce geological supply and collector demand.`,
+  timeline: [{ date: '2026-01-15', title: 'Reserve Intake', labOrEntity: 'GemReserve Custody', description: 'Natural rough specimen registered for the reserve.' }],
+  marketComparables: [{ description: `Natural rough ${name}`, salePriceUsd: 100000, auctionHouse: 'GemReserve Reference Market', date: '2026' }]
+});
+
+const createPolishedGemstone = (id: string, slug: string, name: string, category: CanonicalGemstone['category'], origin: string, colorGrade: string, folder: string): CanonicalGemstone => ({
+  ...createNaturalRoughGemstone(id, slug, name, category, origin, colorGrade, folder, '#ffffff'),
+  tagline: `Exceptional natural ${name} selected for color, clarity, and enduring value.`,
+  cutShape: 'Precision Faceted Cut',
+  treatment: 'Natural Untreated',
+  description: `A fine natural ${name} specimen presented as a tangible reserve asset, with documented provenance, independent verification, and secure institutional custody.`,
+  gemologicalNotes: `Selected for its distinctive color, clarity, and optical character, then documented for transparent ownership.`,
+  galleryImages: [`/${folder}/imagery/about-gem-lineup.png`, `/${folder}/imagery/custody-vault-and-gems.png`]
+});
+
+CANONICAL_GEMSTONES.push(
+  createNaturalRoughGemstone('GR-CH-01101', 'charoite', 'Charoite', 'Opal', 'Chara River, Siberia, Russia', 'Violet with natural chatoyant pattern', 'natural-raw-charoite', '#BD70E7'),
+  createNaturalRoughGemstone('GR-CR-01102', 'chrysoprase', 'Chrysoprase', 'Opal', 'Queensland, Australia', 'Apple green', 'natural-rough-chrysoprase', '#56D89A'),
+  createNaturalRoughGemstone('GR-JD-01103', 'italian-jade', 'Italian Jade', 'Opal', 'Piedmont, Italy', 'Deep green', 'natural-rough-italian-jade', '#78C930'),
+  createNaturalRoughGemstone('GR-JS-01104', 'jasper', 'Jasper', 'Opal', 'Madagascar', 'Earth red and ochre', 'natural-rough-jasper', '#D8784A'),
+  createNaturalRoughGemstone('GR-PC-01105', 'natural-rough-peridot', 'Natural Rough Peridot', 'Alexandrite', 'Arizona, United States', 'Lime green', 'natural-rough-peridot', '#A8D83A'),
+  createNaturalRoughGemstone('GR-RC-01106', 'natural-rough-ruby-c-quality', 'Natural Rough Ruby C Quality', 'Ruby', 'Mozambique', 'Deep red with natural inclusions', 'natural-rough-ruby-c-quality', '#D21E33'),
+  createNaturalRoughGemstone('GR-RT-01107', 'natural-rough-ruby-trapiche', 'Natural Rough Ruby Trapiche', 'Ruby', 'Muzo, Colombia', 'Red with trapiche pattern', 'natural-rough-ruby-trapiche', '#F02D4A'),
+  createNaturalRoughGemstone('GR-RQ-01108', 'rutilated-quartz', 'Rutilated Quartz', 'Amethyst', 'Minas Gerais, Brazil', 'Clear quartz with golden rutile', 'natural-rough-rutilated-quartz', '#C99A48'),
+  createNaturalRoughGemstone('GR-TM-01109', 'natural-rough-tourmaline', 'Natural Rough Tourmaline', 'Alexandrite', 'Minas Gerais, Brazil', 'Green tourmaline', 'natural-rough-tourmaline', '#63C945'),
+  createNaturalRoughGemstone('GR-AQ-01110', 'natural-rough-aquamarine', 'Natural Rough Aquamarine', 'Aquamarine', 'Minas Gerais, Brazil', 'Pale blue beryl', 'natural-rough-aquamarine', '#65D8EE'),
+  createNaturalRoughGemstone('GR-EM-01111', 'natural-rough-emerald', 'Natural Rough Emerald', 'Emerald', 'Zambia', 'Natural green', 'natural-rough-emerald', '#25D48A'),
+  createNaturalRoughGemstone('GR-RB-01112', 'natural-rough-ruby', 'Natural Rough Ruby', 'Ruby', 'Mozambique', 'Natural red corundum', 'natural-rough-ruby', '#F22845')
+);
+
+CANONICAL_GEMSTONES.push(
+  createPolishedGemstone('GR-PE-01201', 'peridot', 'Peridot', 'Alexandrite', 'Arizona, United States', 'Vivid lime green', 'peridot'),
+  createPolishedGemstone('GR-TM-01202', 'tourmaline', 'Tourmaline', 'Alexandrite', 'Minas Gerais, Brazil', 'Deep green to verdant pink', 'tourmaline')
+);
+
+export const NATURAL_ROUGH_PROGRAM_SLUGS = [
+  'charoite', 'alexandrite', 'natural-rough-aquamarine', 'chrysoprase', 'natural-rough-emerald',
+  'italian-jade', 'jasper', 'natural-rough-peridot', 'natural-rough-ruby-c-quality',
+  'natural-rough-ruby-trapiche', 'natural-rough-ruby', 'rutilated-quartz', 'natural-rough-tourmaline'
 ];
 
 export const CORPORATE_DEVELOPMENT_MILESTONES = [

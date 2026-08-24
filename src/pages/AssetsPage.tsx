@@ -17,9 +17,9 @@ import {
   Download,
   Check
 } from 'lucide-react';
-import { CANONICAL_GEMSTONES, CanonicalGemstone } from '../data/canonicalGemstones';
+import { CANONICAL_GEMSTONES, CanonicalGemstone, NATURAL_ROUGH_PROGRAM_SLUGS } from '../data/canonicalGemstones';
 import { getGemstoneAssetImage } from '../data/gemstoneAssetImages';
-import { IndividualGemstoneView } from '../components/IndividualGemstoneView';
+import { GemstoneProfilePage } from '../components/GemstoneProfilePage';
 
 interface AssetsPageProps {
   currentSubroute?: string;
@@ -31,7 +31,7 @@ interface AssetsPageProps {
 }
 
 export const AssetsPage: React.FC<AssetsPageProps> = ({
-  currentSubroute = 'explore',
+  currentSubroute = 'programs',
   onNavigate,
   onOpenWaitlist,
   onOpenCalculator,
@@ -55,11 +55,10 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
 
   if (matchedGemstone) {
     return (
-      <IndividualGemstoneView
+      <GemstoneProfilePage
         gemstone={matchedGemstone}
         onNavigate={onNavigate}
         onOpenWaitlist={onOpenWaitlist}
-        onOpenCalculator={onOpenCalculator}
         onOpenVerifier={onOpenVerifier}
         onInitiateRedemption={onInitiateRedemption}
       />
@@ -77,7 +76,6 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
   });
 
   const navItems = [
-    { id: 'explore', label: 'Explore Gemstones', count: CANONICAL_GEMSTONES.length },
     { id: 'programs', label: 'All Gemstone Programs' },
     { id: 'registry', label: 'Asset Registry' },
     { id: 'passports', label: 'Digital Asset Passports' }
@@ -95,18 +93,6 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
     secondaryBtn: { text: string; action: () => void };
     bullets: string[];
   }> = {
-    'explore': {
-      eyebrow: 'FLAGSHIP GEMSTONE RESERVES',
-      breadcrumb: 'EXPLORE GEMSTONES',
-      title: <>Certified Lithuanian Vault <br /><span className="gold-gradient-text">Gemstone Assets</span></>,
-      subtitle: 'Browse, inspect, and verify the reference collection of 10 museum-grade loose natural precious gemstones currently held in dual-custodian Lithuanian secure custody storage, certified by SSEF, Gübelin, and GIA.',
-      image: '/explore-gemstone-assets/imagery/open-vault-gem-collection-3840x2160.png',
-      fallbackImage: '/explore-gemstone-assets/hero/desktop-3840x2160.png',
-      imageAlt: 'GemReserve Flagship Gemstone Reserves',
-      primaryBtn: { text: 'Reserve Allocation (20% Off)', action: onOpenWaitlist },
-      secondaryBtn: { text: 'Discount Calculator', action: onOpenCalculator },
-      bullets: ['10 Reference Gemstones', '$75.3M Total Valuation', '20.0% Early Discount']
-    },
     'programs': {
       eyebrow: 'STRUCTURED RESERVE COHORTS',
       breadcrumb: 'GEMSTONE PROGRAMS',
@@ -133,7 +119,25 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
     }
   };
 
-  const currentHero = subpageHeroes[activeTab] || subpageHeroes['explore'];
+  const currentHero = subpageHeroes[activeTab] || subpageHeroes['programs'];
+  const gemstoneProgramRoutes: Record<string, string> = {
+    RUBY: 'burmese-ruby',
+    'BLUE SAPPHIRE': 'blue-sapphire',
+    EMERALD: 'colombian-emerald',
+    DIAMOND: 'pink-diamond',
+    'PINK SAPPHIRE': 'pink-sapphire',
+    'YELLOW SAPPHIRE': 'yellow-sapphire',
+    AMETHYST: 'amethyst',
+    AQUAMARINE: 'aquamarine',
+    SPINEL: 'spinel',
+    'TSAVORITE GARNET': 'tsavorite-garnet'
+  };
+  const naturalPrograms = NATURAL_ROUGH_PROGRAM_SLUGS
+    .map(slug => CANONICAL_GEMSTONES.find(gemstone => gemstone.slug === slug))
+    .filter(Boolean) as CanonicalGemstone[];
+  const polishedPrograms = ['burmese-ruby', 'aquamarine', 'peridot', 'tourmaline']
+    .map(slug => CANONICAL_GEMSTONES.find(gemstone => gemstone.slug === slug))
+    .filter(Boolean) as CanonicalGemstone[];
 
   return (
     <div className="min-h-screen bg-black text-slate-100 font-sans pb-24 selection:bg-[#E5B54E]/30 selection:text-[#F3E0A3]">
@@ -157,7 +161,7 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
                   HOME
                 </button>
                 <span className="text-[#8E6F1D] font-serif">›</span>
-                <button onClick={() => onNavigate('/assets/explore')} className="hover:text-[#F3E0A3] transition-colors cursor-pointer">
+                <button onClick={() => onNavigate('/assets/programs')} className="hover:text-[#F3E0A3] transition-colors cursor-pointer">
                   ASSETS
                 </button>
                 <span className="text-[#8E6F1D] font-serif">›</span>
@@ -244,7 +248,7 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
                   onNavigate(`/assets/${item.id}`);
                 }}
                 className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-medium tracking-wide whitespace-nowrap transition-all cursor-pointer ${
-                  activeTab === item.id || (item.id === 'explore' && activeTab === 'individual')
+                  activeTab === item.id || (item.id === 'programs' && activeTab === 'individual')
                     ? 'bg-[#E5B54E] text-black font-bold shadow-[0_0_15px_rgba(229,181,78,0.3)]'
                     : 'bg-[#10121A] text-slate-300 hover:text-white border border-slate-800 hover:border-slate-700'
                 }`}
@@ -265,8 +269,8 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
 
       <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ${activeTab === 'registry' || activeTab === 'programs' || activeTab === 'passports' ? 'pt-0' : 'pt-10'}`}>
 
-        {/* 1. EXPLORE GEMSTONES (GALLERY & FILTERS) */}
-        {(activeTab === 'explore' || activeTab === 'individual') && (
+        {/* Gemstone gallery and filters */}
+        {activeTab === 'individual' && (
           <div className="space-y-8">
             
             {/* Filter Bar */}
@@ -452,8 +456,23 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
 
             <h2 className="my-2 flex items-center gap-3 text-center font-serif text-[20px] font-medium text-[#e7a01a]"><span className="home-heading-line" /><span className="shrink-0 bg-black px-1">OUR GEMSTONE PROGRAMS</span><span className="home-heading-line home-heading-line-right" /></h2>
 
+            <div className="mb-2 text-[10px] font-medium uppercase tracking-[0.16em] text-[#e5a51a]">Core Gemstone Programs</div>
+
             <section className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-5">
-              {[
+              {[...polishedPrograms, ...naturalPrograms].map((gemstone) => {
+                const polishedFolder = { 'burmese-ruby': 'ruby', aquamarine: 'aquamarine', peridot: 'peridot', tourmaline: 'tourmaline' }[gemstone.slug];
+                const folder = polishedFolder || (gemstone.slug === 'charoite' ? 'natural-raw-charoite' : gemstone.slug === 'alexandrite' ? 'natural-rough-alexandrite' : gemstone.slug === 'rutilated-quartz' ? 'natural-rough-rutilated-quartz' : gemstone.slug);
+                const image = polishedFolder ? (gemstone.slug === 'aquamarine' ? 'details-aquamarine-square.png' : 'about-gem-lineup.png') : gemstone.slug === 'alexandrite' ? 'daylight-green-alexandrite-2048x2048.png' : 'about-rough-lineup.png';
+                const icon = folder === 'aquamarine' ? '/aquamarine/icons/scalable-svg/investment-scarcity-sunburst.svg' : `/${folder}/icons/scalable-svg/faceted-gem.svg`;
+                return (
+                    <article key={gemstone.slug} onClick={() => onNavigate(`/assets/${gemstone.slug}`)} className="home-box-line relative flex min-h-[320px] cursor-pointer flex-col rounded-md border border-[#714709] bg-gradient-to-br from-[#0a181e] to-[#030c10] p-3 text-left transition hover:border-[#e6a31b]">
+                    <div className="grid min-h-[125px] grid-cols-[78px_1fr] gap-2"><img src={`/${folder}/imagery/${image}`} alt={gemstone.name} className="h-[105px] w-full object-contain" /><div><img src={icon} alt="" className="mb-1 h-6 w-6" /><h3 className="font-serif text-[13px] font-semibold text-[#f3eee7]">{gemstone.name}</h3><div className="mt-1 text-[9px] leading-[1.45] text-[#e5a51a]">{gemstone.tagline}</div><p className="mt-2 text-[9px] leading-[1.5] text-[#d2cdc5]">{gemstone.description}</p></div></div>
+                    <div className="mt-2 border-t border-[#273136] text-[9px] text-[#bbb]"><div className="flex justify-between border-b border-[#172126] py-1.5"><span>Origin</span><strong className="font-normal text-[#e1ddd7]">{gemstone.origin}</strong></div><div className="flex justify-between border-b border-[#172126] py-1.5"><span>Form</span><strong className="font-normal text-[#e1ddd7]">{gemstone.cutShape}</strong></div><div className="flex justify-between py-1.5"><span>Certification</span><strong className="font-normal text-[#e1ddd7]">{gemstone.certificationLab}</strong></div></div>
+                    <button type="button" onClick={(event) => { event.stopPropagation(); onNavigate(`/assets/${gemstone.slug}`); }} className="mt-auto block w-full rounded border border-[#b46b08] bg-[#081116] py-1.5 text-center text-[10px] text-[#efa918]">VIEW PROGRAM</button>
+                  </article>
+                );
+              })}
+              {false && [
                 ['gem-ruby-2048x2048.png', 'RUBY', 'The King of Gemstones', 'Symbol of passion, power and vitality.', 'Mozambique / Myanmar', '9 Mohs', '0.50 - 10+ ct'],
                 ['gem-sapphire-2048x2048.png', 'BLUE SAPPHIRE', 'Wisdom, Loyalty, Nobility.', 'Exceptional blue sapphires from Sri Lanka and Madagascar.', 'Sri Lanka / Madagascar', '9 Mohs', '0.50 - 10+ ct'],
                 ['gem-emerald-2048x2048.png', 'EMERALD', 'Growth, Renewal, Legacy.', 'Premium emeralds from Zambia and Colombia.', 'Zambia / Colombia', '7.5 - 8 Mohs', '0.50 - 8+ ct'],
@@ -464,13 +483,20 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
                 ['gem-aquamarine-2048x2048.png', 'AQUAMARINE', 'Tranquility, Courage, Clarity.', 'Premium aquamarines from Brazil and Mozambique.', 'Brazil / Mozambique', '7.5 - 8 Mohs', '1.00 - 20+ ct'],
                 ['gem-spinel-2048x2048.png', 'SPINEL', 'Vitality, Endurance, Renewal.', 'Exceptional spinels from Tanzania and Myanmar.', 'Tanzania / Myanmar', '8 Mohs', '0.50 - 8+ ct'],
                 ['gem-tsavorite-2048x2048.png', 'TSAVORITE GARNET', 'Abundance, Vibrant, Growth.', 'Rare tsavorites from Kenya with exceptional vibrancy.', 'Kenya', '7 - 7.5 Mohs', '0.50 - 5+ ct']
-              ].map(([image, name, tagline, description, origin, hardness, size]) => (
-                <article key={name} className="home-box-line relative min-h-[320px] rounded-md border border-[#714709] bg-gradient-to-br from-[#0a181e] to-[#030c10] p-3 shadow-inner text-left">
-                  <div className="grid min-h-[125px] grid-cols-[78px_1fr] gap-2"><div><img src={`/all-gemstone-programs/imagery/${image}`} alt={name} className="h-[105px] w-full object-contain" /></div><div><h3 className="font-serif text-[13px] font-semibold text-[#f3eee7]"><span className="mr-1 text-[#e6a31b]">♢</span>{name}</h3><div className="mt-1 text-[9px] leading-[1.45] text-[#e5a51a]">{tagline}</div><p className="mt-2 text-[9px] leading-[1.5] text-[#d2cdc5]">{description}</p></div></div>
-                  <div className="mt-2 border-t border-[#273136] text-[9px] text-[#bbb]"><div className="flex justify-between border-b border-[#172126] py-1.5"><span>Origin</span><strong className="font-normal text-[#e1ddd7]">{origin}</strong></div><div className="flex justify-between border-b border-[#172126] py-1.5"><span>Hardness</span><strong className="font-normal text-[#e1ddd7]">{hardness}</strong></div><div className="flex justify-between border-b border-[#172126] py-1.5"><span>Typical Size</span><strong className="font-normal text-[#e1ddd7]">{size}</strong></div><div className="flex justify-between py-1.5"><span>Token Standard</span><strong className="font-normal text-[#e1ddd7]">ERC-20</strong></div></div>
-                  <button onClick={() => onNavigate('/assets/explore')} className="mt-2 block w-full rounded border border-[#b46b08] bg-[#081116] py-1.5 text-center text-[10px] text-[#efa918]">VIEW PROGRAM</button>
-                </article>
-              ))}
+              ].map(([image, name, tagline, description, origin, hardness, size]) => {
+                const slug = gemstoneProgramRoutes[name as string] || 'burmese-ruby';
+                return (
+                  <article
+                    key={name}
+                    onClick={() => onNavigate(`/assets/${slug}`)}
+                    className="home-box-line relative min-h-[320px] cursor-pointer rounded-md border border-[#714709] bg-gradient-to-br from-[#0a181e] to-[#030c10] p-3 shadow-inner text-left transition hover:border-[#e6a31b]"
+                  >
+                    <div className="grid min-h-[125px] grid-cols-[78px_1fr] gap-2"><div><img src={`/all-gemstone-programs/imagery/${image}`} alt={name} className="h-[105px] w-full object-contain" /></div><div><h3 className="font-serif text-[13px] font-semibold text-[#f3eee7]"><span className="mr-1 text-[#e6a31b]">♢</span>{name}</h3><div className="mt-1 text-[9px] leading-[1.45] text-[#e5a51a]">{tagline}</div><p className="mt-2 text-[9px] leading-[1.5] text-[#d2cdc5]">{description}</p></div></div>
+                    <div className="mt-2 border-t border-[#273136] text-[9px] text-[#bbb]"><div className="flex justify-between border-b border-[#172126] py-1.5"><span>Origin</span><strong className="font-normal text-[#e1ddd7]">{origin}</strong></div><div className="flex justify-between border-b border-[#172126] py-1.5"><span>Hardness</span><strong className="font-normal text-[#e1ddd7]">{hardness}</strong></div><div className="flex justify-between border-b border-[#172126] py-1.5"><span>Typical Size</span><strong className="font-normal text-[#e1ddd7]">{size}</strong></div><div className="flex justify-between py-1.5"><span>Token Standard</span><strong className="font-normal text-[#e1ddd7]">ERC-20</strong></div></div>
+                    <button type="button" onClick={(event) => { event.stopPropagation(); onNavigate(`/assets/${slug}`); }} className="mt-2 block w-full rounded border border-[#b46b08] bg-[#081116] py-1.5 text-center text-[10px] text-[#efa918]">VIEW PROGRAM</button>
+                  </article>
+                );
+              })}
             </section>
 
             <section className="grid grid-cols-1 gap-2 lg:grid-cols-[2.6fr_1fr]">
@@ -500,7 +526,7 @@ export const AssetsPage: React.FC<AssetsPageProps> = ({
                 <div className="mb-4 flex flex-wrap items-center gap-2 text-[10px] font-semibold tracking-[0.18em] text-[#e9ad27] uppercase">
                   <button onClick={() => onNavigate('/')} className="hover:text-[#f4d07e]">HOME</button>
                   <span className="text-[#8d6d34]">›</span>
-                  <button onClick={() => onNavigate('/assets/explore')} className="hover:text-[#f4d07e]">ASSETS</button>
+                  <button onClick={() => onNavigate('/assets/programs')} className="hover:text-[#f4d07e]">ASSETS</button>
                   <span className="text-[#8d6d34]">›</span>
                   <span className="text-[#f4f2ee]">ASSET REGISTRY</span>
                 </div>

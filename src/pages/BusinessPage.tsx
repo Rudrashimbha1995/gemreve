@@ -85,7 +85,7 @@ export const BusinessPage: React.FC<BusinessPageProps> = ({
       fallbackImage: '/gemstone-buyers-and-collectors/hero/desktop-3840x2160.png',
       imageAlt: 'GemReserve Institutional Buyers and Maisons',
       primaryBtn: { text: 'Apply for Institutional Desk', action: onOpenWaitlist },
-      secondaryBtn: { text: 'Explore Gemstone Reserves', action: () => onNavigate('/assets/explore') },
+      secondaryBtn: { text: 'All Gemstone Programs', action: () => onNavigate('/assets/programs') },
       bullets: ['20% Value Advantage', 'Direct Lithuanian Vault Collection', 'Uncompromised Provenance']
     },
     'enterprise': {
@@ -121,7 +121,7 @@ export const BusinessPage: React.FC<BusinessPageProps> = ({
       fallbackImage: '/the-future-of-gemstone-asset-infrastructure/hero/desktop-3840x2160.png',
       imageAlt: 'GemReserve Future RWA Expansion Roadmap',
       primaryBtn: { text: 'Join Partner Ecosystem', action: onOpenWaitlist },
-      secondaryBtn: { text: 'Explore Reference Assets', action: () => onNavigate('/assets/explore') },
+      secondaryBtn: { text: 'All Gemstone Programs', action: () => onNavigate('/assets/programs') },
       bullets: ['Cross-Border secure custody facility Expansion', 'Multi-Chain DLT Scaling', 'Institutional Secondary AMMs']
     }
   };

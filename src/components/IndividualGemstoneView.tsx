@@ -92,7 +92,7 @@ export const IndividualGemstoneView: React.FC<IndividualGemstoneViewProps> = ({
               <div className="text-[11px] font-semibold tracking-[0.2em] uppercase flex items-center flex-wrap gap-2 gemstone-accent">
                 <button onClick={() => onNavigate('/')} className="hover:opacity-80 transition-opacity cursor-pointer">HOME</button>
                 <span className="font-serif opacity-70">›</span>
-                <button onClick={() => onNavigate('/assets/explore')} className="hover:opacity-80 transition-opacity cursor-pointer">EXPLORE GEMSTONES</button>
+                <button onClick={() => onNavigate('/assets/programs')} className="hover:opacity-80 transition-opacity cursor-pointer">ALL GEMSTONE PROGRAMS</button>
                 <span className="font-serif opacity-70">›</span>
                 <span className="opacity-80 truncate max-w-xs">{gemstone.name}</span>
               </div>
@@ -220,7 +220,7 @@ export const IndividualGemstoneView: React.FC<IndividualGemstoneViewProps> = ({
                   Home
                 </button>
                 <span className="text-[#8E6F1D] font-serif select-none">›</span>
-                <button onClick={() => onNavigate('/assets/explore')} className="hover:text-[#F3E0A3] transition-colors cursor-pointer">
+                <button onClick={() => onNavigate('/assets/programs')} className="hover:text-[#F3E0A3] transition-colors cursor-pointer">
                   Assets
                 </button>
                 <span className="text-[#8E6F1D] font-serif select-none">›</span>

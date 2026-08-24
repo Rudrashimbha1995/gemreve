@@ -584,7 +584,7 @@ export const DiscountMethodologyView: React.FC<DiscountMethodologyViewProps> = (
             </button>
 
             <button
-              onClick={() => onNavigate('/assets/explore')}
+              onClick={() => onNavigate('/assets/programs')}
               className="px-6 py-4 rounded-xl bg-[#09141A]/90 hover:bg-[#131F25] border border-[#543512] hover:border-[#BE9D70] text-[#CADADD] text-xs font-mono font-bold transition-all text-center cursor-pointer"
             >
               Explore 10 Gemstone Cohorts

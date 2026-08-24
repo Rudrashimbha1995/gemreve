@@ -432,6 +432,24 @@
   }
 }
 
+@media (max-width: 1023px) {
+  .gemstone-profile .gemstone-three-blocks > div:not(:last-child) {
+    position: relative;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .gemstone-profile .gemstone-three-blocks > div:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gem-border), transparent);
+  }
+}
+
 
 .custody-page img[src*="/security-"] {
   width: 1.5rem;
@@ -629,6 +647,117 @@
 [class*="rounded-lg"][class*="bg-[#"] {
   background: #000000 !important;
   background-image: none !important;
+}
+
+.gemstone-profile .gemstone-heading-line {
+  position: relative;
+  display: block;
+  height: 1px;
+  flex: 1 1 auto;
+  min-width: 40px;
+  background: linear-gradient(90deg, transparent, var(--gem-accent));
+  box-shadow: 0 0 2px var(--gem-accent);
+}
+
+.gemstone-profile .gemstone-heading-line-right {
+  transform: scaleX(-1);
+}
+
+.gemstone-profile .gemstone-heading-line::before {
+  content: '';
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 3px;
+  background: color-mix(in srgb, var(--gem-accent) 20%, transparent);
+  filter: blur(2px);
+}
+
+.gemstone-profile .gemstone-divider-block {
+  border: 0;
+}
+
+.gemstone-profile .gemstone-blended-image {
+  opacity: 0.9;
+  mix-blend-mode: screen;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 84%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 84%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
+  -webkit-mask-composite: intersect;
+  mask-composite: intersect;
+}
+
+.gemstone-profile .gemstone-three-blocks-image,
+.gemstone-profile .gemstone-three-blocks-details {
+  border-left: 0;
+}
+
+@media (min-width: 1024px) {
+  .gemstone-profile .gemstone-three-blocks-image,
+  .gemstone-profile .gemstone-three-blocks-details {
+    position: relative;
+  }
+
+  .gemstone-profile .gemstone-three-blocks-image::before,
+  .gemstone-profile .gemstone-three-blocks-details::before {
+    content: '';
+    position: absolute;
+    top: 10%;
+    bottom: 10%;
+    left: 0;
+    width: 1px;
+    background: linear-gradient(180deg, transparent, var(--gem-border), transparent);
+  }
+}
+
+.gemstone-profile .gemstone-glance-cell:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 12%;
+  right: 0;
+  bottom: 12%;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, var(--gem-border), transparent);
+}
+
+.gemstone-profile .gemstone-divider-block:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gem-border), transparent);
+}
+
+@media (min-width: 1024px) {
+  .gemstone-profile .gemstone-block-grid .gemstone-divider-block:not(:last-child)::after {
+    top: 10%;
+    right: 0;
+    bottom: 10%;
+    left: auto;
+    width: 1px;
+    height: auto;
+    background: linear-gradient(180deg, transparent, var(--gem-border), transparent);
+  }
+}
+
+.gemstone-profile .home-box-line::before {
+  display: block !important;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--gem-accent) 15%, transparent) 0%, color-mix(in srgb, var(--gem-accent) 80%, transparent) 18%, color-mix(in srgb, var(--gem-accent) 85%, transparent) 82%, color-mix(in srgb, var(--gem-accent) 15%, transparent) 100%);
+  box-shadow: 0 0 2px var(--gem-accent);
+}
+
+.gemstone-profile .home-box-line::after {
+  display: none !important;
+}
+
+.gemstone-profile .gemstone-trust-box::before,
+.gemstone-profile .gemstone-trust-box::after {
+  display: none !important;
+}
+
+.gemstone-profile .home-box-line:has(> .grid > div:first-child:nth-last-child(6))::before,
+.gemstone-profile .home-box-line:has(> .grid > div:first-child:nth-last-child(6))::after {
+  display: none !important;
 }
 
 .passport-reference > section:not(:first-child) {

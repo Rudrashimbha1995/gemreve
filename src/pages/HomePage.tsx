@@ -73,7 +73,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenWaitlist }
           <p className="mt-3 max-w-[350px] text-[12px] leading-[1.62] text-[#eee] sm:max-w-[360px] sm:text-[13px]">GemReserve.io tokenizes the world&apos;s most exquisite gemstones, backed by independent verification, secure custody, and transparency you can prove.</p>
           <p className="mt-3 max-w-[370px] text-[9px] leading-[1.5] text-[#a9abad]">Pre-launch information only. No token, asset, investment product or redemption service is offered through this website. Not offered for sale.</p>
           <div className="mt-4 flex flex-wrap gap-2">
-            <button onClick={() => onNavigate('/assets/explore')} className="enterprise-btn-sm !min-w-0 !px-4 !py-2 !text-[11px]">EXPLORE GEMSTONES <span className="arrow">→</span></button>
+            <button onClick={() => onNavigate('/assets/programs')} className="enterprise-btn-sm !min-w-0 !px-4 !py-2 !text-[11px]">ALL GEMSTONE PROGRAMS <span className="arrow">→</span></button>
             <button onClick={() => onNavigate('/platform/how-it-works')} className="inline-flex items-center justify-center gap-2 rounded-md border border-[#d8bc77] bg-transparent px-4 py-2 text-[11px] font-bold text-[#d8bc77] transition-colors hover:bg-[#d8bc77]/10"><Play className="h-3 w-3 fill-current" aria-hidden="true" />HOW IT WORKS</button>
           </div>
         </div>
@@ -93,8 +93,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenWaitlist }
 
     <section className="pb-1">
       <SectionTitle>EXQUISITE GEMSTONES. ENDURING VALUE.</SectionTitle>
-      <div className="grid grid-cols-2 gap-2 md:grid-cols-3 lg:grid-cols-6">{gems.map(([image, name, tagline]) => <article key={name} className="home-box-line relative rounded-md border border-[#c37d0d] bg-[#030404] p-2 text-center"><img src={`${imagery}/${image}`} alt={name} className="mx-auto h-28 w-full object-contain sm:h-32" /><h3 className="text-[11px] text-[#eee]">{name}</h3><p className="text-[9px] text-[#bbb]">{tagline}</p><button onClick={() => onNavigate('/assets/explore')} className="mt-2 w-full rounded border border-[#c37d0d] py-1 text-[9px] text-[#e9ad27]">VIEW DETAILS</button></article>)}</div>
-      <div className="mt-3 text-center"><button onClick={() => onNavigate('/assets/explore')} className="home-view-all">View All Gemstones</button></div>
+      <div className="grid grid-cols-2 gap-2 md:grid-cols-3 lg:grid-cols-6">{gems.map(([image, name, tagline]) => <article key={name} className="home-box-line relative rounded-md border border-[#c37d0d] bg-[#030404] p-2 text-center"><img src={`${imagery}/${image}`} alt={name} className="mx-auto h-28 w-full object-contain sm:h-32" /><h3 className="text-[11px] text-[#eee]">{name}</h3><p className="text-[9px] text-[#bbb]">{tagline}</p><button onClick={() => onNavigate('/assets/programs')} className="mt-2 w-full rounded border border-[#c37d0d] py-1 text-[9px] text-[#e9ad27]">VIEW DETAILS</button></article>)}</div>
+      <div className="mt-3 text-center"><button onClick={() => onNavigate('/assets/programs')} className="home-view-all">View All Gemstone Programs</button></div>
     </section>
 
     <section className="home-lower-band">

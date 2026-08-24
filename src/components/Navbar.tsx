@@ -142,7 +142,6 @@ export const Navbar: React.FC<NavbarProps> = ({
       shortLabel: 'Assets',
       route: '/assets',
       children: [
-        { name: 'Explore Gemstone Assets', route: '/assets/explore', desc: 'Filter by carat, origin, lab & value', icon: <Gem className="w-3.5 h-3.5 text-[#E5B54E]" /> },
         { name: 'All Gemstone Programs', route: '/assets/programs', desc: 'Rubies, emeralds, sapphires, diamonds', icon: <Sparkles className="w-3.5 h-3.5 text-[#E5B54E]" /> },
         { name: 'Asset Registry', route: '/assets/registry', desc: 'On-chain verifiable reserve records', icon: <Database className="w-3.5 h-3.5 text-[#E5B54E]" /> },
         { name: 'Digital Asset Passports', route: '/assets/passports', desc: 'Interactive gemological certificate viewer', icon: <FileText className="w-3.5 h-3.5 text-[#E5B54E]" /> },
@@ -334,13 +333,13 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* ZONE 3: PRIMARY ACTIONS (Desktop & Tablet) */}
           {/* ========================================================================= */}
           <div className="hidden sm:flex items-center gap-2.5 shrink-0">
-            {/* Explore Gemstones Button (Standard Enterprise Button) */}
+            {/* All Gemstone Programs Button */}
             <EnterpriseButton
               size="sm"
-              onClick={() => handleNavClick('/assets/explore')}
+              onClick={() => handleNavClick('/assets/programs')}
               className="!text-[13px] !py-1.5 !px-3.5 shadow-md"
             >
-              <span>Explore Gemstones</span>
+              <span>All Gemstone Programs</span>
             </EnterpriseButton>
 
             {/* Portal / Wallet Button */}
@@ -482,11 +481,11 @@ export const Navbar: React.FC<NavbarProps> = ({
               size="full"
               onClick={() => {
                 setMobileMenuOpen(false);
-                handleNavClick('/assets/explore');
+                handleNavClick('/assets/programs');
               }}
               className="!py-3 !text-sm"
             >
-              <span>Explore Gemstone Assets</span>
+              <span>All Gemstone Programs</span>
             </EnterpriseButton>
 
             <div className="grid grid-cols-2 gap-2">
