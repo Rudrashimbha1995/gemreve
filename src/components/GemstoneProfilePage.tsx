@@ -317,13 +317,13 @@ export const GemstoneProfilePage: React.FC<GemstoneProfilePageProps> = ({
           <div className="home-box-line relative rounded-md border border-[var(--gem-border)] bg-black p-4 sm:p-5">
             <div className="gemstone-block-grid grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {[
-                ['Investment Access', 'Fractional digital ownership backed by audited physical reserve assets.'],
-                ['Historic Demand', 'Collector markets continue to favor rare, high-saturation stones.'],
-                ['Secure Custody', 'Insured vault storage and chain-of-title verification protect value.'],
-                ['Ownership Proof', 'Merklized reserve records and digital passports confirm provenance.']
-              ].map(([title, text]) => (
+                ['Investment Access', 'Fractional digital ownership backed by audited physical reserve assets.', 'asset-token.svg'],
+                ['Historic Demand', 'Collector markets continue to favor rare, high-saturation stones.', 'asset-highlight-uptrend.svg'],
+                ['Secure Custody', 'Insured vault storage and chain-of-title verification protect value.', 'feature-vault-lock.svg'],
+                ['Ownership Proof', 'Merklized reserve records and digital passports confirm provenance.', 'feature-verified-shield.svg']
+              ].map(([title, text, icon]) => (
                 <div key={title} className="gemstone-divider-block relative bg-[#050809] p-3">
-                  <img src={getDetailIcon(['feature-backed-diamond.svg', 'feature-liquid-globe.svg', 'feature-vault-lock.svg', 'feature-verified-shield.svg'][['Investment Access', 'Historic Demand', 'Secure Custody', 'Ownership Proof'].indexOf(title)], slug)} alt="" className="mb-3 h-9 w-9" style={{ filter: iconFilter }} />
+                  <img src={getDetailIcon(icon, slug)} alt="" className="mb-3 h-9 w-9" style={{ filter: iconFilter }} />
                   <h3 className="text-[10px] font-medium uppercase tracking-[0.12em] text-[var(--gem-accent)]">{title}</h3>
                   <p className="mt-2 text-[10px] leading-[1.6] text-[#ddd]">{text}</p>
                 </div>
