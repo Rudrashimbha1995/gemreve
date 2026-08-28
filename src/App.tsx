@@ -14,6 +14,7 @@ import { ResourcesPage } from './pages/ResourcesPage';
 import { CompanyPage } from './pages/CompanyPage';
 import { PortalPage } from './pages/PortalPage';
 import { ContactPage } from './pages/ContactPage';
+import { CanonicalHtmlPage } from './pages/CanonicalHtmlPage';
 
 // Modals
 import { WaitlistModal } from './components/Modals/WaitlistModal';
@@ -89,6 +90,33 @@ export default function App() {
 
   // Determine which page to render based on currentRoute
   const renderCurrentPage = () => {
+    if (currentRoute === '/platform/how-it-works') {
+      return (
+        <CanonicalHtmlPage
+          source="/How%20GemReserve.io%20Works.html"
+          title="GemReserve.io - How It Works"
+        />
+      );
+    }
+
+    if (currentRoute === '/participation/acquisition') {
+      return (
+        <CanonicalHtmlPage
+          source="/How%20Token%20Acquisition.html"
+          title="How Token Acquisition Will Work - GemReserve.io"
+        />
+      );
+    }
+
+    if (currentRoute === '/resources/presentation') {
+      return (
+        <CanonicalHtmlPage
+          source="/INVESTOR%20PRESENTATION.html"
+          title="Investor Presentation - GemReserve.io"
+        />
+      );
+    }
+
     if (currentRoute === '/company/contact') {
       return (
         <ContactPage

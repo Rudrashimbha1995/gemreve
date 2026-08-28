@@ -1,11 +1,31 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    plugins: [react(), tailwindcss()],
+    plugins: [
+      react(),
+      tailwindcss(),
+      {
+        name: 'canonical-html-pages',
+        generateBundle() {
+          for (const fileName of [
+            'How GemReserve.io Works.html',
+            'How Token Acquisition.html',
+            'INVESTOR PRESENTATION.html',
+          ]) {
+            this.emitFile({
+              type: 'asset',
+              fileName,
+              source: fs.readFileSync(path.resolve(__dirname, fileName), 'utf8'),
+            });
+          }
+        },
+      },
+    ],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

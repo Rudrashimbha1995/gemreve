@@ -123,6 +123,17 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   const navItems: NavItem[] = [
     {
+      id: 'home',
+      label: 'Home',
+      route: '/',
+      children: [
+        { name: 'Home Overview', route: '/', desc: 'GemReserve platform introduction and launch story', icon: <Gem className="w-3.5 h-3.5 text-[#E5B54E]" /> },
+        { name: 'Platform Overview', route: '/platform/how-it-works', desc: 'From physical vault to digital token', icon: <Layers className="w-3.5 h-3.5 text-[#E5B54E]" /> },
+        { name: 'All Gemstone Programs', route: '/assets/programs', desc: 'Reserve assets and gemstone program overview', icon: <Sparkles className="w-3.5 h-3.5 text-[#E5B54E]" /> },
+        { name: 'Early Participation', route: '/participation/program', desc: 'Pre-launch participation and access mechanics', icon: <Coins className="w-3.5 h-3.5 text-[#E5B54E]" /> }
+      ]
+    },
+    {
       id: 'platform',
       label: 'Platform',
       route: '/platform',
@@ -198,6 +209,16 @@ export const Navbar: React.FC<NavbarProps> = ({
         { name: 'Anti-Fraud Notice', route: '/company/anti-fraud', desc: 'Official communications verification', icon: <Lock className="w-3.5 h-3.5 text-[#E5B54E]" /> },
         { name: 'Contact Enterprise Desk', route: '/company/contact', desc: 'Vilnius office routing', icon: <Globe className="w-3.5 h-3.5 text-[#E5B54E]" /> }
       ]
+    },
+    {
+      id: 'portal',
+      label: 'Portal',
+      route: '/portal',
+      children: [
+        { name: 'Participant Portal', route: '/portal/participant', desc: 'Portfolio tracking and wallet management', icon: <Wallet className="w-3.5 h-3.5 text-[#E5B54E]" /> },
+        { name: 'Redemption Portal', route: '/portal/redemption', desc: 'Physical redemption and fulfillment workflow', icon: <Shield className="w-3.5 h-3.5 text-[#E5B54E]" /> },
+        { name: 'Secure Access', route: '/portal/participant', desc: 'Connect wallet and review reserve status', icon: <Lock className="w-3.5 h-3.5 text-[#E5B54E]" /> }
+      ]
     }
   ];
 
@@ -213,7 +234,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-[#07080B]/95 backdrop-blur-xl border-b border-[#1A1C24] select-none transition-all">
+    <header className={`${currentRoute === '/platform/how-it-works' || currentRoute === '/participation/acquisition' || currentRoute === '/resources/presentation' ? '' : 'sticky top-0'} z-40 bg-[#07080B]/95 backdrop-blur-xl border-b border-[#1A1C24] select-none transition-all`}>
       <div className="border-b border-[#1A1C24] bg-[#050609] px-4 py-1 text-center text-[9px] font-semibold tracking-[0.12em] text-[#E5B54E] sm:text-[10px]">Pre-Launch — Registration of Interest Only</div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-18 gap-4">
@@ -249,7 +270,11 @@ export const Navbar: React.FC<NavbarProps> = ({
           >
             {navItems.map((item) => {
               const isOpen = activeDropdown === item.id;
-              const isActive = currentRoute.startsWith(item.route) || (item.id === 'platform' && currentRoute.startsWith('/platform'));
+              const isActive = item.id === 'home'
+                ? currentRoute === '/'
+                : item.id === 'portal'
+                  ? currentRoute.startsWith('/portal')
+                  : currentRoute.startsWith(item.route) || (item.id === 'platform' && currentRoute.startsWith('/platform'));
 
               return (
                 <div 
@@ -415,7 +440,11 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* Accordion Menu Items */}
             {navItems.map((item) => {
               const isExpanded = mobileExpandedSection === item.id;
-              const isActive = currentRoute.startsWith(item.route);
+              const isActive = item.id === 'home'
+                ? currentRoute === '/'
+                : item.id === 'portal'
+                  ? currentRoute.startsWith('/portal')
+                  : currentRoute.startsWith(item.route) || (item.id === 'platform' && currentRoute.startsWith('/platform'));
 
               return (
                 <div key={item.id} className="border border-slate-800/80 rounded-xl bg-slate-950/60 overflow-hidden">

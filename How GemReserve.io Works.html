@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GemReserve.io - How It Works</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('/how-gemreserve-io-works/colors/tokens.css');
+
+        :root {
+            --bg-color: #03060a;
+            --card-bg: #070d14;
+            --border-gold: #c59b27;
+            --text-gold: #e2b742;
+            --text-gold-light: #f5d77f;
+            --text-main: #d0d7de;
+            --text-dim: #8b949e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        body > .top-bar, body > nav, body > footer { display: none; }
+
+        .process-card, .feature-card, .col-box { border-color: #c37d0d; background: #030404; }
+        .process-card:not(:last-child)::after, .feature-card:not(:last-child)::after, .col-box:not(:last-child)::after {
+            content: "";
+            position: absolute;
+            top: 14%;
+            right: -5px;
+            width: 1px;
+            height: 72%;
+            background: linear-gradient(to bottom, rgba(117, 69, 0, 0.15) 0%, rgba(130, 76, 0, 0.8) 18%, rgba(130, 76, 0, 0.85) 82%, rgba(117, 69, 0, 0.15) 100%);
+            box-shadow: 0 0 2px rgba(150, 85, 5, 0.35);
+            z-index: 3;
+        }
+        .feature-card, .col-box { position: relative; }
+        .process-grid, .features-grid {
+            gap: 0;
+            padding: 0;
+            border: 1px solid #c37d0d;
+            border-radius: 4px;
+            overflow: visible;
+            background: #030404;
+        }
+        .process-grid .process-card, .features-grid .feature-card {
+            border: 0;
+            border-radius: 0;
+        }
+        .process-grid .process-card:not(:last-child)::after,
+        .features-grid .feature-card:not(:last-child)::after {
+            content: "";
+            top: 14%;
+            right: -1px;
+            height: 72%;
+            background: linear-gradient(to bottom, rgba(117, 69, 0, 0.15) 0%, rgba(130, 76, 0, 0.8) 18%, rgba(130, 76, 0, 0.85) 82%, rgba(117, 69, 0, 0.15) 100%);
+        }
+
+        .two-col-section {
+            gap: 0;
+            border: 1px solid #c37d0d;
+            border-radius: 4px;
+            background: #030404;
+            overflow: visible;
+        }
+        .two-col-section .col-box {
+            border: 0;
+            border-radius: 0;
+        }
+        .two-col-section .col-box:first-child::after {
+            top: 14%;
+            right: -1px;
+            height: 72%;
+            background: linear-gradient(to bottom, transparent, #c37d0d 8%, #c37d0d 92%, transparent);
+        }
+        .two-col-section .col-box:last-child::after { display: none; }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: #010305;
+            border-bottom: 1px solid rgba(197, 155, 39, 0.2);
+            padding: 8px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            letter-spacing: 0.5px;
+        }
+
+        .top-bar-text {
+            color: var(--text-gold);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .top-bar-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .btn-gold-outline {
+            border: 1px solid var(--border-gold);
+            color: var(--text-gold);
+            padding: 4px 12px;
+            border-radius: 3px;
+            font-size: 11px;
+            transition: 0.3s;
+        }
+
+        .btn-gold-outline:hover {
+            background: rgba(197, 155, 39, 0.1);
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            color: var(--text-gold);
+            font-size: 28px;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-title {
+            color: #fff;
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .logo-subtitle {
+            color: var(--text-gold);
+            font-size: 9px;
+            letter-spacing: 1.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-main);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .nav-links a.active, .nav-links a:hover {
+            color: var(--text-gold);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            font-size: 12px;
+            color: var(--text-dim);
+            margin-bottom: 20px;
+        }
+
+        .breadcrumb span {
+            color: var(--text-gold);
+        }
+
+        /* Hero */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .hero-title {
+            font-size: 48px;
+            color: #fff;
+            font-family: Georgia, serif;
+            line-height: 1.1;
+            margin-bottom: 15px;
+        }
+
+        .hero-subtitle-divider {
+            height: 1px;
+            background: linear-gradient(90deg, var(--border-gold), transparent);
+            margin: 15px 0 20px 0;
+            width: 80%;
+            position: relative;
+        }
+
+        .hero-subtitle-divider::before {
+            content: "❖";
+            color: var(--text-gold);
+            position: absolute;
+            top: -9px;
+            left: 40%;
+            background: var(--bg-color);
+            padding: 0 5px;
+            font-size: 10px;
+        }
+
+        .hero-desc {
+            color: var(--text-dim);
+            font-size: 15px;
+            max-width: 450px;
+        }
+
+        .hero-img-container {
+            position: relative;
+            text-align: center;
+        }
+
+        .hero-img-placeholder {
+            width: 100%;
+            height: 280px;
+            background: radial-gradient(circle, rgba(197,155,39,0.15) 0%, rgba(3,6,10,0) 70%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+
+        .hero-img-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            opacity: 0.9;
+        }
+
+        .process-icon img, .feature-icon img, .tech-icon img {
+            width: 34px;
+            height: 34px;
+            object-fit: contain;
+        }
+
+        /* Section Header */
+        .section-header {
+            text-align: center;
+            margin: 40px 0 30px 0;
+            position: relative;
+        }
+
+        .section-header h2 {
+            color: var(--text-gold);
+            font-size: 18px;
+            letter-spacing: 2px;
+            font-weight: 500;
+            text-transform: uppercase;
+            display: inline-block;
+            padding: 0 15px;
+            background: var(--bg-color);
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-header::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 10%;
+            width: 80%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(197,155,39,0.4), transparent);
+            z-index: 0;
+        }
+
+        /* Process Steps Grid */
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(9, 1fr);
+            gap: 8px;
+            margin-bottom: 50px;
+        }
+
+        .process-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(197, 155, 39, 0.3);
+            border-radius: 4px;
+            padding: 15px 8px;
+            text-align: center;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .step-number {
+            width: 22px;
+            height: 22px;
+            border: 1px solid var(--border-gold);
+            border-radius: 50%;
+            color: var(--text-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            margin-bottom: 10px;
+        }
+
+        .process-icon {
+            color: var(--text-gold);
+            font-size: 20px;
+            margin-bottom: 12px;
+            height: 25px;
+        }
+
+        .process-title {
+            color: var(--text-gold-light);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .process-desc {
+            font-size: 9px;
+            color: var(--text-dim);
+            line-height: 1.3;
+        }
+
+        /* Arrow connectors */
+        .process-card:not(:last-child)::after {
+            content: "→";
+            position: absolute;
+            right: -8px;
+            top: 40%;
+            color: var(--border-gold);
+            font-size: 10px;
+            z-index: 2;
+        }
+
+        /* Powerful Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+
+        .feature-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(197, 155, 39, 0.2);
+            border-radius: 4px;
+            padding: 20px 10px;
+            text-align: center;
+        }
+
+        .feature-icon {
+            color: var(--text-gold);
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .feature-title {
+            color: var(--text-gold-light);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .feature-desc {
+            font-size: 10px;
+            color: var(--text-dim);
+            line-height: 1.3;
+        }
+
+        /* Two Column Layout */
+        .two-col-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .col-box {
+            background: var(--card-bg);
+            border: 1px solid rgba(197, 155, 39, 0.3);
+            border-radius: 4px;
+            padding: 20px;
+        }
+
+        .box-title {
+            color: var(--text-gold);
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-align: center;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .tech-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .tech-item {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .tech-icon {
+            color: var(--text-gold);
+            font-size: 20px;
+            min-width: 25px;
+        }
+
+        .tech-info h4 {
+            color: var(--text-gold-light);
+            font-size: 11px;
+            margin-bottom: 2px;
+        }
+
+        .tech-info p {
+            color: var(--text-dim);
+            font-size: 10px;
+        }
+
+        .lifecycle-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            position: relative;
+        }
+
+        /* Banner CTA */
+        .cta-banner {
+            background: linear-gradient(90deg, #0a111a 0%, #151d28 100%);
+            border: 1px solid rgba(197, 155, 39, 0.4);
+            border-radius: 4px;
+            padding: 25px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .cta-content h3 {
+            color: var(--text-gold);
+            font-size: 16px;
+            letter-spacing: 1.5px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .cta-content p {
+            color: var(--text-dim);
+            font-size: 11px;
+        }
+
+        .btn-gold-filled {
+            background: transparent;
+            border: 1px solid var(--border-gold);
+            color: var(--text-gold);
+            padding: 10px 24px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-gold-filled:hover {
+            background: var(--border-gold);
+            color: #000;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid rgba(197, 155, 39, 0.2);
+            padding: 40px 5% 20px 5%;
+            background: #020407;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr repeat(7, 1fr);
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand p {
+            color: var(--text-dim);
+            font-size: 10px;
+            margin-top: 10px;
+            max-width: 200px;
+        }
+
+        .swiss-tag {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: var(--text-dim);
+            font-size: 10px;
+            margin-top: 10px;
+        }
+
+        .swiss-flag {
+            width: 12px;
+            height: 12px;
+            background: red;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .social-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 1px solid var(--text-dim);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-dim);
+            font-size: 9px;
+        }
+
+        .footer-col h5 {
+            color: var(--text-gold);
+            font-size: 10px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 6px;
+        }
+
+        .footer-col a {
+            color: var(--text-dim);
+            font-size: 10px;
+            transition: 0.2s;
+        }
+
+        .footer-col a:hover {
+            color: var(--text-gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 10px;
+            color: var(--text-dim);
+        }
+
+        .footer-center-tag {
+            color: var(--text-gold);
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* Responsive horizontal scroll for small screens */
+        @media (max-width: 1024px) {
+            .process-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .process-card:not(:last-child)::after {
+                display: none;
+            }
+            .features-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .hero {
+                grid-template-columns: 1fr;
+            }
+            .two-col-section {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-text">
+            <i class="fa-solid => fa-gem"></i>
+            GEMRESERVE.IO IS A SWISS COMPANY BUILDING THE BRIDGE BETWEEN THE WORLD OF PRECIOUS GEMSTONES AND THE FUTURE OF DIGITAL ASSETS.
+        </div>
+        <div class="top-bar-actions">
+            <a href="#" style="color: var(--text-main);">Login</a>
+            <a href="#" class="btn-gold-outline">Join Waitlist</a>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-gem"></i>
+            <div class="logo-text">
+                <span class="logo-title">GemReserve<span style="color:var(--text-gold)">.io</span></span>
+                <span class="logo-subtitle">OWN. TRADE. REDEEM.</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">PLATFORM <i class="fa-solid fa-chevron-down"></i></a></li>
+            <li><a href="#">ASSETS <i class="fa-solid fa-chevron-down"></i></a></li>
+            <li><a href="#" class="active">HOW IT WORKS <i class="fa-solid fa-chevron-down"></i></a></li>
+            <li><a href="#">TECHNOLOGY <i class="fa-solid fa-chevron-down"></i></a></li>
+            <li><a href="#">ENTERPRISE <i class="fa-solid fa-chevron-down"></i></a></li>
+            <li><a href="#">INVESTORS <i class="fa-solid fa-chevron-down"></i></a></li>
+            <li><a href="#">COMPANY <i class="fa-solid fa-chevron-down"></i></a></li>
+            <li><a href="#">EARLY PARTICIPATION</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            HOME &gt; <span>HOW IT WORKS</span>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero">
+            <div class="hero-text">
+                <h1 class="hero-title">How<br>GemReserve.io<br>Works</h1>
+                <div class="hero-subtitle-divider"></div>
+                <p class="hero-desc">GemReserve.io transforms the timeless value of precious gemstones into secure, liquid and transparent digital assets backed by real, verified reserves.</p>
+            </div>
+            <div class="hero-img-container">
+                <div class="hero-img-placeholder">
+                    <picture>
+                        <source media="(max-width: 640px)" srcset="/how-gemreserve-io-works/hero/mobile-2160x3840.png">
+                        <source media="(max-width: 1024px)" srcset="/how-gemreserve-io-works/hero/tablet-landscape-2732x2048.png">
+                        <img src="/how-gemreserve-io-works/hero/desktop-3840x2160.png" alt="GemReserve gemstone reserve infrastructure">
+                    </picture>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Process -->
+        <div class="section-header">
+            <h2>THE GEMRESERVE.IO PROCESS</h2>
+        </div>
+
+        <div class="process-grid">
+            <div class="process-card">
+                <div class="step-number">1</div>
+                <div class="process-icon"><img src="/how-gemreserve-io-works/icons/scalable-svg/lifecycle-source-person.svg" alt=""></div>
+                <div class="process-title">ASSET SOURCING</div>
+                <div class="process-desc">We source exceptional gemstones through trusted suppliers and direct mining partnerships.</div>
+            </div>
+            <div class="process-card">
+                <div class="step-number">2</div>
+                <div class="process-icon"><img src="/how-gemreserve-io-works/icons/scalable-svg/lifecycle-inspect.svg" alt=""></div>
+                <div class="process-title">GEMOLOGICAL VERIFICATION</div>
+                <div class="process-desc">Each gemstone is examined and certified by leading independent gemological laboratories.</div>
+            </div>
+            <div class="process-card">
+                <div class="step-number">3</div>
+                <div class="process-icon"><img src="/how-gemreserve-io-works/icons/scalable-svg/lifecycle-vault-lock.svg" alt=""></div>
+                <div class="process-title">SECURE VAULTING</div>
+                <div class="process-desc">Verified gemstones are insured and stored in world-class vaults with maximum security.</div>
+            </div>
+            <div class="process-card">
+                <div class="step-number">4</div>
+                <div class="process-icon"><img src="/how-gemreserve-io-works/icons/scalable-svg/lifecycle-passport.svg" alt=""></div>
+                <div class="process-title">DIGITAL ASSET PASSPORT</div>
+                <div class="process-desc">A unique Digital Asset Passport is created for each gem, recording its characteristics and provenance.</div>
+            </div>
+            <div class="process-card">
+                <div class="step-number">5</div>
+                <div class="process-icon"><img src="/how-gemreserve-io-works/icons/scalable-svg/lifecycle-tokenize.svg" alt=""></div>
+                <div class="process-title">ON-CHAIN TOKENIZATION</div>
+                <div class="process-desc">The gem is tokenized on the blockchain. Each token represents fractional ownership of the asset.</div>
+            </div>
+            <div class="process-card">
+                <div class="step-number">6</div>
+                <div class="process-icon"><img src="/how-gemreserve-io-works/icons/scalable-svg/lifecycle-market.svg" alt=""></div>
+                <div class="process-title">MARKETPLACE TRADING</div>
+                <div class="process-desc">Tokens can be traded securely on the GemReserve.io platform with full transparency.</div>
+            </div>
+            <div class="process-card">
+                <div class="step-number">7</div>
+                <div class="process-icon"><img src="/how-gemreserve-io-works/icons/scalable-svg/power-real-assets-diamond.svg" alt=""></div>
+                <div class="process-title">VALUE GROWTH</div>
+                <div class="process-desc">The value of the gemstone is driven by real-market demand and asset appreciation.</div>
+            </div>
+            <div class="process-card">
+                <div class="step-number">8</div>
+                <div class="process-icon"><img src="/how-gemreserve-io-works/icons/scalable-svg/process-liquidity-cycle.svg" alt=""></div>
+                <div class="process-title">LIQUIDITY & REDEMPTION</div>
+                <div class="process-desc">Tokens can be sold for fiat/crypto or redeemed for physical gemstones (subject to terms).</div>
+            </div>
+            <div class="process-card">
+                <div class="step-number">9</div>
+                <div class="process-icon"><img src="/how-gemreserve-io-works/icons/scalable-svg/tech-data-check.svg" alt=""></div>
+                <div class="process-title">TRANSPARENCY ALWAYS</div>
+                <div class="process-desc">All data, ownership records and audit reports are available on-chain and verifiable.</div>
+            </div>
+        </div>
+
+        <!-- Section: Powerful Features -->
+        <div class="section-header">
+            <h2>WHAT MAKES GEMRESERVE.IO POWERFUL</h2>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-gem"></i></div>
+                <div class="feature-title">REAL ASSETS</div>
+                <div class="feature-desc">Every token is 100% backed by physically verified gemstones.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="feature-title">TRUST & SECURITY</div>
+                <div class="feature-desc">Institutional-grade vaults, insurance and security protocols.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-eye"></i></div>
+                <div class="feature-title">TRANSPARENCY</div>
+                <div class="feature-desc">On-chain records and independent audits ensure complete visibility.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-globe"></i></div>
+                <div class="feature-title">GLOBAL ACCESS</div>
+                <div class="feature-desc">Investors worldwide can own, trade and redeem with ease and confidence.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-rotate"></i></div>
+                <div class="feature-title">LIQUID & EFFICIENT</div>
+                <div class="feature-desc">Fractional ownership creates liquidity in an historically illiquid asset class.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                <div class="feature-title">BUILT FOR GENERATIONS</div>
+                <div class="feature-desc">Designed to preserve and transfer real value across generations using modern technology.</div>
+            </div>
+        </div>
+
+        <!-- Two Column Section -->
+        <div class="two-col-section">
+            <!-- Tech & Security -->
+            <div class="col-box">
+                <div class="box-title">TECHNOLOGY & SECURITY AT THE CORE</div>
+                <div class="tech-list">
+                    <div class="tech-item">
+                        <div class="tech-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <div class="tech-info">
+                            <h4>Blockchain Infrastructure</h4>
+                            <p>Immutable records on a secure, audited blockchain network.</p>
+                        </div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon"><i class="fa-solid fa-file-contract"></i></div>
+                        <div class="tech-info">
+                            <h4>Smart Contracts</h4>
+                            <p>Automated, transparent and compliant transaction logic.</p>
+                        </div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon"><i class="fa-solid fa-vault"></i></div>
+                        <div class="tech-info">
+                            <h4>Institutional Custody</h4>
+                            <p>Multi-jurisdictional vaulting with insurance and strict access controls.</p>
+                        </div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <div class="tech-info">
+                            <h4>Data Integrity</h4>
+                            <p>Real-time verification, audits and continuous monitoring.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Asset Lifecycle -->
+            <div class="col-box">
+                <div class="box-title">THE ASSET LIFECYCLE</div>
+                <div class="lifecycle-container">
+                    <i class="fa-solid fa-arrows-spin" style="font-size: 150px; color: rgba(197, 155, 39, 0.2);"></i>
+                    <div style="position: absolute; text-align: center;">
+                        <i class="fa-solid fa-shield-halved" style="font-size: 40px; color: var(--text-gold);"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Banner -->
+        <div class="cta-banner">
+            <div class="cta-content">
+                <h3>REAL ASSETS. REAL VALUE. REAL TRUST.</h3>
+                <p>GemReserve.io is redefining ownership of the world's most exquisite gemstones through blockchain technology, transparency and trust.</p>
+            </div>
+            <div>
+                <button class="btn-gold-filled">Join the Future</button>
+                <p style="font-size: 9px; color: var(--text-dim); text-align: center; margin-top: 5px;">Be part of the gemstone revolution.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-gem"></i>
+                    <div class="logo-text">
+                        <span class="logo-title" style="font-size: 16px;">GemReserve<span style="color:var(--text-gold)">.io</span></span>
+                        <span class="logo-subtitle" style="font-size: 7px;">OWN. TRADE. REDEEM.</span>
+                    </div>
+                </div>
+                <p>GemReserve.io is a Swiss company building the bridge between the world of precious gemstones and the future of digital assets.</p>
+                <div class="swiss-tag">
+                    <span class="swiss-flag">+</span> Zurich, Switzerland
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-medium"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h5>PLATFORM</h5>
+                <ul>
+                    <li><a href="#">Overview</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Proof of Reserves</a></li>
+                    <li><a href="#">Integrations</a></li>
+                    <li><a href="#">API Documentation</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5>ASSETS</h5>
+                <ul>
+                    <li><a href="#">All Gemstones</a></li>
+                    <li><a href="#">Gemstone Catalog</a></li>
+                    <li><a href="#">Asset Registry</a></li>
+                    <li><a href="#">Digital Asset Passports</a></li>
+                    <li><a href="#">Gemstone Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5>HOW IT WORKS</h5>
+                <ul>
+                    <li><a href="#">Our Process</a></li>
+                    <li><a href="#">Verification</a></li>
+                    <li><a href="#">Custody & Vaults</a></li>
+                    <li><a href="#">Tokenization</a></li>
+                    <li><a href="#">Proof of Reserves</a></li>
+                    <li><a href="#">Redemption</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5>TECHNOLOGY</h5>
+                <ul>
+                    <li><a href="#">Blockchain</a></li>
+                    <li><a href="#">Smart Contracts</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Transparency</a></li>
+                    <li><a href="#">White-Label Platform</a></li>
+                    <li><a href="#">Case Studies</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5>ENTERPRISE</h5>
+                <ul>
+                    <li><a href="#">Enterprise Solutions</a></li>
+                    <li><a href="#">Tokenization Services</a></li>
+                    <li><a href="#">API Integration</a></li>
+                    <li><a href="#">White-Label Platform</a></li>
+                    <li><a href="#">Enterprise Benefits</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5>INVESTORS</h5>
+                <ul>
+                    <li><a href="#">Investor Overview</a></li>
+                    <li><a href="#">Benefits</a></li>
+                    <li><a href="#">Token Utility</a></li>
+                    <li><a href="#">Roadmap</a></li>
+                    <li><a href="#">Documents</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5>COMPANY</h5>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Our Partners</a></li>
+                    <li><a href="#">Governance</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">News & Announcements</a></li>
+                    <li><a href="#" style="color: var(--text-gold);">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div>© 2026 GemReserve.io. All rights reserved.</div>
+            <div class="footer-center-tag">
+                <i class="fa-solid fa-shield-halved"></i> Built on Trust. Backed by Gems.
+            </div>
+            <div style="letter-spacing: 1px; font-weight: 600;">
+                OWN. TRADE. REDEEM.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

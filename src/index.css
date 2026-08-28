@@ -38,6 +38,13 @@
 @import url('/enterprise-tokenization-services/colors/tokens.css');
 @import url('/independent-verification/colors/tokens.css');
 
+.canonical-html-page {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  border: 0;
+}
+
 @layer base {
   :root {
     --font-serif: 'Playfair Display', 'Cormorant Garamond', 'Cinzel', Georgia, serif;
